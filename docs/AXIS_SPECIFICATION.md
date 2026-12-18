@@ -44,19 +44,19 @@ The current research map's separate "ultimate reality / religious philosophy" mo
 
 The previously owner-approved philosophical optimism/pessimism construct remains in the candidate core. The resulting 11-axis proposal retains meaning and optimism as distinct topics.
 
-| # | Primary display axis | Construct definition | Status |
+| # | Primary display axis | Construct definition | Audit disposition |
 |---|---|---|---|
-| 1 | **Physical fundamentality ↔ Mental fundamentality** | Which is more fundamental in explaining reality: the physical, or the mental / mind-like? | Retain with non-linear position handling |
-| 2 | **Substance ↔ Process** | Are enduring entities/substances or processes/becoming ontologically primary? | Retain |
-| 3 | **Compatibilism ↔ Incompatibilism** | Can free will / moral responsibility coexist with causal determinism? | Retain; conditional branch required |
-| 4 | **Permanent independent self ↔ No permanent independent self** | Does a person possess a persisting, independent self, or is the self not ultimately such an entity? | Retain |
-| 5 | **A priori justification ↔ Experience-dependent justification** | Can substantive knowledge be justified independently of sensory/empirical experience? | Retain; narrow epistemology display |
-| 6 | **Consequences ↔ Duties / constraints** | When consequences and duties genuinely conflict, which has priority in justifying action? | Retain narrowly, per owner decision |
-| 7 | **Mind-independent moral truth ↔ Attitude-/framework-dependent moral truth** | Are moral truths/facts independent of human attitudes and constructed standards? | Candidate only; owner previously deferred this unless it improves matching |
-| 8 | **Universal moral scope ↔ Context-/relationship-sensitive moral scope** | Do the same basic moral norms apply across persons and contexts, or can obligations vary with relationships and context? | Retain |
-| 9 | **Individual autonomy / rights ↔ Common good** | In genuine collective-decision conflicts, which should take priority: individual autonomy/rights or the common good? | Retain narrowly, per owner decision |
-| 10 | **Meaning discovered ↔ Meaning created** | Is meaning in human life grounded in objective value/purpose, or constituted through human projects, commitments and interpretation? | Retain as one broad construct; hybrid positions need tags |
-| 11 | **Philosophical optimism ↔ Philosophical pessimism** | Is the overall condition/value of the world and human existence, on balance, good or worthwhile, or deeply bad/flawed/not worthwhile? | Retain per owner decision; never measure mood or temperament |
+| 1 | **Physical fundamentality ↔ Mental fundamentality** | Which kind of reality is more fundamental in explaining the world: physical or mental/mind-like? Both/neither positions are explicit non-linear states, not midpoints. | **Retain**; named states needed |
+| 2 | **Substance ↔ Process** | Are enduring entities/substances or processes/becoming ontologically primary? | **Retain provisionally**; require tradition-specific evidence |
+| 3 | **Compatibilism ↔ Incompatibilism** | Can freedom/responsibility of the relevant kind coexist with causal determinism? | **Retain provisionally**; test at thinker level and use the branch |
+| 4 | **Permanent independent self ↔ No permanent independent self** | Does a person have a persisting, independent self/subject, or is personhood not ultimately grounded in such an entity? | **Retain**; keep culturally specific meanings explicit |
+| 5 | **A priori justification ↔ Experience-dependent justification** | Can at least some substantive knowledge be justified independently of sensory/empirical experience? This is a narrow claim about justification, not a full epistemology map. | **Retain with clarified guidance**; mixed and multiple sources need tags |
+| 6 | **Consequences ↔ Duties / constraints** | In a genuine conflict between expected outcomes and duties/rights/constraints, which consideration has priority? | **Retain narrowly**, per owner decision |
+| 7 | **Mind-independent moral truth ↔ Attitude-/framework-dependent moral truth** | Are moral truths/facts independent of human attitudes, or partly constituted by attitudes, practices or frameworks? | **Defer from scored core** unless matching value is demonstrated |
+| 8 | **Universal / impartial moral scope ↔ Role-/relationship-sensitive moral scope** | Should obligations apply impartially across persons, or can roles, relationships and context legitimately differentiate obligations? | **Retain; clarify wording** |
+| 9 | **Individual autonomy / rights ↔ Common good** | In a genuine collective decision conflict, should individual rights/autonomy or shared welfare take priority? | **Retain narrowly**, per owner decision; require direct evidence |
+| 10 | **Meaning discovered ↔ Meaning created** | Is meaning in a human life grounded in value/purpose not simply made by individual choice, or constituted through projects, commitments and interpretation? | **Provisional retain**; do not equate with flourishing/liberation |
+| 11 | **Philosophical optimism ↔ Philosophical pessimism** | Is the overall value/condition of existence, on balance, worth affirming, or deeply flawed/bad? | **Retain**, per owner decision; improve thinker-level coverage before coding |
 
 This is a candidate specification, not a decision log update. Axis 7 remains explicitly conditional on profile-library usefulness. If the eventual library does not show that it materially distinguishes schools or thinkers, omit it rather than retain it to meet the target.
 
@@ -175,9 +175,9 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 **Profile tags:** moral realism, error theory, expressivism / non-cognitivism, constructivism, relativism, subjectivism and other specified views. These are not one tidy list of mutually exclusive positions.
 
-**Decision gate:** this axis was previously deferred by the owner unless it materially improves matching. Include it in the core only if the actual school/thinker profile audit demonstrates that usefulness. Otherwise keep metaethical views in profile metadata and do not score it.
+**Decision gate:** this axis was previously deferred by the owner unless it materially improves matching. The current coverage matrix has not demonstrated that value. Keep metaethical views as profile metadata and do not score this axis in the initial core unless a later school-and-thinker matching audit shows independent value.
 
-### Axis 8 — Universal moral scope ↔ Context-/relationship-sensitive moral scope
+### Axis 8 — Universal / impartial moral scope ↔ Role-/relationship-sensitive moral scope
 
 **Question being measured:** Should moral obligations be understood impartially across persons, or can relationships, roles and circumstances legitimately differentiate which obligations apply or their priority?
 
@@ -185,7 +185,7 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 - Universal / impartial scope: relevant moral claims or obligations apply across persons without being restricted by personal relationship or social role.
 - Role-/relationship-sensitive scope: relationships, roles or circumstances can legitimately generate differentiated obligations or alter their priority.
 
-**Do not infer:** that contextual ethics denies all universal principles, or that universalism requires identical treatment in every circumstance. Do not equate this axis with metaethical relativism.
+**Do not infer:** that role-sensitive ethics denies all universal principles, or that universalism requires identical treatment in every circumstance. Do not equate this axis with metaethical relativism. A tradition may endorse universal values and differentiated role-based duties at the same time; code the specific conflict being measured.
 
 **Profile tags:** universalist ethics, role-based ethics, relational ethics, context-sensitive ethics, particularist approaches.
 
@@ -340,13 +340,15 @@ No pair currently has a sufficiently demonstrated overlap to justify merging. Th
 6. **Matching audit:** have knowledgeable reviewers inspect profile coding and whether nearest matches are philosophically defensible. Compare alternative scoring choices before selecting weights.
 7. **Poster test:** verify all 11 rows fit a phone-readable share card; use concise bilingual labels and preserve non-linear position tags without making the card dense.
 
-## 8. Open decisions / stop conditions
+## 8. Current audit dispositions and stop conditions
 
-- Axis 7 (moral truth/status) remains conditional on demonstrated matching value; it is not owner-approved as a new core score.
+- Axis 7 (moral truth/status) remains deferred from scored results unless a later matching audit demonstrates independent value; it is not owner-approved as a core score.
 - Axis 1 needs a defensible poster treatment for non-linear positions. If the same row cannot show them honestly, revise the display treatment before scoring.
-- Axis 3 needs a carefully worded compatibilism/incompatibilism branch; do not reduce all free-will positions to determinism versus randomness.
-- Axis 5 is intentionally a narrow a priori / experience-dependence summary; the full range of epistemic sources belongs in explanatory tags.
-- Axis 10 should not absorb every theory of flourishing, liberation and suffering.
+- Axis 3 needs a carefully worded compatibilism/incompatibilism branch; do not reduce all free-will positions to determinism versus randomness. Add a thinker-level coverage sample before deciding whether it is useful for school matching.
+- Axis 5 is intentionally a narrow a priori / experience-dependence summary; many positions accept both sources. The full range of epistemic sources belongs in explanatory tags, not on a false reason-versus-observation binary.
+- Axis 9 requires direct evidence about individual rights/autonomy versus collective welfare; social harmony or public benefit alone is not enough.
+- Axis 10 should not absorb every theory of flourishing, liberation and suffering; include a position only where there is an explicit theory of meaning in a human life.
+- Axis 11 remains a candidate core axis under the owner's prior decision; its current coverage gap requires targeted thinker-level sources, not silent demotion.
 - Religious philosophy is cross-cutting, not a generic demographic axis.
 - If an axis fails profile coverage or materially duplicates another, remove or redefine it. Do not force eleven axes simply because the draft contains eleven rows.
 
