@@ -1,6 +1,6 @@
 # Philosophy test: design and build steps
 
-Design date: 2026-12-19
+Design date: 2026-12-19 ・ [繁體中文版](DESIGN.zh-TW.md)
 
 ## Goal, scope and ground rules
 
