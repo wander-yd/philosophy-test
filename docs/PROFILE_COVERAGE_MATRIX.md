@@ -1,4 +1,4 @@
-# Profile Coverage Matrix — first-pass stress test
+# Profile Coverage Matrix — refined coverage review
 
 Status: preliminary desk-research coding; **not specialist-reviewed, not validated, and not an approved final profile library**  
 Date: 2026-12-19  
@@ -100,7 +100,7 @@ The matrix is a purposive stress-test sample, not a representative sample of glo
 ### Axis 7 — Moral truth/status
 **Disposition: do not score in the initial core; preserve as profile metadata and a conditional future axis.** The current sample does not demonstrate added matching value. This follows the owner's existing condition that the axis is included only if it materially improves school/thinker matching. Keep it conceptually separate from Axis 8: whether moral claims are mind-independent is not the same as whom moral obligations apply to.
 
-### Axis 8 — Universal ↔ Context-/relationship-sensitive moral scope
+### Axis 8 — Universal / impartial ↔ Role-/relationship-sensitive moral scope
 **Disposition: retain, with a narrower interpretation.** Measure whether obligations should be understood impartially across persons or may legitimately differ by role, relationship or context. Do not infer that role-sensitive ethics rejects all universal principles; equally, do not assume universal principles require identical treatment in every circumstance. This is about the scope and differentiation of obligations, not moral truth-status (Axis 7) or public-policy priority (Axis 9).
 
 ### Axis 9 — Individual autonomy / rights ↔ Common good
@@ -141,7 +141,7 @@ No pair in the current set should be merged on the basis of this audit. Their bo
 
 This does **not** establish that every candidate deserves a scored core row. Axis 7 remains deferred; Axes 2, 3 and 10 remain provisional pending more specific profile evidence. No owner-approved decision is silently reversed.
 
-## 5. Profile-library gaps and source requirements
+## 6. Profile-library gaps and source requirements
 
 ### Gaps exposed
 1. **African/Africana philosophy:** no profile is coded here. The current bibliography is not enough to create a generic Ubuntu or Yoruba vector. Select a named thinker/tradition and obtain region- and language-aware specialist review.
@@ -162,7 +162,7 @@ For every profile and every axis to be scored:
 
 The source links below are entry points, not proof that every cell in this matrix is settled.
 
-## 6. Source register and audit trail
+## 7. Source register and audit trail
 
 The following references are used as specialist starting points for this preliminary test. They are not all equally specific, and some are broader reference entries rather than primary-text studies.
 
@@ -194,7 +194,7 @@ The following references are used as specialist starting points for this prelimi
 - [SEP, Daoism](https://plato.stanford.edu/entries/daoism/) — warns that Daoism covers multiple philosophical and religious strands and that the classical texts are composite.
 - [SEP, Medieval Philosophy](https://plato.stanford.edu/entries/medieval-philosophy/) — context for Avicenna, kalām, al-Ashʿarī and al-Ghazālī; not a substitute for specialist profile research.
 
-## 7. Recommendation and stop point
+## 8. Recommendation and stop point
 
 Do **not** proceed directly to writing quiz questions or assigning numeric profile vectors.
 
