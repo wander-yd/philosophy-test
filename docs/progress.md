@@ -4,7 +4,7 @@ One line per open piece of work. Finished work moves to a history page. Whoever 
 
 | Work | Status | Updated |
 |---|---|---|
-| Design document (`docs/DESIGN.md`, `docs/DESIGN.zh-TW.md`) | Drafted; waiting for the owner to confirm and answer the open decisions | 2026-12-19 |
-| Agent handover (`AGENTS.md`, `docs/HANDOVER.md`) | In PR; waiting for review | 2026-12-19 |
-| Methodology review (`docs/METHODOLOGY_REVIEW.md`) | Drafted; awaiting owner review | 2026-12-19 |
-| Build step 1: project setup (Vite, React, TypeScript, Vercel preview) | Not started; waiting for "go" | 2026-12-19 |
+| Agent handover (PR #1) | Merged | 2026-12-19 |
+| Design (docs/DESIGN.md, docs/DESIGN.zh-TW.md) | Original draft; research-backed revision proposal in docs/DESIGN_REVISION.md awaiting owner review | 2026-12-19 |
+| Methodology review (docs/METHODOLOGY_REVIEW.md) | Diagnostic review plus proposed resolution; awaiting owner review | 2026-12-19 |
+| Build step 1: project setup | Not started; deferred until the design direction is reviewed and implementation is separately authorized | 2026-12-19 |
