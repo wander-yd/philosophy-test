@@ -101,7 +101,7 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 **Profile tags:** substance ontology, process ontology, event ontology, relational ontology, relevant tradition-specific variants.
 
-**Coverage check:** Aristotle and substance metaphysics; process philosophy; selected Buddhist accounts of impermanence / dependent origination; Daoist process-oriented interpretations. Do not assume these traditions are equivalent.
+**Coverage check:** Aristotle is a substance-metaphysical reference point; Whitehead is a clear process-metaphysical reference point; Heraclitus is a historically important but interpretively contested candidate. Selected Buddhist accounts of impermanence / dependent origination and Daoist process-oriented interpretations require separate specialist argument. Do not infer process ontology from change, impermanence or relational language alone.
 
 ### Axis 3 — Compatibilism ↔ Incompatibilism
 
@@ -115,7 +115,7 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 **Do not infer:** that indeterminism automatically creates control, or that every compatibilist has the same account of responsibility.
 
-**Profile tags:** compatibilism, hard determinism, libertarian free will, hard incompatibilism, sourcehood / alternative-possibility emphasis.
+**Profile tags:** compatibilism, libertarian free will, hard determinism, hard incompatibilism, free-will scepticism, sourcehood / alternative-possibility emphasis. These are not all equivalent: an incompatibilist may defend libertarian freedom or deny that the relevant free will exists.
 
 **Coverage check:** major contemporary free-will positions and selected historical / theological accounts. Use a specialist causation/free-will source base before final item writing.
 
@@ -147,7 +147,7 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 **Profile tags / conditional notes:** perception, inference, memory, testimony, revelation, introspection and meditative insight. These are not all interchangeable and should not be collapsed into one “experience” bucket.
 
-**Coverage check:** rationalist and empiricist traditions; Nyāya and other Indian epistemologies; Buddhist epistemology; testimony and revelation in selected religious philosophies. This axis is deliberately narrower than the full epistemology module.
+**Coverage check:** Kant and Hume are both mixed in different ways; Nyāya, Buddhist epistemology and Advaita show multiple, sometimes hierarchically structured sources of knowledge. The axis must measure dependence of justification on experience, not the number of accepted sources. Source tags may discriminate profiles better than the summary axis. If pilot data show weak discrimination, move this display axis to explanatory metadata rather than adding sub-axes.
 
 ### Axis 6 — Consequences ↔ Duties / constraints
 
@@ -189,15 +189,19 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 **Profile tags:** universalist ethics, role-based ethics, relational ethics, context-sensitive ethics, particularist approaches.
 
+**Coding note:** record separately (a) who is owed moral concern, (b) whether concern must be equal, and (c) whether conduct or obligations may differ by relationship or capacity. Mohist *jian ai* and Confucian care with distinctions are a useful comparison, but interpretations of Mohist equality are debated.
+
 **Coverage check:** compare Kantian and other universalist theories, Confucian role ethics, care ethics and other context-sensitive accounts without flattening their differences.
 
-### Axis 9 — Individual autonomy / rights ↔ Common good
+### Axis 9 — Individual rights as constraints ↔ Collective welfare as an overriding priority (proposed wording)
 
-**Question being measured:** When collective decisions create a genuine conflict, should individual autonomy / rights or the common good / collective welfare have priority?
+**Question being measured:** When a genuine conflict cannot be avoided, should individual rights operate as constraints on collective goals, or may collective welfare override some individual claims?
 
 **Display endpoints**
-- Individual autonomy / rights: collective goals should be constrained by individual rights and autonomy.
-- Common good: individual claims may be limited where doing so is justified by the shared good or collective welfare.
+- Individual rights as constraints: collective goals should be limited by rights/autonomy even when overriding them could improve aggregate welfare.
+- Collective welfare as an overriding priority: individual claims may be limited when doing so is justified by the shared welfare of the community.
+
+**Why the wording is being revised:** “Common good” is not a clean opposite of individual rights. Mill grounds liberty partly in social utility; Rousseau presents collective self-rule as a way to reconcile freedom and political authority; Rawlsian accounts can include equal basic liberties within the common good. This is a proposed endpoint refinement for owner review, not a settled product decision.
 
 **Scope rule:** preserve the owner's approved narrow trade-off. Do not turn it into a full left–right political ideology score. Only code a school or thinker when sources address a genuine conflict between individual autonomy/rights and collective welfare; social harmony, hierarchy, public benefit or anti-authoritarian language alone is insufficient.
 
@@ -207,13 +211,18 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 **Coverage check:** use political and social philosophy sources; keep this axis distinct from Axis 8's question about the scope of moral norms.
 
-### Axis 10 — Meaning discovered ↔ Meaning created
+### Axis 10 — Objective-value grounded ↔ Subjective-commitment grounded (proposed scholarly wording)
 
-**Question being measured:** Is meaning in human life grounded in objective value / purpose that people discover, or is it constituted through human projects, commitments and interpretation?
+**Poster shorthand:** Meaning discovered ↔ Meaning created.
+
+**Question being measured:** Does meaning in a human life depend substantially on value or purpose that is not constituted by the individual's attitudes, or is it constituted substantially through the person's commitments, projects and interpretation?
 
 **Display endpoints**
-- Discovered / objective: meaning is grounded in value or purpose that is not simply created by an individual's choice.
-- Created / constituted: meaning is substantially made through human commitments, projects, relationships or interpretation.
+- Objective-value grounded: at least some activities or purposes make a life meaningful partly because they are worthwhile independently of the individual's choosing or valuing them.
+- Subjective-commitment grounded: meaning depends substantially on what a person cares about, endorses, commits to or creates through their projects.
+- Hybrid: subjective attraction and objective worth both contribute; do not force this position to the midpoint without a defensible measurement model.
+
+**Why the wording is being revised:** contemporary philosophy distinguishes subjectivist, objectivist and hybrid accounts. “Discovered/created” is accessible poster shorthand but can falsely imply an exhaustive binary. This is a proposed construct refinement for owner review, not a settled product decision.
 
 **Do not infer:** that created meaning is arbitrary or worthless, or that objective meaning requires a religious creator.
 
@@ -226,8 +235,11 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 **Question being measured:** Is the overall condition / value of the world and human existence, on balance, good or worthwhile, or deeply flawed / bad / not worthwhile?
 
 **Display endpoints**
-- Philosophical optimism: existence or the world is, on balance, good, intelligible, valuable or capable of meaningful flourishing.
-- Philosophical pessimism: existence or the world is, on balance, deeply flawed, burdened by suffering or lacking sufficient overall value.
+- Philosophical optimism: the world/existence is, on balance, valuable or worth affirming; human existence is preferable to nonexistence.
+- Philosophical pessimism: the world/existence is, on balance, so flawed or burdened by suffering that nonexistence may be preferable.
+- Third-position tag: tragic, ambivalent, rejects the optimism/pessimism opposition, or contested interpretation.
+
+**Coverage note:** specialist scholarship directly treats Aristotle, Maimonides, Spinoza, Schopenhauer, Nietzsche and Camus in this debate. Nietzsche and Camus should not be forced to a simple pole without text-specific interpretation.
 
 **Do not measure:** mood, clinical depression, personal energy, confidence that tomorrow will go well, or ordinary dispositional optimism.
 
@@ -348,7 +360,13 @@ No pair currently has a sufficiently demonstrated overlap to justify merging. Th
 - Axis 5 is intentionally a narrow a priori / experience-dependence summary; many positions accept both sources. The full range of epistemic sources belongs in explanatory tags, not on a false reason-versus-observation binary.
 - Axis 9 requires direct evidence about individual rights/autonomy versus collective welfare; social harmony or public benefit alone is not enough.
 - Axis 10 should not absorb every theory of flourishing, liberation and suffering; include a position only where there is an explicit theory of meaning in a human life.
-- Axis 11 remains a candidate core axis under the owner's prior decision; its current coverage gap requires targeted thinker-level sources, not silent demotion.
+- Axis 11 remains a candidate core axis under the owner's prior decision; targeted specialist literature identifies a real historical debate, but some thinkers require a third-position / contested tag.
+- The targeted thinker audit supports retaining Axis 3 for thinker matching, but not yet as a confirmed school-level discriminator.
+- Axis 2 has clear reference points in Aristotle and Whitehead; cross-tradition analogies still require specialist evidence.
+- Axis 5 may work as a narrow summary but source-specific profile tags may carry more matching value; pilot discrimination should decide whether it stays visible.
+- Axis 8 needs separate coding of moral concern, equality of concern and differentiated obligations.
+- Proposed Axis 9 endpoint wording: “Individual rights as constraints ↔ Collective welfare as an overriding priority.”
+- Proposed Axis 10 scholarly wording: “Objective-value grounded ↔ Subjective-commitment grounded,” with a hybrid tag; “discovered/created” may remain poster shorthand.
 - Religious philosophy is cross-cutting, not a generic demographic axis.
 - If an axis fails profile coverage or materially duplicates another, remove or redefine it. Do not force eleven axes simply because the draft contains eleven rows.
 
@@ -356,7 +374,7 @@ No new owner decision is recorded by this document. The existing decisions in `d
 
 ## 9. References already screened in this project
 
-Use the screened bibliography in `docs/RESEARCH_SOURCE_AUDIT.md` and the construct analysis in `docs/DESIGN_REVISION.md` as the starting bibliography; do not repeat the broad literature search. Particularly useful foundations already identified include:
+Use the screened bibliography in `docs/RESEARCH_SOURCE_AUDIT.md`, the construct analysis in `docs/DESIGN_REVISION.md`, and the targeted thinker-level evidence in `docs/PROFILE_COVERAGE_MATRIX.md` as the starting bibliography; do not repeat the broad literature search. Particularly useful foundations already identified include:
 - Oxford Handbooks of Metaphysics and World Philosophy;
 - the Cambridge Element on causation;
 - Matthew Hammerton, “The fundamental divisions in ethics,” *Inquiry* (2022), as one argued ethics framework;
