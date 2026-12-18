@@ -82,6 +82,25 @@ This should reduce duplication while keeping distinctions that matter to the sch
 - SEP, “Scientific Realism”: https://plato.stanford.edu/entries/scientific-realism/
 - SEP, “Relativism” (substantive revision 2025-01-10): https://plato.stanford.edu/entries/relativism/
 
+### Reference benchmark: how 12 Axes handles scope and nuance
+
+The current public README and repository for RomanCypherpunk/12axes describe a political quiz with twelve independent bipolar axes, a five-point response scale, and profile matching. The README says its profiles answer the same 240-question pool as users; the result is framed as exploratory rather than a scientific instrument. Its axis definitions are deliberately broad, and the project explicitly warns that profiles are simplified models and question framing reflects the authors' choices.
+
+What this reference demonstrates:
+- Keep independent dimensions so combinations are visible instead of averaging unlike positions into one left/right label.
+- Use a balanced item pool to reduce simple agreement-direction bias.
+- Compare user and profile responses through the same question set where feasible, rather than relying only on hand-assigned vectors.
+- State the interpretive limits of the results.
+
+What it does **not** demonstrate:
+- It does not solve every conceptual exception to a bipolar axis. Its model uses neutral as the midpoint and accepts simplification.
+- It is a political quiz, so its axes do not establish how philosophical positions should be represented.
+- Its own README explicitly says it is not a scientific instrument.
+
+For this project, take the design lesson—clear broad axes, independent results, transparent limitations—not the assumption that every philosophical issue must be forced onto a line. The possibility of profile-answering the same questionnaire can be evaluated later when the profile calibration workflow is designed. No questions, profile data, code or text from that project are copied or adapted.
+
+Reference: https://github.com/RomanCypherpunk/12axes
+
 ### Design rule: avoid over-fragmenting the philosophy
 
 The agreed product direction is a compact exploratory quiz, not a full taxonomy of philosophical positions. Aim for roughly 10–12 broad core dimensions, while allowing fewer or somewhat more only where the content warrants it.
