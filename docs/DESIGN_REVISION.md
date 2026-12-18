@@ -41,17 +41,63 @@ The number of dimensions is **provisional**. Keep 12 only if the revised constru
 | Current axis | Conceptual problem | Proposed treatment |
 |---|---|---|
 | 1. Materialism ↔ Idealism | Broad metaphysical families; dualism, neutral monism and domain-specific forms do not sit neatly on one line. | Narrow the question to a defined claim about the fundamental nature of reality. Record major alternatives rather than silently putting them at 50. |
-| 2. Determinism ↔ Free will | Not opposites: compatibilists argue that free will can coexist with determinism. "Free will" also has multiple definitions. | Split causal determinism from accounts of agency/control. Treat compatibilism as a coherent combination, not a midpoint. |
-| 3. Substantial self ↔ No-self / constructed self | Persistence of a self, Buddhist no-self arguments, and social/psychological construction are different claims. | Separate persistence/identity over time from how the self is constituted. Do not equate "constructed" with "nonexistent". |
+| 2. Determinism ↔ Free will | They are not opposite ends of one scale: compatibilists explicitly hold that free will can coexist with causal determinism. "Free will" also refers to several accounts of control and agency. Indeterminism alone does not establish freedom. | **Split.** Measure (a) commitment to causal determinism and (b) the kind of agency/control a person thinks humans can have. Do not infer compatibilism merely from two high scores; record the compatibility judgement explicitly if the profile library needs it. Treat randomness as distinct from agency. |
+| 3. Substantial self ↔ No-self / constructed self | The axis mixes the existence of an enduring independent subject, personal identity over time, and the social/psychological formation of identity. Buddhist no-self arguments are not simply the claim that ordinary persons do not exist. | **Narrow and rename.** If retained, measure one defined metaphysical claim about whether there is a permanent, independent self/subject. Remove "constructed self" from the opposite pole. Treat personal persistence and socially/psychologically constituted identity as separate questions; add them only if the construct map shows a clear need. |
 | 4. Rationalism ↔ Empiricism | Reason and experience are both used; the axis can mix source of knowledge, justification and method. | Narrow to a specified epistemic question, and define what priority means. Avoid treating the poles as mutually exclusive habits. |
 | 5. Realism ↔ Constructivism | These terms change meaning by domain (metaphysics, science, ethics, social categories). | Specify the target domain and exact claim. Split by domain where necessary; do not equate constructivism with denying reality. |
-| 6. Skepticism ↔ Conviction | Skepticism is a method/stance; conviction is confidence in a belief. A careful skeptic can hold strong evidence-based convictions. | Separate willingness to suspend judgment from confidence in a specified claim. |
+| 6. Skepticism ↔ Conviction | Philosophical skepticism concerns the scope or justification of knowledge claims; conviction is a degree of confidence in a belief. Belief, disbelief and suspension of judgment are distinct attitudes, and confidence can vary within each. | **Redesign; do not retain this bipolar axis.** Either scope epistemic skepticism to a specific domain/claim, or move a general willingness to suspend judgement into the secondary thinking-approach layer. A narrower fallibilism/infallibilism question (whether knowledge requires certainty) is a possible alternative, but it is not synonymous with skepticism/conviction. |
 | 7. Consequences ↔ Duties/rules | A contrast between ethical justifications, but leaves out virtue, care, pluralist and mixed accounts. | Retain as a narrow conflict question: what primarily justifies an action when outcomes and duties pull apart? Make room for plural or context-sensitive positions. |
 | 8. Universal ↔ Relative morality | Universal application, moral objectivity and cultural relativism are different issues. | Separate scope (who a norm applies to) from truth/authority (whether moral validity depends on a person or culture). Define which form of relativism is meant. |
 | 9. Individual first ↔ Community first | A priority in conflict, not a complete political or ethical identity. Both can matter to one person. | Retain as a concrete priority-under-conflict construct. Avoid inferring a complete ideology from it. |
 | 10. Meaning found ↔ Meaning created | Objective purpose, religiously grounded meaning, personal meaning-making and existential accounts overlap but are not one simple opposition. | Split belief in mind-independent/objective purpose from the role of human agency in making meaning, or narrow to one clearly stated question. |
 | 11. Optimism ↔ Pessimism | Often a prediction/outlook rather than a philosophical position; people can be optimistic in one domain and pessimistic in another. | Remove from the core philosophy vector. Consider a separate optional outlook reflection only if the product later needs it. |
 | 12. Order/structure ↔ Flux/chaos | Order and change can coexist; "chaos" has technical and colloquial meanings. | Reframe only if a clear metaphysical construct is intended, such as substance/stability versus process/becoming. Do not use "chaos" as a synonym for change. |
+
+
+### First construct review: highest-priority corrections
+
+These three items should be resolved before any statements are drafted.
+
+#### Axis 2 — Agency: determinism and free will
+
+**Recommendation: split the current single axis.**
+
+Causal determinism is a thesis about how events follow from the past and laws of nature. Free will concerns the kind of control, alternatives or sourcehood required for agency. Compatibilism exists precisely because these are not simple opposites: it holds that free will is compatible with determinism. Contemporary accounts also disagree about what free will requires (for example, alternative possibilities versus sourcehood or reasons-responsive control).
+
+A useful conceptual layout is:
+
+- **Causal determinism:** how strongly the person accepts that events, including choices, are fixed by prior conditions and laws.
+- **Agency/free-will account:** what kind of control or freedom the person thinks an agent can possess.
+- **Compatibility judgement (conditional):** whether the person's account of freedom can coexist with causal determinism. Record this explicitly if needed for reliable profile matching; do not derive it mechanically from two scores.
+
+Example: someone can accept a deterministic universe and still believe a person acts freely when acting from their own reasons and values without coercion. That is not a contradiction; it is a compatibilist position. Conversely, randomness does not by itself give an agent control.
+
+#### Axis 3 — Self: substance, persistence and construction
+
+**Recommendation: narrow the core axis and remove "constructed self" from its pole label.**
+
+The existing label combines at least three questions:
+
+1. **Substantial/independent self:** is there a permanent, independent subject or core that underlies changing experiences?
+2. **Personal persistence:** what makes a person at one time the same person at another (psychological continuity, bodily continuity, or another account)?
+3. **Construction/constitution of identity:** to what extent are a person's identity and self-understanding shaped by memory, relationships, language and social practices?
+
+These questions can receive different answers. A person may think identity is socially constructed while also believing that a persisting subject exists. Conversely, denying a permanent independent self does not require denying conventional personhood or the practical continuity of persons.
+
+For the initial core construct map, retain only the first question if it can be defined clearly. Do not treat Buddhist *anattā* as a generic "constructed identity" view or as equivalent to saying no persons exist. Buddhist accounts have their own arguments, vocabulary and internal history; the relevant specialist literature must be used when assigning profiles.
+
+#### Axis 6 — Certainty: skepticism and conviction
+
+**Recommendation: remove the current bipolar form; keep epistemology in the core only with a defined proposition or domain.**
+
+Philosophical skepticism is not simply low confidence or indecisiveness. It challenges whether particular kinds of claims count as knowledge or are adequately justified. Confidence is a graded attitude toward a belief. Belief, disbelief and suspension of judgement are also distinct responses, not just points on a single confidence line.
+
+For V1, either:
+- define one domain-specific epistemological question about the limits of knowledge and measure the user's position on that question; or
+- move general comfort with uncertainty / readiness to suspend judgement into the secondary inquiry-style layer.
+
+A narrower alternative is **fallibilism versus infallibilism**: whether a belief may count as knowledge despite some possibility of error. This is a more precise epistemological debate, but it should not be presented as another name for skepticism versus conviction.
+
 
 ### Additional domain coverage to check
 
