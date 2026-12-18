@@ -40,7 +40,7 @@ The target is roughly **10–12 broad, meaningful core dimensions**, not a quota
 
 | Current axis | Conceptual problem | Proposed treatment |
 |---|---|---|
-| 1. Materialism ↔ Idealism | Physicalism/materialism, idealism, dualism, neutral monism and panpsychism are importantly different positions, but naming every alternative does not require a separate score for each. A forced linear midpoint can misrepresent dualism (“both”) and neutral monism (“neither”). | **Do not split into two scores by default.** Keep one broad reality/metaphysics topic, but decide whether it can honestly use a bipolar score. Prefer profile labels and explanations for dualism, neutral monism, panpsychism and forms of idealism; if the response format cannot represent “both/neither” without distortion, use a small categorical/branching response for this one topic rather than creating two more dimensions. |
+| 1. Materialism ↔ Idealism | Physicalism/materialism, idealism, dualism, neutral monism and panpsychism are importantly different positions, but naming every alternative does not require a separate score for each. A forced linear midpoint can misrepresent dualism (“both”) and neutral monism (“neither”). | **One broad dimension — owner approved 2026-12-19:** use “Physical Fundamentality ↔ Mental Fundamentality” as one broad reality/metaphysics topic; do not split into two scores. Use profile labels/explanations for dualism, neutral monism, panpsychism and forms of idealism. Do not force “both/neither” views into a misleading midpoint; consider a small categorical/branching response or a not-applicable marker if the linear response cannot represent them. |
 | 2. Determinism ↔ Free will | Determinism and free will are not simple opposites because compatibilism is a coherent position; indeterminism alone does not establish agency. | **Simplification review required.** The owner initially approved a two-score split, but under the subsequently approved 10–12 broad-dimension principle that split is provisional, not automatic. First test whether a single broad agency issue plus profile labels for compatibilist, libertarian and hard-determinist positions can support the desired matches without misrepresentation. Keep two scores only if the distinction between causal determinism and agency independently changes useful matching results. |
 | 3. Substantial self ↔ No-self / constructed self | The axis mixes the existence of an enduring independent subject, personal identity over time, and the social/psychological formation of identity. Buddhist no-self arguments are not simply the claim that ordinary persons do not exist. | **Narrow and rename.** If retained, measure one defined metaphysical claim about whether there is a permanent, independent self/subject. Remove "constructed self" from the opposite pole. Treat personal persistence and socially/psychologically constituted identity as separate questions; add them only if the construct map shows a clear need. |
 | 4. Rationalism ↔ Empiricism | The familiar contrast is often caricatured as “reason versus senses”. Both traditions use reasoning and experience; the key issue is whether substantive knowledge can be justified independently of sensory experience, or whether its materials/starting points ultimately depend on experience. Few philosophers fit neatly into either camp. | **Retain one axis, narrowed and renamed:** “Experience-dependence of knowledge” (经验依赖程度). It concerns whether some substantive knowledge about reality can be justified independently of sensory experience, not whether a person generally prefers logic or observation. Use profile notes for mixed/domain-specific views. |
@@ -311,9 +311,11 @@ Before drafting statements, each construct needs:
 
 
 
-### Axis 1 — Reality: physicalism, idealism and alternatives
+### Axis 1 — Reality: physical and mental fundamentality
 
-**Current recommendation: do not create two scores by default.**
+<em>Owner decision, 2026-12-19: approved as one broad dimension, “Physical Fundamentality ↔ Mental Fundamentality”; do not split into two scores.</em>
+
+**Decision: retain one broad reality/metaphysics topic.**
 
 The original line leaves important metaphysical positions without a defensible place:
 - **Physicalism/materialism:** everything is physical, or appropriately grounded in the physical.
