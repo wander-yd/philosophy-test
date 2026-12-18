@@ -4,7 +4,7 @@ Status date: 2026-12-19. The repository copy is the source of truth.
 
 ## In one paragraph
 
-The philosophy test is in the design phase. There is no application code, dependency file, or deployment. PR #1 (agent handover) is merged. Draft PR #2 contains the diagnostic methodology review, a research-backed design proposal, the Consensus reports and a separate source-quality/construct-map audit. The owner has now confirmed a compact-design principle: aim for roughly 10–12 broad, meaningful dimensions; represent philosophical nuance mainly through profile labels, explanations and evidence notes; split dimensions only when independent scores materially improve useful matching. The next task is to reassess prior proposed splits under this principle, not to continue adding axes automatically.
+The philosophy test is in the design phase. There is no application code, dependency file, or deployment. PR #1 (agent handover) is merged. Draft PR #2 contains the diagnostic methodology review, research-backed design proposals, source-quality audits and a new 12 Axes-to-philosophy design mapping. The owner has confirmed a compact target of roughly 10–12 broad issue modules and, importantly, that every retained core module must have one primary display axis so all axes fit together on one shareable poster. The measurement layer may use richer items and conditional follow-ups; the poster remains compact. The exact module endpoints are still provisional.
 
 ## What exists
 
@@ -16,7 +16,9 @@ The philosophy test is in the design phase. There is no application code, depend
 | docs/METHODOLOGY_REVIEW.md | Diagnostic desk review of the original design |
 | docs/DESIGN_REVISION.md | Research-backed proposal, including the compact-dimension principle and second evidence-quality / issue-map pass; not yet consolidated into the original design |
 | docs/CONSENSUS_EVIDENCE_AUDIT.md | Verbatim full Consensus follow-up report, including citation markers and its source-quality assessment |
-| docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger reference base, missing-topic analysis and provisional 11-module hybrid map |\n| docs/MODULE_REVIEW_01_REALITY.md | Owner-review brief for Module 1: fundamental nature of reality, representation options and recommendation |
+| docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger scholarly reference base, missing-topic analysis and provisional 11-module hybrid map |
+| docs/12AXES_TO_PHILOSOPHY_MAPPING.md | Mapping of reusable 12 Axes design patterns to the philosophy test; includes the one-module/one-display-axis poster requirement and provisional 11-module endpoint candidates |
+| docs/MODULE_REVIEW_01_REALITY.md | Owner-review brief for Module 1: fundamental nature of reality, representation options and recommendation |
 | AGENTS.md | Project-specific rules and code map |
 | docs/decisions.md | Settled product and construct-design decisions |
 | docs/progress.md | Current open work |
@@ -29,7 +31,9 @@ The philosophy test is in the design phase. There is no application code, depend
 - Scope: global philosophical traditions where reliable scholarship and qualified review are available; Western-first is the fallback, not forced global representation.
 - Initial library: aim for 20–30 school/tradition profiles without a quota.
 - Religious philosophy is included through philosophical arguments and systems, not user religious identity.
-- The quiz should aim for roughly 10–12 broad, meaningful core dimensions, not a fixed quota. Prefer profile-level explanation and labels for nuance. Add scores only when they independently improve useful matching.
+- Aim for roughly 10–12 broad, meaningful core modules, not a fixed quota.
+- **Poster requirement:** each retained core module has one primary display axis, and all primary axes must fit together on one compact, shareable poster. Detailed measurement may be richer than the display.
+- Use the 12 Axes product pattern as a design blueprint, not as content to copy. Independently author all constructs, questions, profile data and calibration.
 
 ## Confirmed narrower construct decisions
 
@@ -48,10 +52,10 @@ The owner initially approved the following splits, then confirmed the compact-di
 
 - **Determinism ↔ Free Will:** first test whether one broad agency construct plus profile labels for compatibilist, libertarian and hard-determinist positions is enough. Keep separate determinism and agency scores only if they independently improve useful matching.
 - **Meaning Found ↔ Meaning Created:** first test whether one broad meaning construct plus subjectivist, objectivist and hybrid profile labels is enough. Keep objective-value and subjective-engagement scores only if they independently improve useful matching.
-- **Materialism ↔ Idealism:** approved as one broad “Physical Fundamentality ↔ Mental Fundamentality” dimension, not two scores. Use profile metadata for dualism, neutral monism, panpsychism and forms of idealism; do not force both/neither views into the midpoint.
+- **Materialism ↔ Idealism:** approved as one broad “Physical Fundamentality ↔ Mental Fundamentality” dimension, not two scores. Use profile metadata and conditional distinctions for dualism, neutral monism, panpsychism and forms of idealism; do not force both/neither views into a misleading midpoint.
 - **Rationalism ↔ Empiricism:** retain provisionally as one narrowed knowledge-source dimension: whether substantive knowledge can be justified independently of sensory experience, not a general preference for reason versus observation.
 - **Realism ↔ Constructivism:** remove provisionally as a generic score; preserve domain-specific views in profiles (scientific, moral, social, etc.) because realism and constructivism vary by subject matter and overlap with the reality dimension.
-- **Skepticism ↔ Conviction:** remove provisionally as a generic bipolar score; general comfort with uncertainty belongs, if needed, in the secondary thinking-approach layer. Specific skeptical schools remain profile metadata.
+- **Skepticism ↔ Conviction:** remove the generic bipolar score provisionally; general comfort with uncertainty belongs, if needed, in the secondary thinking-approach layer. Specific skeptical schools remain profile metadata.
 
 ## Second evidence-quality and issue-map pass
 
@@ -64,33 +68,41 @@ Completed a second Consensus search and independent source check. Read [RESEARCH
 - The proposal reopens the placement of optimism/pessimism and broadens the autonomy/common-good topic into a larger justice/social-order module. These remain proposals; no owner-approved decisions have been silently changed.
 - Global coverage is not yet demonstrated. Chinese, Indian, Buddhist and some Islamic sources are better represented than African, Indigenous and oral traditions; qualified specialists and primary texts are still required.
 
+## 12 Axes mapping
+
+Read [12AXES_TO_PHILOSOPHY_MAPPING.md](12AXES_TO_PHILOSOPHY_MAPPING.md). It maps independent axes, multi-item banks, Likert responses, short/long quiz versions, conditional question trees, archetype-style patterning, profile-vector matching, axis tension, separate school/thinker matching and share cards.
+
+Important adaptation rule: one primary display axis per retained module; richer measurement and conditional tags may support it. Do not copy 12 Axes questions, political content, archetypes, profile vectors, weights, thresholds, images, code or API calls. Modules 10 and 11 do not yet have approved endpoints; do not invent final wording.
+
 ## Still provisional
 
-- Final construct count and exact definitions for every axis/module. The current research proposal is 11 hybrid issue modules, not a final score-axis list.
-- Which of the proposed 11 modules should be scored, categorical, branched or profile-only; especially epistemic sources, metaethics, justice/social ontology and religious philosophy.
-- Whether the optimism/pessimism topic remains core or moves to optional profile metadata.
+- Final construct count and exact definitions/endpoints for every module.
+- Whether each provisional module's candidate display axis can represent its profile coverage without distortion.
+- How to preserve non-linear positions through conditional questions and tags while producing one honest display position.
+- Whether optimism/pessimism remains core or moves to optional profile metadata.
 - How to keep moral scope separate from moral truth-status and justice separate from social ontology.
 - Final list and granularity of school/tradition and thinker profiles.
 - Matching formula and treatment of uncertain or missing profile evidence.
 - Question bank, response scale, item selection and bilingual review protocol.
 - Launch language, site name, code licence and technical stack.
 
-See docs/DESIGN_REVISION.md for current research and recommendations. Do not turn proposals into settled choices without owner review.
+See [DESIGN_REVISION.md](DESIGN_REVISION.md), [RESEARCH_SOURCE_AUDIT.md](RESEARCH_SOURCE_AUDIT.md) and [12AXES_TO_PHILOSOPHY_MAPPING.md](12AXES_TO_PHILOSOPHY_MAPPING.md). Do not turn proposals into settled choices without owner review.
 
 ## Next actions
 
-1. Owner review of the provisional 11-module hybrid map in [RESEARCH_SOURCE_AUDIT.md](RESEARCH_SOURCE_AUDIT.md); identify which modules should be scored, categorical, branched or profile-only.
-2. Resolve the reopened optimism/pessimism placement and the broader justice/social-order treatment without overriding earlier decisions silently.
-3. After the map is accepted, prepare a source-backed school/tradition and thinker shortlist with profile scope, primary sources and confidence notes.
-4. Obtain specialist review for under-covered traditions before claiming global coverage.
-5. Draft candidate questions and conduct cognitive/bilingual review only after the constructs and profile scope are stable.
-6. Plan application setup separately; no current approval authorizes code or deployment.
+1. Owner review the 12 Axes mapping and the candidate display-axis endpoints in [12AXES_TO_PHILOSOPHY_MAPPING.md](12AXES_TO_PHILOSOPHY_MAPPING.md).
+2. Revise the provisional 11-module map against the one-module/one-display-axis poster requirement; identify any module whose proposed endpoints fail profile coverage.
+3. Resolve the reopened optimism/pessimism placement and broader justice/social-order treatment without overriding earlier decisions silently.
+4. After the map is accepted, prepare a source-backed school/tradition and thinker shortlist with profile scope, primary sources and confidence notes.
+5. Obtain specialist review for under-covered traditions before claiming global coverage.
+6. Draft candidate questions and conduct cognitive/bilingual review only after constructs and profile scope are stable.
+7. Plan application setup separately; no current approval authorizes code or deployment.
 
 ## Boundaries and risks
 
 - The current documents are desk research and design synthesis, not specialist peer review or empirical validation.
 - No actual question bank or profile vectors have been written or validated.
-- Do not copy or adapt protected material from RomanCypherpunk/12axes. Only the general idea of multidimensional scoring and profile matching may be independently implemented.
+- Do not copy or adapt protected material from RomanCypherpunk/12axes. Only the general design patterns (multi-axis results, item banks, conditional questions, profile matching and share-card presentation) may be independently implemented.
 - Do not describe similarity scores as probabilities or philosophical identities.
 - Do not treat unknown profile evidence as a neutral midpoint.
 - Do not create generic "Eastern", "African" or "Indigenous" profiles as substitutes for tradition-specific research and qualified interpretation.
