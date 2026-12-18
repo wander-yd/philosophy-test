@@ -51,7 +51,7 @@ The number of dimensions is **provisional**. Keep 12 only if the revised constru
 | 9. Individual first ↔ Community first | The labels can imply selfish individualism versus collectivism and blur personal autonomy, rights, relational obligations, social identity and the common good. These are distinct dimensions in liberal and communitarian theory. It also risks overlapping with Axis 3 (what the self is), Axis 7 (what justifies an action) and Axis 8 (whether moral principles apply universally). | **Narrowed and renamed for V1 — owner approved 2026-12-19.** Use “Individual Autonomy ↔ Common Good” and measure priority between individual autonomy/rights and common-good claims when collective decisions create a genuine conflict. Specify the domain (e.g. public policy or community decisions); do not measure metaphysical selfhood, moral universality, or whether a person is caring/selfish. |
 | 10. Meaning found ↔ Meaning created | The label conflates cosmic purpose with meaning in an individual life, and conflates objective value with personal meaning-making. These are different debates. Contemporary philosophy distinguishes subjectivist, objectivist and hybrid accounts; hybridism cannot be represented accurately as a midpoint on one line. | **Split into two independent dimensions — owner approved 2026-12-19:** (a) objective value independent of a person’s attitudes; (b) subjective caring/engagement as constitutive of meaning. This allows hybrid views to score high on both. Record cosmic purpose versus personal meaning as profile scope/context, not as the same score. |
 | 11. Optimism ↔ Pessimism | The label can refer to temperament or future expectations, but philosophical optimism/pessimism is also a substantive evaluative position. It must not be conflated with mood, dispositional optimism, fatalism, skepticism or nihilism. Its domain/scope must be explicit. | **Retained in a narrower philosophical form — owner approved 2026-12-19:** evaluate the overall value/condition of the world and human existence, not the user’s general mood or prediction that events will go well. Keep it distinct from Axis 10: meaning in life is not the same question as whether human existence is, on balance, good/worthwhile. |
-| 12. Order/structure ↔ Flux/chaos | Order and change can coexist; "chaos" has technical and colloquial meanings. | Reframe only if a clear metaphysical construct is intended, such as substance/stability versus process/becoming. Do not use "chaos" as a synonym for change. |
+| 12. Order/structure ↔ Flux/chaos | Order and change can coexist; "chaos" has technical and colloquial meanings. This label also risks confusing social/political preference for order with a metaphysical view of reality. | **Rename and narrow, subject to owner approval:** “Substance ↔ Process” (本體論：實體與過程). Measure which is more fundamental in explaining reality: enduring things/substances that undergo change, or processes/becoming from which relatively stable things emerge. Do not frame process philosophy as chaos or substance metaphysics as denying change. |
 
 
 ### First construct review: highest-priority corrections
@@ -249,6 +249,29 @@ Before drafting statements, each construct needs:
 6. Primary scholarly sources and a short rationale.
 
 **Gate:** no item writing for a construct until its definition and boundaries have been reviewed. A specialist may recommend splitting or removing it.
+
+
+### Axis 12 — Substance and process
+
+**Recommendation: replace “Order ↔ Flux/Chaos” with a more precise metaphysical construct.**
+
+The current poles are not opposites. A world can contain stable structures and ongoing change; "order" and "chaos" also carry evaluative or political meanings that are not the intended metaphysical issue.
+
+The clearer philosophical debate is **substance metaphysics versus process metaphysics**:
+
+- **Substance priority:** enduring things/entities are fundamental; processes are generally understood as changes or activities involving those entities.
+- **Process priority:** processes, activities and becoming are fundamental; relatively stable things are patterns or organizations maintained within ongoing processes.
+
+Important qualification: substance metaphysicians do not deny that change and processes exist. The debate concerns what is ontologically basic, not whether change happens. Process philosophers likewise do not deny stable patterns; they interpret stability as dynamically maintained. Therefore do not label the poles "static" versus "changing", "order" versus "chaos", or imply either side denies the other's phenomena.
+
+This can remain a core metaphysical dimension if phrased at the level of explanatory/ontological priority. It may overlap with the separate self construct only if item wording focuses specifically on personal identity; keep it about reality in general.
+
+**Global scope caution:** do not assign traditions to “substance” or “process” by geographic shorthand (e.g. West = substance, East = process). Traditions contain internal debates, and categories developed in one academic literature may not map cleanly onto another. Each school/thinker needs source-based interpretation in its own conceptual vocabulary.
+
+**Sources:**
+- Stanford Encyclopedia of Philosophy, “Process Philosophy” (2022): https://plato.stanford.edu/entries/process-philosophy/
+- John Dupré (2017), “The Metaphysics of Evolution”, *Royal Society Open Science*, 4: 160648: https://doi.org/10.1098/rsos.160648
+
 
 ## 3. Global profile library
 
