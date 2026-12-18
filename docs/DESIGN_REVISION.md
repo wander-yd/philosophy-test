@@ -46,7 +46,7 @@ The number of dimensions is **provisional**. Keep 12 only if the revised constru
 | 4. Rationalism ↔ Empiricism | Reason and experience are both used; the axis can mix source of knowledge, justification and method. | Narrow to a specified epistemic question, and define what priority means. Avoid treating the poles as mutually exclusive habits. |
 | 5. Realism ↔ Constructivism | These terms change meaning by domain (metaphysics, science, ethics, social categories). | Specify the target domain and exact claim. Split by domain where necessary; do not equate constructivism with denying reality. |
 | 6. Skepticism ↔ Conviction | Philosophical skepticism concerns the scope or justification of knowledge claims; conviction is a degree of confidence in a belief. Belief, disbelief and suspension of judgment are distinct attitudes, and confidence can vary within each. | **Remove this bipolar axis from the core profile.** Move general willingness to suspend judgement / comfort with uncertainty into the secondary thinking-approach layer. Reintroduce an epistemological construct only if it is tied to a specific knowledge domain or proposition. A narrower fallibilism/infallibilism question (whether knowledge requires certainty) is one possible replacement, but it is not synonymous with skepticism/conviction. |
-| 7. Consequences ↔ Duties/rules | A contrast between ethical justifications, but leaves out virtue, care, pluralist and mixed accounts. | Retain as a narrow conflict question: what primarily justifies an action when outcomes and duties pull apart? Make room for plural or context-sensitive positions. |
+| 7. Consequences ↔ Duties/rules | A contrast between two influential ways of justifying actions, but not a map of normative ethics as a whole. Virtue ethics centres character and practical wisdom; care ethics centres relationships and responding to needs; contractualism centres principles that can be justified to others. These do not simply sit between consequences and duties. | **V1 proposal:** retain only as a narrow conflict-priority dimension: when outcomes and duties conflict, which consideration has priority? Do not present it as a complete ethics spectrum. Represent virtue ethics, care ethics and contractualism explicitly in profile descriptions and evidence notes; add another measured dimension only if it materially improves matching and can be defined independently. |
 | 8. Universal ↔ Relative morality | The label blends at least two different issues: the scope of moral principles (whether some norms apply to everyone) and metaethical status (whether moral truth/justification is objective or framework-relative). Observed cultural disagreement alone establishes neither relativism nor the absence of universal norms. | **Separate conceptually — owner approved 2026-12-19.** Retain universality/scope in the V1 core construct map; defer moral objectivity/framework-relativity unless later shown to materially distinguish the selected traditions and thinkers. Do not equate cultural sensitivity with moral relativism. |
 | 9. Individual first ↔ Community first | A priority in conflict, not a complete political or ethical identity. Both can matter to one person. | Retain as a concrete priority-under-conflict construct. Avoid inferring a complete ideology from it. |
 | 10. Meaning found ↔ Meaning created | Objective purpose, religiously grounded meaning, personal meaning-making and existential accounts overlap but are not one simple opposition. | Split belief in mind-independent/objective purpose from the role of human agency in making meaning, or narrow to one clearly stated question. |
@@ -89,6 +89,22 @@ The existing label combines at least three questions:
 These questions can receive different answers. A person may think identity is socially constructed while also believing that a persisting subject exists. Conversely, denying a permanent independent self does not require denying conventional personhood or the practical continuity of persons.
 
 For the initial core construct map, retain only the first question, defined clearly as whether there is a permanent, independent subject or core underlying changing experiences. Do not treat Buddhist *anattā* as a generic "constructed identity" view or as equivalent to saying no persons exist. Buddhist accounts have their own arguments, vocabulary and internal history; the relevant specialist literature must be used when assigning profiles.
+
+
+
+#### Axis 7 — Ethics: consequences and duties
+
+**V1 proposal: keep the contrast, but narrow what it claims to measure.**
+
+The current pair resembles a classic contrast between consequentialist and deontological theories. Consequentialism assesses choices by the value of the outcomes they bring about; deontological approaches hold that some duties, rights or constraints matter independently of producing the best overall outcome. But this is not an exhaustive map of moral philosophy.
+
+Three distinctions matter:
+- **Consequentialism:** consequences or states of affairs determine what is right.
+- **Deontology:** duties, rights, principles or constraints can limit what may be done even for good outcomes.
+- **Virtue ethics:** moral evaluation is grounded in virtues, character and practical wisdom rather than reducing right action to outcomes or rule-following.
+- **Care ethics and contractualism** also offer distinctive accounts that should not be forced onto the same line.
+
+For the first release, the low-complexity option is to measure only **priority when consequences and duties conflict**. It should not be described as the user's entire ethical philosophy. The curated school/thinker profiles should separately explain whether a tradition centres virtue, care, or justifiability to others, and flag that the V1 numerical matching only partially represents those approaches. A dedicated additional construct should be added only if it materially improves the target profile matches.
 
 
 #### Axis 8 — Ethics: universality and moral objectivity
