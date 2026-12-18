@@ -98,6 +98,13 @@ Completed a bounded thinker-level audit for Axes 2, 3, 5, 8, 9, 10 and 11; findi
 
 No new owner decisions are recorded. No question bank, numeric vectors or code were created.
 
+
+## Mandatory reuse-first workflow
+
+The repo-level workflow in [AGENTS.md](../AGENTS.md) is mandatory for all substantial design and implementation work. Before proposing a new mechanism, inspect our current repository and decisions, find mature precedents, inspect actual source/tests/licences, map Reuse / Adapt / Test / Build, and run a small comparison against a baseline. Do not make the owner repeat this instruction.
+
+For the 12 Axes source-level findings and the verified reuse map, see [12AXES_TO_PHILOSOPHY_MAPPING.md §10](12AXES_TO_PHILOSOPHY_MAPPING.md). Current status: high-level multi-axis, independent profile review, conditional-branch and validation patterns are useful; the same-item profile questionnaire and complex matcher remain unproven for philosophy and must be tested before adoption. No code or question-bank work is authorised by that audit.
+
 ## Still provisional
 
 - Final construct count and owner approval of the revised axis dispositions.
