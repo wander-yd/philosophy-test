@@ -48,7 +48,7 @@ The number of dimensions is **provisional**. Keep 12 only if the revised constru
 | 6. Skepticism ↔ Conviction | Philosophical skepticism concerns the scope or justification of knowledge claims; conviction is a degree of confidence in a belief. Belief, disbelief and suspension of judgment are distinct attitudes, and confidence can vary within each. | **Remove this bipolar axis from the core profile.** Move general willingness to suspend judgement / comfort with uncertainty into the secondary thinking-approach layer. Reintroduce an epistemological construct only if it is tied to a specific knowledge domain or proposition. A narrower fallibilism/infallibilism question (whether knowledge requires certainty) is one possible replacement, but it is not synonymous with skepticism/conviction. |
 | 7. Consequences ↔ Duties/rules | A contrast between two influential ways of justifying actions, but not a map of normative ethics as a whole. Virtue ethics centres character and practical wisdom; care ethics centres relationships and responding to needs; contractualism centres principles that can be justified to others. These do not simply sit between consequences and duties. | **Narrowed for V1 — owner approved 2026-12-19.** Retain only as a conflict-priority dimension: when outcomes and duties conflict, which consideration has priority? Do not present it as a complete ethics spectrum. Represent virtue ethics, care ethics and contractualism explicitly in profile descriptions and evidence notes; add another measured dimension only if it materially improves matching and can be defined independently. |
 | 8. Universal ↔ Relative morality | The label blends at least two different issues: the scope of moral principles (whether some norms apply to everyone) and metaethical status (whether moral truth/justification is objective or framework-relative). Observed cultural disagreement alone establishes neither relativism nor the absence of universal norms. | **Separate conceptually — owner approved 2026-12-19.** Retain universality/scope in the V1 core construct map; defer moral objectivity/framework-relativity unless later shown to materially distinguish the selected traditions and thinkers. Do not equate cultural sensitivity with moral relativism. |
-| 9. Individual first ↔ Community first | A priority in conflict, not a complete political or ethical identity. Both can matter to one person. | Retain as a concrete priority-under-conflict construct. Avoid inferring a complete ideology from it. |
+| 9. Individual first ↔ Community first | The labels can imply selfish individualism versus collectivism and blur personal autonomy, rights, relational obligations, social identity and the common good. These are distinct dimensions in liberal and communitarian theory. It also risks overlapping with Axis 3 (what the self is), Axis 7 (what justifies an action) and Axis 8 (whether moral principles apply universally). | **Narrow and rename.** Measure the priority given to individual autonomy/rights versus common-good claims when collective decisions create a genuine conflict. Specify the domain (e.g. public policy or community decisions); do not measure metaphysical selfhood, moral universality, or whether a person is caring/selfish. Keep it only if this trade-off can be distinguished clearly from the other ethics constructs. |
 | 10. Meaning found ↔ Meaning created | Objective purpose, religiously grounded meaning, personal meaning-making and existential accounts overlap but are not one simple opposition. | Split belief in mind-independent/objective purpose from the role of human agency in making meaning, or narrow to one clearly stated question. |
 | 11. Optimism ↔ Pessimism | Often a prediction/outlook rather than a philosophical position; people can be optimistic in one domain and pessimistic in another. | Remove from the core philosophy vector. Consider a separate optional outlook reflection only if the product later needs it. |
 | 12. Order/structure ↔ Flux/chaos | Order and change can coexist; "chaos" has technical and colloquial meanings. | Reframe only if a clear metaphysical construct is intended, such as substance/stability versus process/becoming. Do not use "chaos" as a synonym for change. |
@@ -107,6 +107,29 @@ Three distinctions matter:
 - **Care ethics and contractualism** also offer distinctive accounts that should not be forced onto the same line.
 
 For the first release, the low-complexity option is to measure only **priority when consequences and duties conflict**. It should not be described as the user's entire ethical philosophy. The curated school/thinker profiles should separately explain whether a tradition centres virtue, care, or justifiability to others, and flag that the V1 numerical matching only partially represents those approaches. A dedicated additional construct should be added only if it materially improves the target profile matches.
+
+
+
+#### Axis 9 — Individual autonomy and the common good
+
+**Recommendation: retain only as a defined conflict-priority construct, and rename it.**
+
+The original "Individual first ↔ Community first" wording is too broad. It may sound like a choice between selfishness and collectivism, which is not the relevant philosophical distinction.
+
+Keep these concepts separate:
+- **Personal autonomy / individual rights:** the importance of individuals being able to direct their own lives and having rights that constrain collective decisions.
+- **Common good / relational obligations:** the importance of shared social conditions, public goods and obligations arising from membership in a political or social community.
+- **Social constitution of identity:** how social relations help shape a person's identity. This belongs to the separate self/identity discussion, not this axis.
+
+For V1, define the construct as **priority between individual autonomy/rights and common-good claims when collective decisions create a genuine conflict**. Specify a domain, such as public policy or community decisions. Do not infer that someone is selfish, collectivist, liberal or communitarian in every aspect of life from one score.
+
+To avoid construct overlap:
+- Axis 3 asks what kind of self exists.
+- Axis 7 asks what justifies an action when outcomes and duties conflict.
+- Axis 8 asks whether moral principles apply universally.
+- Axis 9 asks how individual autonomy/rights should be weighed against shared goods and relational obligations in collective decisions.
+
+If the team cannot write clear items that isolate this trade-off, remove the dimension rather than retain a vague "individual versus community" scale.
 
 
 #### Axis 8 — Ethics: universality and moral objectivity
