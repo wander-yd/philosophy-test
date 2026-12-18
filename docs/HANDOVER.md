@@ -1,77 +1,74 @@
 # Handover for the next assistant
 
-Status date: 2026-12-19. The repository copy is the source of truth; any chat or Claude Docs copy of the design is a reading copy.
+Status date: 2026-12-19. The repository copy is the source of truth; chat summaries are not authoritative.
 
 ## In one paragraph
 
-The philosophy test is designed but not built. The repository holds a README, the design in English and Traditional Chinese, and these agent files. There is no application code, no dependency file and no deployment. The next piece of work is build step 1 (project setup), and it needs the owner's "go".
+The philosophy test is in the design phase and has no application code, dependency file, or deployment. PR #1 (agent handover) is already merged. Draft PR #2 contains a diagnostic methodology review and a research-backed design revision proposal. The next action is owner review of that proposal; do not start question writing or application implementation yet.
 
 ## What exists
 
 | File | What it is |
 |---|---|
-| `README.md` | One-paragraph description and links |
-| `docs/DESIGN.md` | The design and the eight build steps (English) |
-| `docs/DESIGN.zh-TW.md` | The same design in Traditional Chinese |
-| `AGENTS.md` | Rules and code map for assistants |
-| `docs/decisions.md` | Settled decisions, dated |
-| `docs/progress.md` | Open work, one line each |
+| README.md | Project summary and links |
+| docs/DESIGN.md | Original English design draft |
+| docs/DESIGN.zh-TW.md | Original Traditional Chinese design draft |
+| docs/METHODOLOGY_REVIEW.md | Diagnostic desk review of the original design |
+| docs/DESIGN_REVISION.md | Research-backed proposal for revising the design; not owner-approved |
+| AGENTS.md | Project-specific rules and code map |
+| docs/decisions.md | Settled project choices |
+| docs/progress.md | Current open work |
 
-## Settled
+## Owner-confirmed product direction
 
-See `docs/decisions.md`. In short: philosophy first, aesthetics later on the same engine; independent reimplementation with no content from 12 Axes; the design lives in this repository.
+These choices were explicitly confirmed in conversation on 2026-12-19:
 
-## Proposed in the design, not yet confirmed by the owner
+- Core purpose: match users to philosophical schools and thinkers; exploration is secondary.
+- Primary content: philosophical positions; thinking approach is secondary and should not distort the main matches.
+- Results: independent school and thinker matches plus a multidimensional philosophy profile.
+- Target scope: global philosophical traditions, provided reliable scholarship and qualified review are available; otherwise a Western-first first release is acceptable.
+- Target scale: 20–30 school/tradition profiles, with no forced quota.
+- Include religious philosophy on the basis of philosophical arguments and systems, not the user's religious identity.
 
-Treat these as the working plan, and ask only if a step needs one of them to change.
+The principle that a thinker may be matched independently of school membership is already part of the original design and does not need another owner decision.
 
-- 12 axes, each a spectrum with two named poles (listed in `docs/DESIGN.md`).
-- A bank of 96 statements, 8 per axis, 4 per pole. Versions: Quick 24, Standard 48, Deep 96.
-- Five-point answer scale counted as -2, -1, 0, +1, +2. Axis score = 50 + 50 times the weighted mean of signed answers.
-- Matching by four measures (closeness, direction, intensity, outlier), blended with equal starting weights of 0.25.
-- About 20 schools and 20 thinkers as profiles, with vectors set by us.
-- Static site, all scoring in the browser, share link in the URL fragment.
+## Still provisional
 
-## Open: needs the owner
+The following are design proposals, not confirmed implementation decisions:
 
-| Question | Recommendation | Blocks |
-|---|---|---|
-| Language: bilingual at launch, or Traditional Chinese first | Decide before step 2; bilingual doubles writing and proofreading | Step 2 |
-| Site name | None yet | Step 8 |
-| License for our own code | MIT | Step 1 (the `LICENSE` file) |
-| Stack | Vite, React and TypeScript, deployed as a static site on Vercel | Step 1 |
-| Whether to confirm the design as written | Ask once after the questions above | Everything |
+- The number and definitions of axes. The original 12-axis set is under review; do not preserve 12 if the concepts do not support it.
+- The final list and granularity of school/tradition and thinker profiles.
+- The matching baseline and treatment of uncertain or missing profile evidence.
+- The question bank, response options and bilingual review protocol.
+- Launch language, site name, code licence and technical stack.
+
+See docs/DESIGN_REVISION.md for the current recommendations and evidence. Do not turn a proposed recommendation into a settled decision until the owner accepts the design.
 
 ## Next action
 
-Build step 1: project setup. Post this plan first and wait for "go".
+Owner reviews [PR #2](https://github.com/wander-yd/philosophy-test/pull/2), especially docs/DESIGN_REVISION.md. The assistant should explain the proposal in small portions and ask only about choices that materially change product direction or how the user experiences the quiz. Researchable methods and reversible implementation details are the assistant's responsibility.
 
-| Step | Model tier and effort | Notes |
-|---|---|---|
-| 1. Project setup | T2 default, medium (Sonnet 5.5) | Mechanical scaffolding. Done when `npm run dev` shows an empty page and a Vercel preview works. Add `LICENSE` only after the owner decides. |
-| 2. Write the data | T3 strong, high (Opus 5.5) | Content design: 96 statements in two languages and about 40 vectors. Needs the language decision. |
-| 3. Engine | T2 high | Pure functions with tests; write the test list in `docs/DESIGN.md` (Testing) first. |
-| 4. Quiz screens | T2 high | Steps 3 and 4 can run in parallel. |
-| 5. Result page | T2 high | Same page must come from a share link. |
-| 6. Share card | T3 high for the riskiest part | PNG export on iOS Safari. Check the library license first. |
-| 7. Pilot and calibrate | The owner runs it; T2 medium for edits | 10 to 15 people. |
-| 8. Launch | T2 medium | Privacy line and README credits in place. |
+After the owner accepts or corrects the construct map:
+1. Record accepted changes in docs/DESIGN.md and docs/DESIGN.zh-TW.md.
+2. Record settled choices in docs/decisions.md with the date.
+3. Build the source-backed profile shortlist and identify the specialist-review gaps.
+4. Only then draft candidate questions and run cognitive/bilingual review.
+5. Plan application setup separately; the present approval does not authorize code or deployment.
 
-Tiers follow the owner's table: a bug that fails twice moves up one tier; the thread that writes a PR merges it.
+## Boundaries and risks
 
-## Risks and things easy to get wrong
-
-- Axes 6 (skepticism and conviction) and 11 (optimism and pessimism) may not be true opposites. The pilot decides; an axis that fails is split into two scales.
-- Axes 7, 8 and 9 overlap. Keep their statements about distinct claims.
-- Profile vectors are interpretation. Do not present them as scholarly fact.
-- Do not look at 12 Axes' code or data to "check" ours. If a number feels familiar, change it.
-- The share-card image library is not chosen. Check its license before adding it.
-- `docs/DESIGN.md` uses LaTeX and a Mermaid diagram. GitHub renders both; other viewers may not.
+- The current design and revision are desk research, not empirical validation or specialist peer review.
+- No actual question bank or profile vectors have been written or validated.
+- No material from RomanCypherpunk/12axes may be copied or adapted. The project may independently use the general idea of multi-axis scoring and distance-based matching.
+- Do not describe similarity scores as probabilities or philosophical identities.
+- Do not treat unknown profile evidence as a neutral midpoint.
+- Do not create a generic "Eastern", "African", or "Indigenous" profile as a substitute for tradition-specific research and qualified interpretation.
+- Do not begin build step 1 until the design has been reviewed and implementation is separately authorized.
 
 ## Resume checklist
 
-1. Read `AGENTS.md`, this file, `docs/decisions.md` and `docs/progress.md`.
-2. Run `git log --oneline` and compare it with `docs/progress.md`. Do not trust a status line over the repository.
-3. If a start or a PR may already exist, check before retrying an action that might have happened.
-4. Post the plan for the next step with model tier and effort, then wait for "go".
-5. After the work, update only your own line in `docs/progress.md` in the same PR, and add any settled choice to `docs/decisions.md` with a date.
+1. Read AGENTS.md, this file, docs/decisions.md, docs/progress.md and the current design proposal.
+2. Check the live PR and current branch before making changes; do not trust stale chat status.
+3. Post a short plan and wait for "go" before any new work outside an already approved bounded scope.
+4. Do not ask implementation-detail questions. Research, decide reversible details and document them.
+5. Do not claim that specialist review, empirical validation, build, or deployment happened unless repository evidence proves it.
