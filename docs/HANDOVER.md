@@ -92,10 +92,16 @@ Read [AXIS_SPECIFICATION.md](AXIS_SPECIFICATION.md) as the current detailed cand
 
 The specification reuses the 12 Axes product pattern and established construct/content review, cognitive interviewing, pilot item analysis and matching audits. It does not authorize question-bank production or implementation.
 
+## Targeted thinker coverage audit
+
+Completed a bounded thinker-level audit for Axes 2, 3, 5, 8, 9, 10 and 11; findings and specialist starting sources are recorded in `docs/PROFILE_COVERAGE_MATRIX.md` §9 and reflected in `docs/AXIS_SPECIFICATION.md`. Key outcomes: Axis 3 has clear thinker-level contrast and is useful for thinker matching; Axis 2 has clear Aristotle/Whitehead anchors but cross-tradition analogies remain unproven; Axis 5 is a narrow mixed-source summary whose profile tags may be more useful than its score; Axis 8 has a real Mohist/Confucian contrast but needs three-part coding; Axis 9's “common good” endpoint is too broad and needs owner review; Axis 10 should distinguish objectivist, subjectivist and hybrid accounts; Axis 11 has direct specialist historical coverage but needs a third-position tag for contested thinkers.
+
+No new owner decisions are recorded. No question bank, numeric vectors or code were created.
+
 ## Still provisional
 
 - Final construct count and owner approval of the revised axis dispositions.
-- Targeted thinker-level coverage for Axes 3, 10 and 11, and stronger profile-specific evidence for Axes 2, 5, 8 and 9.
+- Owner review of the proposed Axis 9 and Axis 10 wording, plus the provisional status of Axes 2, 3 and 5.
 - How each non-linear position is presented in its one poster row without distortion.
 - How to preserve non-linear positions through conditional questions and tags while producing one honest display position.
 - Whether optimism/pessimism remains core or moves to optional profile metadata.
@@ -112,8 +118,8 @@ See [DESIGN_REVISION.md](DESIGN_REVISION.md), [RESEARCH_SOURCE_AUDIT.md](RESEARC
 1. Owner review [AXIS_SPECIFICATION.md](AXIS_SPECIFICATION.md), especially the candidate endpoints, Axis 1's non-linear display treatment and the conditional status of Axis 7.
 2. Revise or approve the candidate axis set; remove any axis that fails profile coverage or duplicates another construct. Do not silently change prior owner decisions.
 3. Review the refined dispositions in `docs/AXIS_SPECIFICATION.md` alongside the corrected qualitative matrix in `docs/PROFILE_COVERAGE_MATRIX.md`.
-4. After the owner accepts the construct map, prepare a source-backed school/tradition and thinker shortlist with profile scope, primary sources and confidence notes.
-5. Obtain specialist review for under-covered traditions before claiming global coverage.
+4. Review the thinker-level audit in `docs/PROFILE_COVERAGE_MATRIX.md` §9 and the proposed Axis 9/10 wording in `docs/AXIS_SPECIFICATION.md`.
+5. After construct approval, obtain specialist review for under-covered traditions before claiming global coverage.
 6. Draft candidate questions and conduct cognitive/bilingual review only after constructs and profile scope are stable.
 7. Plan application setup separately; no current approval authorizes code or deployment.
 
