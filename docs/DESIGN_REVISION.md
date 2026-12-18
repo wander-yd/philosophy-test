@@ -193,7 +193,7 @@ Wikipedia and unsourced popular summaries may help locate terms but should not b
 ### Method and measurement references
 
 - AERA, APA, & NCME (2014), *Standards for Educational and Psychological Testing*: https://www.testingstandards.net/ — validity evidence and limits on score interpretation.
-- International Test Commission, *Guidelines for Translating and Adapting Tests*: https://www.intestcom.org/page/16 — adaptation across language and cultural contexts.
+- International Test Commission, *Guidelines for Translating and Adapting Tests*: https://www.intestcom.org/page/14 — adaptation across language and cultural contexts.
 - Clark & Watson (2019), "Constructing validity: New developments in creating objective measuring instruments", *Psychological Assessment*, 31, 1412–1427. DOI: https://doi.org/10.1037/pas0000626
 - Boateng et al. (2018), "Best Practices for Developing and Validating Scales for Health, Social, and Behavioral Research: A Primer", *Frontiers in Public Health*. DOI: https://doi.org/10.3389/fpubh.2018.00149
 - Koller, Levenson, & Glück (2017), "What Do You Think You Are Measuring?", *Frontiers in Psychology*. DOI: https://doi.org/10.3389/fpsyg.2017.00126
