@@ -1,6 +1,6 @@
 # Handover for the next assistant
 
-Status date: 2026-12-19. The repository copy is the source of truth.
+Status date: 2026-12-19. The latest axis refinement is in the current branch; use the GitHub branch copy as the source of truth. The repository copy is the source of truth.
 
 ## In one paragraph
 
@@ -82,7 +82,7 @@ Created `docs/PROFILE_COVERAGE_MATRIX.md` with a first-pass set of 20 profiles a
 
 ## Axis review and refinement
 
-The first coverage audit has been reviewed and incorporated into `docs/AXIS_SPECIFICATION.md` and `docs/PROFILE_COVERAGE_MATRIX.md`. Current recommendation: retain Axis 1 with named non-linear states; provisionally retain Axes 2, 3 and 10 pending stronger profile evidence; retain Axes 4, 5, 6, 8, 9 and 11 under their narrowed definitions; defer Axis 7 from scored results unless matching value is demonstrated. No merges are currently justified. In particular, generic social-order language is not evidence for Axis 9, and flourishing/liberation is not evidence for Axis 10. Axis 11 remains in the candidate core because of the owner's earlier decision; the current sample simply lacks targeted thinker coverage.
+Reviewed and refined the matrix and specification. Current recommendation: retain Axis 1 with named non-linear states; provisionally retain Axes 2, 3 and 10 pending stronger profile evidence; retain Axes 4, 5, 6, 8, 9 and 11 under narrowed definitions; defer Axis 7 from scored results unless matching value is demonstrated. No merges are currently justified. Generic social-order language is not evidence for Axis 9, and flourishing/liberation is not evidence for Axis 10. Axis 11 remains in the candidate core under the owner's earlier decision; the current sample lacks targeted thinker coverage.
 
 This is a proposal refinement, not a change to `decisions.md`. No questions, numeric vectors or application code were created.
 
