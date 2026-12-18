@@ -1,0 +1,230 @@
+# Design revision proposal
+
+Status: research-backed proposal; not owner-approved  
+Date: 2026-12-19  
+Purpose: translate the current design and preliminary methodology review into a coherent, low-maintenance product specification before question writing or implementation.
+
+> This document proposes changes. It does not silently replace the owner's decisions or approve a new axis set. The existing **docs/DESIGN.md** remains the current draft until the owner accepts this proposal.
+
+## 1. Product contract
+
+### Owner-confirmed direction
+
+- **Primary purpose:** match users to philosophical schools and thinkers; self-exploration is a supporting purpose.
+- **Primary subject:** philosophical positions. Thinking approach is secondary and must not distort school/thinker matching.
+- **Results:** independent school and thinker matches, alongside a multidimensional philosophy profile.
+- **Scope:** global philosophical traditions are the target. The first release may be Western-first if reliable scholarship and qualified review are not available for broader coverage.
+- **Initial scale:** aim for 20–30 school/tradition profiles, without treating that range as a quota.
+- **Religious philosophy:** include philosophical traditions and arguments, not religious identity or affiliation.
+
+### Product claim
+
+Describe the product as an **exploratory philosophy-orientation quiz**. It summarizes how a person's responses compare with selected philosophical positions and scholarly interpreted profiles.
+
+Do not claim that it discovers a person's true philosophical identity, diagnoses personality or worldview quality, measures a validated and exhaustive philosophical space, or determines what a tradition or thinker "really believes" through one numerical vector.
+
+Preferred result language: "Your answers are closest to these profiles within this version of our curated library." Explain that profiles are editorial interpretations based on stated sources and may be contested by scholars.
+
+### Two distinct result layers
+
+1. **Philosophical positions (primary):** responses to defined philosophical questions create the main user profile and drive school/thinker matching.
+2. **Thinking approach (secondary):** a separate, clearly labelled reflection layer may describe how the user approaches philosophical inquiry (for example, comfort with uncertainty or preferred kinds of justification). Do not mix these indicators into the primary philosophy vector unless a defensible construct and explicit rationale are developed.
+
+A person's positions do not need to form one internally consistent school. The product should show cross-tradition affinities and tensions rather than force a single identity.
+
+## 2. Construct map: revise before writing items
+
+A score axis is not justified merely because two ideas are commonly contrasted. A bipolar scale assumes that both poles are endpoints of one dimension. If a person can coherently endorse both, neither, or different versions of each, a single line hides meaningful distinctions.
+
+The number of dimensions is **provisional**. Keep 12 only if the revised construct definitions support 12 usable dimensions. Do not invent an opposite pole to preserve the number.
+
+| Current axis | Conceptual problem | Proposed treatment |
+|---|---|---|
+| 1. Materialism ↔ Idealism | Broad metaphysical families; dualism, neutral monism and domain-specific forms do not sit neatly on one line. | Narrow the question to a defined claim about the fundamental nature of reality. Record major alternatives rather than silently putting them at 50. |
+| 2. Determinism ↔ Free will | Not opposites: compatibilists argue that free will can coexist with determinism. "Free will" also has multiple definitions. | Split causal determinism from accounts of agency/control. Treat compatibilism as a coherent combination, not a midpoint. |
+| 3. Substantial self ↔ No-self / constructed self | Persistence of a self, Buddhist no-self arguments, and social/psychological construction are different claims. | Separate persistence/identity over time from how the self is constituted. Do not equate "constructed" with "nonexistent". |
+| 4. Rationalism ↔ Empiricism | Reason and experience are both used; the axis can mix source of knowledge, justification and method. | Narrow to a specified epistemic question, and define what priority means. Avoid treating the poles as mutually exclusive habits. |
+| 5. Realism ↔ Constructivism | These terms change meaning by domain (metaphysics, science, ethics, social categories). | Specify the target domain and exact claim. Split by domain where necessary; do not equate constructivism with denying reality. |
+| 6. Skepticism ↔ Conviction | Skepticism is a method/stance; conviction is confidence in a belief. A careful skeptic can hold strong evidence-based convictions. | Separate willingness to suspend judgment from confidence in a specified claim. |
+| 7. Consequences ↔ Duties/rules | A contrast between ethical justifications, but leaves out virtue, care, pluralist and mixed accounts. | Retain as a narrow conflict question: what primarily justifies an action when outcomes and duties pull apart? Make room for plural or context-sensitive positions. |
+| 8. Universal ↔ Relative morality | Universal application, moral objectivity and cultural relativism are different issues. | Separate scope (who a norm applies to) from truth/authority (whether moral validity depends on a person or culture). Define which form of relativism is meant. |
+| 9. Individual first ↔ Community first | A priority in conflict, not a complete political or ethical identity. Both can matter to one person. | Retain as a concrete priority-under-conflict construct. Avoid inferring a complete ideology from it. |
+| 10. Meaning found ↔ Meaning created | Objective purpose, religiously grounded meaning, personal meaning-making and existential accounts overlap but are not one simple opposition. | Split belief in mind-independent/objective purpose from the role of human agency in making meaning, or narrow to one clearly stated question. |
+| 11. Optimism ↔ Pessimism | Often a prediction/outlook rather than a philosophical position; people can be optimistic in one domain and pessimistic in another. | Remove from the core philosophy vector. Consider a separate optional outlook reflection only if the product later needs it. |
+| 12. Order/structure ↔ Flux/chaos | Order and change can coexist; "chaos" has technical and colloquial meanings. | Reframe only if a clear metaphysical construct is intended, such as substance/stability versus process/becoming. Do not use "chaos" as a synonym for change. |
+
+### Additional domain coverage to check
+
+The current axes are heavy on individual metaphysics and ethics. Before finalizing the construct map, check whether the product meaningfully represents:
+- epistemology and standards of knowledge;
+- metaphysics and personal identity;
+- ethics and moral reasoning;
+- social/political philosophy and the relation between persons and communities;
+- philosophy of religion and arguments about ultimate reality;
+- meaning, existence, and value.
+
+This is a coverage review, not a requirement to create one axis per domain. Some traditions do not separate these topics in the same way as modern academic departments.
+
+### Required definition card for every retained construct
+
+Before drafting statements, each construct needs:
+1. Exact question being measured.
+2. Plain-language meaning of higher and lower scores.
+3. Explicit exclusions: what this construct does not measure.
+4. Coherent positions that should not be collapsed into either endpoint.
+5. Whether it is bipolar, multidimensional, domain-specific, or better represented as categories/branches.
+6. Primary scholarly sources and a short rationale.
+
+**Gate:** no item writing for a construct until its definition and boundaries have been reviewed. A specialist may recommend splitting or removing it.
+
+## 3. Global profile library
+
+### Inclusion principle
+
+Global coverage is the target, but representation must not become tokenism. A tradition is included only when the team can define the profile at a defensible level, identify reputable scholarship and relevant primary sources, and obtain competent review of its interpretation.
+
+If a tradition lacks adequate sources or a suitably knowledgeable reviewer for this release, mark it as **not yet covered**. Do not substitute a generic "Eastern", "African", "Indigenous", or "religious" vector. If global coverage cannot meet this bar in time, release a clearly labelled Western-first library rather than overstate coverage.
+
+### Candidate pool for research, not a promised launch list
+
+The following are starting points for a source-and-expertise audit. Inclusion remains conditional.
+
+| Area | Candidate profiles / traditions | Main caution |
+|---|---|---|
+| Ancient Mediterranean | Platonism; Aristotelian philosophy; Stoicism; Epicureanism; Pyrrhonian skepticism | Distinguish schools and periods; do not reduce each thinker to a single doctrinal slogan. |
+| Modern and contemporary European/North American | Rationalist traditions; empiricism; Kantian/critical philosophy; utilitarianism; virtue ethics; existentialism; pragmatism; phenomenology | These are not all the same kind of profile: some are methods, some ethical theories, some broad movements. Define comparable profile units. |
+| Chinese and East Asian | Classical Confucian traditions; Mohism; Lao-Zhuang Daoist philosophy; the Fa tradition (often labelled "Legalism"); Neo-Confucian traditions; selected Chinese Buddhist schools | "Chinese philosophy" is not one position. "Legalism" is a historically loaded label; branches and periods matter. Do not conflate Daoist philosophy with Daoist religious institutions. |
+| South Asian | Nyāya epistemology; Sāṃkhya; Advaita Vedānta; Madhyamaka Buddhism; Jain philosophy / anekāntavāda; selected Buddhist Abhidharma traditions | Traditions have internal debates and distinct metaphysical/epistemic commitments. "Indian philosophy" is not one profile. |
+| Arabic, Islamic and Persianate | Avicennian falsafa; Muʿtazilite kalām; Ashʿarite kalām; Suhrawardian Illuminationism; Averroist philosophy | Do not collapse falsafa and kalām into one "Islamic philosophy" profile. Religious identity is not the construct. |
+| Africana and African traditions | Specific, well-sourced work on Ubuntu-related relational ethics; specific Yoruba philosophical concepts or named thinkers where appropriate | "Africana philosophy" is an umbrella field, not a single school. Ubuntu is not one uniform doctrine shared by every African culture. Require region- and language-aware specialist review. |
+| Latin American | Philosophy of Liberation and selected named thinkers/traditions | Do not treat Latin American philosophy as a single worldview. Identify the movement, period and internal disagreements. |
+| Indigenous traditions | Only named, community-/nation-specific traditions with appropriate scholarly and community-aware sources | Never create a generic Indigenous profile. Respect distinct knowledge systems, local terminology, context and authority to interpret. |
+
+This candidate pool is larger than the eventual first release. Select 20–30 only if the evidence and review capacity justify that many. If not, publish fewer profiles and state the coverage boundary.
+
+### Profile units and evidence records
+
+Maintain two independent ranking sets:
+- **Schools/traditions:** a defined school, movement, or branch, with its time period and scope.
+- **Thinkers:** an individual represented through a specified body of work or period.
+
+A thinker may cross schools, disagree with their contemporaries, or change their views. Show historical affiliations as context, not as a rule that forces the thinker into one school vector.
+
+Each profile record should contain:
+- stable ID, display name and language variants;
+- type (school/tradition or thinker);
+- scope, period, branches included and excluded;
+- primary texts and reputable secondary scholarship, with edition/section/page where practical;
+- rationale for each supported construct position;
+- evidence status per construct: supported, contested, mixed, or not established;
+- confidence/evidence strength stored separately from the position value;
+- two independent readings/codings where feasible, reviewer expertise, disagreement notes and adjudication.
+
+A value of 50 must mean a supported middle/balanced position. **Unknown or insufficiently evidenced is not 50.** Store it as unknown and exclude that dimension from the profile's comparison, while visibly reporting evidence coverage. Do not blindly average two incompatible raters.
+
+## 4. Matching and result interpretation
+
+### Recommended first baseline
+
+Do not launch with four arbitrary measures blended at equal weights. The current proposed measures partly duplicate one another (average absolute gap and maximum single-axis gap), while centered cosine similarity has a zero-vector edge case when all user scores are 50.
+
+Use a transparent **mean absolute distance over supported, comparable constructs** as the first baseline candidate. It is easy to explain and test. Treat it as a baseline, not a validated truth. Compare more complex measures only if they add a distinct, pre-specified interpretation and improve fixed test cases.
+
+Implementation requirements:
+- match schools and thinkers independently;
+- compare only constructs with adequate profile evidence;
+- never replace missing profile evidence with 50;
+- report profile evidence coverage alongside the match;
+- test ties, zero/missing information, all-middle responses and sensitivity to reasonable coding changes;
+- check whether rankings change substantially when uncertain profile assignments are excluded or shifted within their defensible range;
+- do not tune weights until outputs "feel right"; specify test cases and criteria first.
+
+A match score is a relative output of the chosen formula, **not a probability that the person belongs to a school**. A first-versus-second gap is a ranking margin, not calibrated confidence. Use labels such as "closest matches" and "match separation" only when their meaning is explained.
+
+### Do not erase mixed or uncertain answers
+
+The current design assigns "unsure" a numerical zero. That merges at least three different response states:
+- genuinely balanced / neither side;
+- mixed or context-dependent;
+- not enough knowledge or unable to judge.
+
+For the first item format, retain an ordered agree–disagree response scale, but make **"I don't know enough to answer" a separate non-scoring response**. Where a question is genuinely context-dependent, write a more specific scenario or record that state separately; do not force it into the scale's midpoint. Interpret middle scores cautiously and show answer coverage. Avoid calling 50 "neutral" unless the response pattern supports that interpretation.
+
+## 5. Question and bilingual review protocol
+
+No statements are drafted in this proposal. Once the construct map is approved:
+
+- Start with a broader candidate pool than the intended final bank; keep or remove items based on construct coverage and comprehension evidence, not just numerical convenience.
+- Each item expresses one claim, uses everyday language, avoids school names and specialist knowledge, and does not smuggle in two claims or a moral judgement.
+- Map each item to one primary construct. Do not introduce secondary cross-loadings in V1 without a clear theoretical reason.
+- Test reverse-keyed wording for comprehension effects; balanced keying does not automatically remove agreement bias and can introduce confusing language.
+- Review English and Traditional Chinese for conceptual equivalence, not literal word matching. Keep a record of translation choices and terms that lack a clean equivalent.
+- Conduct cognitive interviews in both languages. Ask participants to explain what they thought the statement meant and how they chose their response.
+- Make "not enough information" distinct from a meaningful middle response. Use context-specific items rather than asking respondents to resolve philosophical ambiguities that scholars themselves debate.
+
+The International Test Commission's adaptation guidelines are relevant as a process reference, but this project is creating original items rather than translating a validated source instrument. Translation alone does not establish equivalence.
+
+## 6. Staged quality and validation plan
+
+Keep claims proportional to evidence.
+
+| Stage | Work | What it can establish | What it cannot establish |
+|---|---|---|---|
+| 1. Construct review | Define constructs, map coverage and alternatives; invite relevant philosophy expertise | Defensible content boundaries and obvious gaps | Statistical structure or reliability |
+| 2. Item review | Independent expert review of item-to-construct fit; bilingual review | Content relevance and interpretation risks | Population-level measurement quality |
+| 3. Cognitive pre-test | Think-aloud/debriefing with a small diverse group in each launch language; 10–15 can be a first issue-finding round | Comprehension, response-option use, confusing language and completion problems | Validation, stable factor structure, representativeness |
+| 4. Usability pilot | Test completion time, missing answers, navigation and result comprehension | Whether the product flow is usable and understandable | Psychometric validity |
+| 5. Measurement study, only if needed | Pre-register intended claims and analyses; collect a sample sized for those analyses; examine internal structure, reliability, convergent/discriminant evidence, test–retest and language equivalence where relevant | Evidence for specific, bounded measurement claims | Universal validity across traditions, languages or populations |
+
+A 10–15 person pilot is not a validation study. It is useful for finding issues, but small pre-tests can miss common problems. Perneger et al. (2014) recommend 30 as a default for their questionnaire pre-test context; that is not a universal sample-size rule. If the project later claims psychometric quality, sample size must follow the planned model and design. Do not use a single correlation threshold (for example, 0.7) as an automatic rule to merge axes. Use theory, item content and appropriate quantitative evidence together.
+
+For bilingual use, do not interpret differences between language groups as philosophical differences until item interpretation and relevant measurement equivalence have been examined.
+
+## 7. Sources and review standard
+
+Prefer:
+1. primary philosophical texts in reputable editions, interpreted in context;
+2. peer-reviewed scholarship and academic-press books;
+3. specialist reference works (for example, the Stanford Encyclopedia of Philosophy and Internet Encyclopedia of Philosophy) for entry points and bibliographies;
+4. regional and language-specific scholarship, not only English-language summaries.
+
+Wikipedia and unsourced popular summaries may help locate terms but should not be the evidence basis for vectors. For Indigenous and other living traditions, published texts alone may not be sufficient; local authority, community context and appropriate consultation matter.
+
+### Method and measurement references
+
+- AERA, APA, & NCME (2014), *Standards for Educational and Psychological Testing*: https://www.testingstandards.net/ — validity evidence and limits on score interpretation.
+- International Test Commission, *Guidelines for Translating and Adapting Tests*: https://www.intestcom.org/page/16 — adaptation across language and cultural contexts.
+- Clark & Watson (2019), "Constructing validity: New developments in creating objective measuring instruments", *Psychological Assessment*, 31, 1412–1427. DOI: https://doi.org/10.1037/pas0000626
+- Boateng et al. (2018), "Best Practices for Developing and Validating Scales for Health, Social, and Behavioral Research: A Primer", *Frontiers in Public Health*. DOI: https://doi.org/10.3389/fpubh.2018.00149
+- Koller, Levenson, & Glück (2017), "What Do You Think You Are Measuring?", *Frontiers in Psychology*. DOI: https://doi.org/10.3389/fpsyg.2017.00126
+- Perneger et al. (2014), "Sample size for pre-tests of questionnaires", *Quality of Life Research*. DOI: https://doi.org/10.1007/s11136-014-0752-2
+- Furr (2008), "A Framework for Profile Similarity: Integrating Similarity, Normativeness, and Distinctiveness", *Journal of Personality*. DOI: https://doi.org/10.1111/j.1467-6494.2008.00521.x
+- Carlier et al. (2024), "A Comparison of Measures for Assessing Profile Similarity in Dyads", *Psychologica Belgica*. DOI: https://doi.org/10.5334/pb.1297
+
+### Philosophy reference starting points
+
+These are starting points for research and profile sourcing, not substitutes for primary texts or domain specialists:
+
+- Compatibilism and free will: https://plato.stanford.edu/entries/compatibilism/
+- Chinese ethics: https://plato.stanford.edu/entries/ethics-chinese/
+- Daoism: https://plato.stanford.edu/entries/daoism/
+- Mohism: https://plato.stanford.edu/entries/mohism/
+- Chinese Legalism / Fa tradition: https://plato.stanford.edu/entries/chinese-legalism/
+- Madhyamaka: https://plato.stanford.edu/entries/madhyamaka/
+- Jain philosophy: https://plato.stanford.edu/entries/jainism/
+- Indian epistemology: https://plato.stanford.edu/entries/epistemology-india/
+- Arabic and Islamic philosophy of religion: https://plato.stanford.edu/entries/arabic-islamic-religion/
+- Ibn Sina: https://plato.stanford.edu/entries/ibn-sina/
+- Suhrawardi: https://plato.stanford.edu/entries/suhrawardi/
+- Africana philosophy: https://plato.stanford.edu/entries/africana/
+- Latin American philosophy: https://plato.stanford.edu/entries/latin-american-philosophy/
+
+## 8. Proposed sequence and stop point
+
+1. Owner reviews this proposal and the diagnostic **docs/METHODOLOGY_REVIEW.md**.
+2. Resolve only material changes to product direction. Reversible implementation details stay with the project agent.
+3. After the construct map is accepted, prepare a source-backed profile shortlist and seek specialist review where needed.
+4. Only then draft candidate questions and run bilingual cognitive review.
+5. Implement the simplest scoring baseline after the constructs and data contract are stable.
+
+**Current stop point:** design proposal ready for owner review. No question bank, profile vectors, technical stack, application code, deployment, or psychometric validation has been produced by this work.
