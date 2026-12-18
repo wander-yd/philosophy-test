@@ -130,3 +130,47 @@ The 12 Axes design patterns were checked against the repository areas previously
 - `profile-audit/README.md` — profile audit and matching context.
 
 These references are for understanding the general design pattern only. The philosophy test must be independently authored and implemented.
+
+
+## 10. Verified implementation audit: what 12 Axes actually does
+
+This section records a source-level inspection of the public `RomanCypherpunk/12axes` repository at commit `af729fdfe98815ce94c537f20ee965fcd7b6cf33` (2026-12-18). It distinguishes observed implementation from assumptions in our earlier mapping. This is an architectural audit, not a claim that the reference system is scientifically valid or that its current tests passed in this session.
+
+### Observed patterns
+
+- **One shared item model:** users and profile auditors work from the same underlying question pool. Profile answers are retained as auditable source data and transformed into profile vectors, rather than treating a profile vector as an unexplained hand-entered number.
+- **Independent profile audit:** profiles are assessed separately, with the same questions and a recorded rationale/brief for each dimension. The workflow preserves raw answers and audit history.
+- **Conditional branches:** decision trees provide distinctions that ordinary statements may not capture. Only terminal choices contribute score effects; a terminal choice may affect more than one dimension. The implementation has explicit validation and scoring tests for branch paths, skipped branches and invalid choices.
+- **Weighted aggregation:** ordinary items and conditional responses contribute to dimension scores through a weighted aggregation. This is an implementation pattern only; its scoring details and calibration are not reusable project content.
+- **Separate matching catalogues:** each profile collection is ranked independently. The reference includes multiple similarity components rather than relying on one distance alone.
+- **A real validation pipeline:** profile checks include schema/completeness, neutral-response rates, axis direction against anchor profiles, near-duplicate detection and consistency checks against related profile metadata. The project documents cases where structurally valid profiles were substantively wrong.
+- **Benchmark tests:** the source includes tests for identical vectors, opposite directions, centre/neutral cases, outliers, mild-versus-extreme matches and synthetic recovery/stability under generated noise. These test software and chosen benchmark properties; they do not establish construct validity or external predictive validity.
+
+### Reuse map for Philosophy Test
+
+| Component / pattern | Decision | Why / test required |
+|---|---|---|
+| Independent multi-dimensional profile | **Reuse the principle; adapt the dimensions** | Already matches the product requirement. Preserve one primary display axis per approved module; use tags/branches for distinctions that do not fit honestly on the poster. |
+| Same item pool for users and profiles | **Test before adopting** | It could improve comparability and auditability, but creates a large profile-rating workload and risks asking historical thinkers to answer modern wording. Compare it on a small, diverse sample against evidence-coded profile positions before committing. |
+| Independent, recorded profile assessment | **Adapt** | Preserve source references, scope/period, rationale, uncertainty, raw judgments and reviewer disagreements. Do not infer a thinker's answer merely from a school label. |
+| Conditional question trees | **Adapt selectively** | Use only where a real philosophical distinction is otherwise hidden (for example, different theories of agency). Test whether each branch changes a useful match or merely adds noise. Do not create a single exclusive archetype identity. |
+| Weighted axis aggregation | **Build independently after item design** | Use project-authored items and scoring rules. Distinguish unknown/insufficient evidence from a substantive midpoint. Test missing answers, uneven evidence and non-linear/categorical positions. |
+| Multi-component similarity matcher | **Test against a simple baseline** | Start with a transparent distance baseline. Keep extra components only if prewritten philosophical match cases show a distinct improvement without creating pathological rankings. Do not reuse the reference formula or calibration. |
+| Profile validation pipeline | **Adapt** | Retain structural checks, source/evidence checks, anchor-direction checks, duplicate/near-duplicate warnings, cross-profile coherence checks and an audit trail. Philosophy-specific anchors and criteria must be independently justified. |
+| Synthetic matching benchmarks | **Adapt** | Test self-recovery, plausible-neighbour ranking, mirrored/opposite cases, centre cases, single-axis outliers, small answer perturbations and robustness to unknown dimensions. These are engineering checks, not scientific validation. |
+| Short/long forms and share card | **Reuse the product pattern** | Preserve a common bank and compact share-card result, but set lengths only after construct and item testing. |
+
+### Concrete fit tests before choosing a profile/scoring architecture
+
+1. Select a deliberately small but varied set of schools/traditions and thinkers, including at least one hybrid or contested case and one thinker whose views changed over time.
+2. Independently produce each profile in two ways: (a) source-led, evidence-coded axis judgments; and (b) responses to an original shared item set, if a small pilot item set exists.
+3. Compare the outputs dimension by dimension. Record where they agree, where the item wording forces a false answer, and where an item cannot be answered from the historical evidence.
+4. Check whether the shared-item route adds reproducibility and auditability sufficient to justify its time cost. If not, keep source-led coding and borrow only the independent-review, evidence-trail and validation gates.
+5. Before selecting a matcher, define expected rankings for a small set of explicit user/profile scenarios. Compare a simple distance baseline with any more complex candidate using the same scenarios.
+6. Reject any added branch, score or matcher component that does not improve a prewritten test case or resolve a documented construct problem.
+
+**Current result:** reuse the high-level product and quality-control patterns; do not yet commit to the same-item profile questionnaire or a multi-component matching formula. Our current profile-coverage research is a conceptual stress test, not a substitute for this future item/profile pilot. No question bank, numeric profile vectors, scorer, application code or calibration is authorised by this audit.
+
+### Licence and provenance boundary
+
+The inspected repository's `LICENSE` explicitly states that the repository is not open source and limits reuse. Treat the inspection as read-only research. The table above records general workflow lessons in original wording; do not transfer protected implementation, content or calibration. Record the reference repository and inspected commit whenever this audit is revisited.
