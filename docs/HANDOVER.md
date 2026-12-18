@@ -1,10 +1,10 @@
 # Handover for the next assistant
 
-Status date: 2026-12-19. The repository copy is the source of truth; chat summaries are not authoritative.
+Status date: 2026-12-19. The repository copy is the source of truth.
 
 ## In one paragraph
 
-The philosophy test is in the design phase and has no application code, dependency file, or deployment. PR #1 (agent handover) is already merged. Draft PR #2 contains a diagnostic methodology review and a research-backed design revision proposal. The next action is owner review of that proposal; do not start question writing or application implementation yet.
+The philosophy test is in the design phase. There is no application code, dependency file, or deployment. PR #1 (agent handover) is merged. Draft PR #2 contains the diagnostic methodology review and a research-backed design proposal. The owner has now confirmed a compact-design principle: aim for roughly 10–12 broad, meaningful dimensions; represent philosophical nuance mainly through profile labels, explanations and evidence notes; split dimensions only when independent scores materially improve useful matching. The next task is to reassess prior proposed splits under this principle, not to continue adding axes automatically.
 
 ## What exists
 
@@ -14,70 +14,75 @@ The philosophy test is in the design phase and has no application code, dependen
 | docs/DESIGN.md | Original English design draft |
 | docs/DESIGN.zh-TW.md | Original Traditional Chinese design draft |
 | docs/METHODOLOGY_REVIEW.md | Diagnostic desk review of the original design |
-| docs/DESIGN_REVISION.md | Research-backed proposal for revising the design; not owner-approved |
+| docs/DESIGN_REVISION.md | Research-backed proposal, including the compact-dimension principle; not yet consolidated into the original design |
 | AGENTS.md | Project-specific rules and code map |
-| docs/decisions.md | Settled project choices |
+| docs/decisions.md | Settled product and construct-design decisions |
 | docs/progress.md | Current open work |
 
 ## Owner-confirmed product direction
 
-These choices were explicitly confirmed in conversation on 2026-12-19:
+- Core purpose: match users to philosophical schools and thinkers; self-exploration is a supporting purpose.
+- Primary subject: philosophical positions. Thinking approach is secondary and must not distort the main matches.
+- Results: independent school and thinker matches plus a multidimensional philosophical profile.
+- Scope: global philosophical traditions where reliable scholarship and qualified review are available; Western-first is the fallback, not forced global representation.
+- Initial library: aim for 20–30 school/tradition profiles without a quota.
+- Religious philosophy is included through philosophical arguments and systems, not user religious identity.
+- The quiz should aim for roughly 10–12 broad, meaningful core dimensions, not a fixed quota. Prefer profile-level explanation and labels for nuance. Add scores only when they independently improve useful matching.
 
-- Core purpose: match users to philosophical schools and thinkers; exploration is secondary.
-- Primary content: philosophical positions; thinking approach is secondary and should not distort the main matches.
-- Results: independent school and thinker matches plus a multidimensional philosophy profile.
-- Target scope: global philosophical traditions, provided reliable scholarship and qualified review are available; otherwise a Western-first first release is acceptable.
-- Target scale: 20–30 school/tradition profiles, with no forced quota.
-- Include religious philosophy on the basis of philosophical arguments and systems, not the user's religious identity.
+## Confirmed narrower construct decisions
 
-The principle that a thinker may be matched independently of school membership is already part of the original design and does not need another owner decision.
+These are decisions about conceptual scope, not final wording or item approval:
+
+- **Self:** retain the question of whether a permanent, independent self exists. Do not combine it with personal persistence over time or social/psychological construction.
+- **Consequences versus duties:** retain only as a narrow conflict-priority issue, not a complete map of normative ethics. Represent virtue ethics, care ethics and contractualism in profile descriptions/evidence.
+- **Moral universality:** retain universality/scope for V1; defer the separate metaethical question of moral objectivity/framework-relativity unless later shown to materially distinguish selected profiles.
+- **Individual Autonomy ↔ Common Good:** measure priority between autonomy/rights and common-good claims in genuine collective-decision conflicts.
+- **Philosophical optimism/pessimism:** retain as a philosophical position about the overall value/condition of the world and human existence, not mood, temperament or future expectations.
+- **Substance ↔ Process:** replace Order/Structure ↔ Flux/Chaos; measure which is ontologically more fundamental, not preference for social order.
+
+## Reopened for simplification review
+
+The owner initially approved the following splits, then confirmed the compact-dimension principle. The earlier approvals are therefore provisional pending review; do not treat the splits as automatic:
+
+- **Determinism ↔ Free Will:** first test whether one broad agency construct plus profile labels for compatibilist, libertarian and hard-determinist positions is enough. Keep separate determinism and agency scores only if they independently improve useful matching.
+- **Meaning Found ↔ Meaning Created:** first test whether one broad meaning construct plus subjectivist, objectivist and hybrid profile labels is enough. Keep objective-value and subjective-engagement scores only if they independently improve useful matching.
+- **Materialism ↔ Idealism:** do not automatically create physical-fundamentality and mental-fundamentality scores. Test a single clear broad issue with profile metadata for dualism, neutral monism, panpsychism and forms of idealism.
 
 ## Still provisional
 
-The following are design proposals, not confirmed implementation decisions:
-
-- Axis 2 is approved as two independent dimensions: causal determinism and agency/free-will account. Compatibilism must be representable as a coherent combination.
-- Axis 3 is approved as a narrower permanent/independent-self construct. Personal persistence and social/psychological construction are excluded from that axis and are not added as separate V1 dimensions.
-- Axis 8 is approved as moral universality/scope for V1; metaethical objectivity/framework-relativity is deferred and is not bundled into the same axis.
-- Axis 7 is approved only as a narrow conflict-priority construct: outcomes versus duties when they conflict. It is not a full map of normative ethics; virtue, care and contractualist approaches remain explicit in profile descriptions/evidence.
-- Axis 9 is approved as “Individual Autonomy ↔ Common Good”, limited to priority between individual autonomy/rights and common-good claims in genuine collective-decision conflicts.
-- Axis 10 is approved as two independent dimensions: objective value independent of personal attitudes, and subjective caring/engagement as constitutive of meaning. Cosmic purpose versus personal-life meaning is context, not a score on either axis.
-- Axis 11 is approved as philosophical optimism/pessimism concerning the overall value/condition of the world and human existence, not personality, mood or future-expectation style.
-- Axis 12 is approved as “Substance ↔ Process”, asking whether enduring entities or processes/becoming are more ontologically fundamental; it is not about social order versus chaos.
-- Axis 10 is approved as two independent dimensions: objective value independent of personal attitudes, and subjective caring/engagement as constitutive of meaning. Cosmic purpose versus personal-life meaning is context, not a score on either axis.
-- The remaining axis definitions and total number of dimensions are still under review; do not preserve 12 if the concepts do not support it.
-- The final list and granularity of school/tradition and thinker profiles.
-- The matching baseline and treatment of uncertain or missing profile evidence.
-- The question bank, response options and bilingual review protocol.
+- Final construct count and exact definitions for every axis.
+- Whether each of the three items above needs one score, multiple scores, or a non-linear/profile-level representation.
+- Final list and granularity of school/tradition and thinker profiles.
+- Matching formula and treatment of uncertain or missing profile evidence.
+- Question bank, response scale, item selection and bilingual review protocol.
 - Launch language, site name, code licence and technical stack.
 
-See docs/DESIGN_REVISION.md for the current recommendations and evidence. Do not turn a proposed recommendation into a settled decision until the owner accepts the design.
+See docs/DESIGN_REVISION.md for current research and recommendations. Do not turn proposals into settled choices without owner review.
 
-## Next action
+## Next actions
 
-Owner reviews [PR #2](https://github.com/wander-yd/philosophy-test/pull/2), especially docs/DESIGN_REVISION.md. The assistant should explain the proposal in small portions and ask only about choices that materially change product direction or how the user experiences the quiz. Researchable methods and reversible implementation details are the assistant's responsibility.
-
-After the owner accepts or corrects the construct map:
-1. Record accepted changes in docs/DESIGN.md and docs/DESIGN.zh-TW.md.
-2. Record settled choices in docs/decisions.md with the date.
-3. Build the source-backed profile shortlist and identify the specialist-review gaps.
-4. Only then draft candidate questions and run cognitive/bilingual review.
-5. Plan application setup separately; the present approval does not authorize code or deployment.
+1. Reassess every candidate split against the compact-dimension rule, including axes 1, 2 and 10.
+2. Review the rest of the original axes for overlap and redundancy.
+3. Produce a compact construct map with a working target of 10–12 dimensions, plus profile-level metadata for philosophical positions that do not fit simple continua.
+4. Only after the construct map is accepted, prepare a source-backed profile shortlist.
+5. Draft candidate questions and conduct cognitive/bilingual review only after the constructs and profile scope are stable.
+6. Plan application setup separately; no current approval authorizes code or deployment.
 
 ## Boundaries and risks
 
-- The current design and revision are desk research, not empirical validation or specialist peer review.
+- The current documents are desk research and design synthesis, not specialist peer review or empirical validation.
 - No actual question bank or profile vectors have been written or validated.
-- No material from RomanCypherpunk/12axes may be copied or adapted. The project may independently use the general idea of multi-axis scoring and distance-based matching.
+- Do not copy or adapt protected material from RomanCypherpunk/12axes. Only the general idea of multidimensional scoring and profile matching may be independently implemented.
 - Do not describe similarity scores as probabilities or philosophical identities.
 - Do not treat unknown profile evidence as a neutral midpoint.
-- Do not create a generic "Eastern", "African", or "Indigenous" profile as a substitute for tradition-specific research and qualified interpretation.
-- Do not begin build step 1 until the design has been reviewed and implementation is separately authorized.
+- Do not create generic "Eastern", "African" or "Indigenous" profiles as substitutes for tradition-specific research and qualified interpretation.
+- Do not begin application implementation until the design has been reviewed and separately authorized.
 
 ## Resume checklist
 
-1. Read AGENTS.md, this file, docs/decisions.md, docs/progress.md and the current design proposal.
-2. Check the live PR and current branch before making changes; do not trust stale chat status.
-3. Post a short plan and wait for "go" before any new work outside an already approved bounded scope.
-4. Do not ask implementation-detail questions. Research, decide reversible details and document them.
-5. Do not claim that specialist review, empirical validation, build, or deployment happened unless repository evidence proves it.
+1. Read AGENTS.md, this file, docs/decisions.md, docs/progress.md and docs/DESIGN_REVISION.md.
+2. Check the live PR and branch before making changes.
+3. Present the next bounded plan and wait for "go" before work outside the currently approved design-review scope.
+4. Do not ask the owner to choose established methods or reversible implementation details. Research and recommend them.
+5. Ask only about genuine product-direction decisions or user-experience changes.
+6. Never claim specialist review, empirical validation, implementation or deployment without evidence.
