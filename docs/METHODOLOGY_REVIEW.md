@@ -14,6 +14,10 @@ The main risk is not the code or the choice of distance formula. It is whether t
 
 This is a desk review of the design documents, not an empirical validation study or a specialist peer review. The repository does not yet contain the 96 statements or profile vectors, so this review cannot assess individual item wording, actual vector assignments, or observed score behaviour.
 
+
+
+**Proposed resolution:** see [DESIGN_REVISION.md](DESIGN_REVISION.md). It translates this diagnostic review into a research-backed design proposal, records the owner's confirmed product direction, and defines conditional global-profile inclusion, matching, uncertainty, and staged review requirements. It remains a proposal pending owner approval.
+
 ## 1. What is sound in the current direction
 
 - Keeping the scoring engine separate from content and UI is a good low-maintenance architecture. It allows a later aesthetics quiz to reuse generic code without reusing philosophical assumptions.
