@@ -6,3 +6,5 @@ One dated line per settled choice. Do not reopen a settled choice unless the own
 - 2026-12-19: Reimplement the general multi-axis method from scratch. Nothing is copied from 12 Axes (its license forbids it); content, weights and thresholds are our own.
 - 2026-12-19: Keep the design in the repository (`docs/DESIGN.md`, with a Traditional Chinese copy). Claude Docs copies are reading copies only.
 - 2026-12-19: Deviation: the first commits (README and design documents) went straight to `main` because the repository was empty and had no default branch. Later changes go through a branch and a PR.
+
+- 2026-12-19: Product direction confirmed by the owner: school/thinker matching is the core purpose; philosophical positions are primary and thinking approach secondary; results combine independent school and thinker matches with a multidimensional philosophy profile; global traditions are the target subject to reliable scholarship and qualified review, with a Western-first release as fallback; target 20–30 school/tradition profiles without a quota; include religious philosophy by philosophical content, not user religious identity.
