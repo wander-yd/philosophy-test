@@ -47,7 +47,7 @@ The number of dimensions is **provisional**. Keep 12 only if the revised constru
 | 5. Realism ↔ Constructivism | These terms change meaning by domain (metaphysics, science, ethics, social categories). | Specify the target domain and exact claim. Split by domain where necessary; do not equate constructivism with denying reality. |
 | 6. Skepticism ↔ Conviction | Philosophical skepticism concerns the scope or justification of knowledge claims; conviction is a degree of confidence in a belief. Belief, disbelief and suspension of judgment are distinct attitudes, and confidence can vary within each. | **Remove this bipolar axis from the core profile.** Move general willingness to suspend judgement / comfort with uncertainty into the secondary thinking-approach layer. Reintroduce an epistemological construct only if it is tied to a specific knowledge domain or proposition. A narrower fallibilism/infallibilism question (whether knowledge requires certainty) is one possible replacement, but it is not synonymous with skepticism/conviction. |
 | 7. Consequences ↔ Duties/rules | A contrast between ethical justifications, but leaves out virtue, care, pluralist and mixed accounts. | Retain as a narrow conflict question: what primarily justifies an action when outcomes and duties pull apart? Make room for plural or context-sensitive positions. |
-| 8. Universal ↔ Relative morality | Universal application, moral objectivity and cultural relativism are different issues. | Separate scope (who a norm applies to) from truth/authority (whether moral validity depends on a person or culture). Define which form of relativism is meant. |
+| 8. Universal ↔ Relative morality | The label blends at least two different issues: the scope of moral principles (whether some norms apply to everyone) and metaethical status (whether moral truth/justification is objective or framework-relative). Observed cultural disagreement alone establishes neither relativism nor the absence of universal norms. | **Split conceptually.** Treat (a) universality/scope and (b) objectivity versus framework-relativity as separate questions. Keep both in the core only if both are important to the intended school/thinker matching; otherwise retain the scope question and leave metaethics out of V1. Do not equate cultural sensitivity with moral relativism. |
 | 9. Individual first ↔ Community first | A priority in conflict, not a complete political or ethical identity. Both can matter to one person. | Retain as a concrete priority-under-conflict construct. Avoid inferring a complete ideology from it. |
 | 10. Meaning found ↔ Meaning created | Objective purpose, religiously grounded meaning, personal meaning-making and existential accounts overlap but are not one simple opposition. | Split belief in mind-independent/objective purpose from the role of human agency in making meaning, or narrow to one clearly stated question. |
 | 11. Optimism ↔ Pessimism | Often a prediction/outlook rather than a philosophical position; people can be optimistic in one domain and pessimistic in another. | Remove from the core philosophy vector. Consider a separate optional outlook reflection only if the product later needs it. |
@@ -89,6 +89,21 @@ The existing label combines at least three questions:
 These questions can receive different answers. A person may think identity is socially constructed while also believing that a persisting subject exists. Conversely, denying a permanent independent self does not require denying conventional personhood or the practical continuity of persons.
 
 For the initial core construct map, retain only the first question, defined clearly as whether there is a permanent, independent subject or core underlying changing experiences. Do not treat Buddhist *anattā* as a generic "constructed identity" view or as equivalent to saying no persons exist. Buddhist accounts have their own arguments, vocabulary and internal history; the relevant specialist literature must be used when assigning profiles.
+
+
+#### Axis 8 — Ethics: universality and moral objectivity
+
+**Recommendation: separate the concepts; do not treat "universal" and "relative" as simple opposites.**
+
+There are at least two questions here:
+
+1. **Universality / scope:** Are there moral principles that apply to all people, regardless of culture or community? This concerns who a norm applies to. A person may believe in universal principles while also allowing that their application depends on circumstances.
+2. **Moral objectivity / framework-relativity:** Are moral judgements objectively true or justified independently of a particular person's or culture's standards, or is their truth/justification relative to a framework? This is a metaethical question about the status of moral judgements.
+
+A third claim must not be confused with either: **descriptive moral diversity** is the empirical observation that societies disagree about morality. Disagreement by itself does not prove that morality is relative, nor does it prove that universal moral principles do not exist.
+
+For V1, my default is to preserve the universality/scope question if it contributes meaningfully to cross-tradition matching, and defer the more abstract metaethical objectivity question unless the profile library demonstrates that it materially distinguishes the traditions and thinkers being included. This avoids adding an abstract axis merely because the original label combined two concepts.
+
 
 #### Axis 6 — Certainty: skepticism and conviction
 
