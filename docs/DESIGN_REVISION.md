@@ -520,3 +520,40 @@ These are starting points for research and profile sourcing, not substitutes for
 5. Implement the simplest scoring baseline after the constructs and data contract are stable.
 
 **Current stop point:** design proposal ready for owner review. No question bank, profile vectors, technical stack, application code, deployment, or psychometric validation has been produced by this work.
+
+
+## 2026-12-19 — Second evidence-quality and independent issue-map pass
+
+The detailed source screening, cross-tradition issue audit and provisional V1 architecture are in [RESEARCH_SOURCE_AUDIT.md](RESEARCH_SOURCE_AUDIT.md). The full second Consensus report is preserved in [CONSENSUS_EVIDENCE_AUDIT.md](CONSENSUS_EVIDENCE_AUDIT.md).
+
+### Evidence correction
+
+The first Consensus report was more confident than its bibliography justified. Its returned report exposed 18 cited records despite saying 20 papers were included; two included records were not available for individual audit. Several prominent supporting citations were Zenodo deposits, a thesis, or sources outside specialist philosophy. The strongest foundations identified in the two passes include the *Inquiry* article on ethics, the *Frontiers in Psychology* cross-cultural survey (with its limited scope), the Oxford Handbooks of Metaphysics and World Philosophy, the Cambridge Element on causation, a peer-reviewed *Religious Studies* article, and specialist comparative chapters. None establishes a definitive 10–12-axis taxonomy.
+
+### Provisional issue modules (not owner-approved)
+
+The research now supports a **hybrid map of approximately 11 issue modules**, not eleven automatic bipolar scores:
+
+1. Reality's fundamental nature — physical, mental, both or neither.
+2. Ontological structure — substance and process.
+3. Causation and agency — with sourcehood, alternative possibilities and responsibility kept distinguishable.
+4. Self and personhood — substantial self, no-self, personal continuity and relational/conventional personhood not conflated.
+5. Epistemic authority — perception, reason, inference, memory, testimony, revelation and meditative experience as potentially distinct sources.
+6. Ethical justification — consequences, duties/constraints, virtue/character and relationships/care.
+7. Moral truth/status — realism, anti-realism, constructivism and related metaethical options.
+8. Moral scope — universal versus context- or relationship-dependent norms, distinct from moral truth/status.
+9. Justice and social order — distribution, equality, need, desert, liberty, authority and common good.
+10. Ultimate reality and religious philosophy — theism, non-theism, revelation, experience and ultimate reality as philosophical positions, not demographic identity.
+11. Human flourishing, meaning and suffering — meaning, eudaimonia, liberation, salvation and suffering represented carefully rather than collapsed into one line.
+
+### Consequential changes proposed for review
+
+- Replace the narrow rationalism/empiricism score with an epistemic-sources module. A single reason-versus-experience scale misses testimony, inference, introspection and other sources central to several traditions.
+- Promote moral objectivity/metaethical truth-status to a separate candidate module, while keeping it distinct from moral universality/scope.
+- Broaden the political topic beyond Individual Autonomy ↔ Common Good. Keep that trade-off as one sub-question within justice/social order; treat social ontology and relational personhood as separate questions.
+- Reframe Consequences ↔ Duties as a broader normative-justification module that acknowledges virtue and relational/care approaches. Hammerton's alternative ethics taxonomy is useful but remains one argued proposal, not a settled cross-tradition taxonomy.
+- Do not assume religious philosophy needs a single scored axis. Use explicit philosophical profile tags and conditional branches; never infer them from religious identity.
+- Reopen the earlier retention of philosophical optimism/pessimism for review. The current evidence gives it weaker matching priority than metaphysics, epistemology, ethics and political philosophy. This is a proposal only; the owner-approved decision remains in the decision log until explicitly changed.
+- Keep causal metaphysics, composition, universals/particulars and aesthetics under review rather than automatically turning each into a V1 score.
+
+**Decision boundary:** no new construct decisions have been owner-approved in this pass. Existing decisions remain recorded in docs/decisions.md. The map above is a research recommendation for the owner's next review, not a silent revision of the approved product scope.
