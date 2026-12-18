@@ -81,11 +81,12 @@ These three items should be resolved before any statements are drafted.
 
 Causal determinism is a thesis about how events follow from the past and laws of nature. Free will concerns the kind of control, alternatives or sourcehood required for agency. Compatibilism exists precisely because these are not simple opposites: it holds that free will is compatible with determinism. Contemporary accounts also disagree about what free will requires (for example, alternative possibilities versus sourcehood or reasons-responsive control).
 
-A useful conceptual layout is:
+For the simplified design pass, first test one broad **agency under causation** issue. Profile metadata should record at least:
+- whether the view accepts causal determinism;
+- what kind of control or freedom it requires for agency;
+- whether it regards free will as compatible with determinism.
 
-- **Causal determinism:** how strongly the person accepts that events, including choices, are fixed by prior conditions and laws.
-- **Agency/free-will account:** what kind of control or freedom the person thinks an agent can possess.
-- **Compatibility judgement (conditional):** whether the person's account of freedom can coexist with causal determinism. Record this explicitly if needed for reliable profile matching; do not derive it mechanically from two scores.
+These are distinctions to preserve in scholarship and profile descriptions, not automatically three separate scores. A single categorical or branched response may represent them better than a forced continuum. Only retain two independent scores if they demonstrably improve the user's school/thinker matches.
 
 Example: someone can accept a deterministic universe and still believe a person acts freely when acting from their own reasons and values without coercion. That is not a contradiction; it is a compatibilist position. Conversely, randomness does not by itself give an agent control.
 
@@ -191,16 +192,12 @@ The old "Found in the world ↔ Created by us" wording mixes two separate distin
 1. **Scope:** Is the question about an overarching purpose of humanity/the universe (cosmic meaning), or about what makes an individual life meaningful? These are not opposites. A person can hold views about both. Record which scope a thinker or tradition addresses as profile context; do not use it as a bipolar score.
 2. **Grounding:** Does meaning depend on value that is at least partly independent of an individual's attitudes (objectivism), on the individual's caring, goals or commitments (subjectivism), or on both (hybridism)?
 
-A more useful V1 representation is two independent constructs:
-- **Objective value:** Can something contribute to a person's life being meaningful partly because it is worthwhile in itself, even if the person does not care about it or choose it?
-- **Subjective engagement:** Does a person's caring, identification, commitment or pursuit help make their life meaningful, rather than merely motivating them to do something already objectively meaningful?
+For the simplified design pass, first test one broad **what makes a life meaningful?** issue. Profile metadata should distinguish:
+- **Subjectivist:** subjective caring, commitment or engagement is central.
+- **Objectivist:** objective worth can confer meaning independently of a person's attitudes.
+- **Hybridist:** meaningfulness requires or is substantially enhanced by both objective worth and subjective engagement.
 
-This captures three important patterns without forcing them into a single midpoint:
-- Subjectivist: subjective engagement is central; objective value independent of the person's attitudes is rejected or not required.
-- Objectivist: objective value can confer meaning independently of the person's attitudes; subjective attraction may be helpful but not necessary.
-- Hybridist: meaningfulness requires or is substantially enhanced by both objective worth and subjective engagement.
-
-This is conceptually different from asking whether someone believes life has a cosmic purpose, whether that purpose is religious, or whether meaning is "discovered" rather than "created". Those matters should be recorded in the relevant profile's scope and description, not inferred from these two scores.
+These are meaningful philosophical alternatives, but they do not automatically require two user-facing scores. A categorical/profile-level representation may be more faithful and simpler. Retain separate objective-value and subjective-engagement scores only if they demonstrably improve useful school/thinker matching. Cosmic purpose versus personal meaning remains profile scope/context, not the same issue.
 
 **Sources:** Stanford Encyclopedia of Philosophy, "The Meaning of Life" (substantive revision 2026), especially the standard distinction between meaning in a life and cosmic meaning, and its account of subjectivism, objectivism and hybridism:
 - https://plato.stanford.edu/entries/life-meaning/
@@ -267,9 +264,9 @@ Before drafting statements, each construct needs:
 
 
 
-### Axis 1 — Physical and mental fundamentality
+### Axis 1 — Reality: physicalism, idealism and alternatives
 
-**Recommendation: replace the single Materialism ↔ Idealism spectrum with two independent dimensions.**
+**Current recommendation: do not create two scores by default.**
 
 The original line leaves important metaphysical positions without a defensible place:
 - **Physicalism/materialism:** everything is physical, or appropriately grounded in the physical.
@@ -278,11 +275,18 @@ The original line leaves important metaphysical positions without a defensible p
 - **Neutral monism:** the ultimate nature of reality is neither mental nor physical, with both deriving from something more basic.
 - **Panpsychism:** mentality is fundamental and widespread in nature; it is not simply the midpoint between physicalism and idealism.
 
-A possible first-release representation is:
-1. **Physical fundamentality:** how far the physical is taken to be fundamental in explaining reality.
-2. **Mental fundamentality:** how far the mental is taken to be fundamental in explaining reality.
+The first test should be whether one broad, accessible issue about the fundamental nature of reality can serve the matching purpose while profile tags and explanations preserve the distinctions above. If it cannot be represented honestly as one bipolar score, use a categorical/profile-level representation rather than automatically creating physical- and mental-fundamentality scores.
 
-This allows both commitments to be high (potentially compatible with dualist profiles) or both low (potentially compatible with neutral-monist or other views). The scores do not by themselves diagnose a school. Profile notes and evidence records must retain distinctions such as dualism, neutral monism, panpsychism and different forms of idealism. "Physical" should be used rather than "matter" in the construct definition, because contemporary physics includes entities and properties not easily described as ordinary matter.
+Separate physical and mental scores remain a possible later option only if the project can show that they independently improve useful school/thinker matching. The scores must not be treated as an exhaustive classification.
+
+The original line leaves important metaphysical positions without a defensible place:
+- **Physicalism/materialism:** everything is physical, or appropriately grounded in the physical.
+- **Idealism:** reality is fundamentally mental or mind-dependent in a metaphysical sense.
+- **Dualism:** the mental and physical are both real and fundamentally distinct.
+- **Neutral monism:** the ultimate nature of reality is neither mental nor physical, with both deriving from something more basic.
+- **Panpsychism:** mentality is fundamental and widespread in nature; it is not simply the midpoint between physicalism and idealism.
+
+Any future two-score proposal would allow physical and mental fundamentality to be high together (potentially compatible with dualist profiles) or both low (potentially compatible with neutral-monist or other views). This is a useful conceptual observation, not a decision to add two dimensions. If the construct is later scored, use "physical" rather than "matter", because contemporary physics includes entities and properties not easily described as ordinary matter.
 
 **Sources:**
 - Stanford Encyclopedia of Philosophy, “Physicalism” (substantive revision 2026): https://plato.stanford.edu/entries/physicalism/
