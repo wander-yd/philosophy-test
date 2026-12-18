@@ -14,7 +14,9 @@ The philosophy test is in the design phase. There is no application code, depend
 | docs/DESIGN.md | Original English design draft |
 | docs/DESIGN.zh-TW.md | Original Traditional Chinese design draft |
 | docs/METHODOLOGY_REVIEW.md | Diagnostic desk review of the original design |
-| docs/DESIGN_REVISION.md | Research-backed proposal, including the compact-dimension principle and second evidence-quality / issue-map pass; not yet consolidated into the original design |\n| docs/CONSENSUS_EVIDENCE_AUDIT.md | Verbatim full Consensus follow-up report, including citation markers and its source-quality assessment |\n| docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger reference base, missing-topic analysis and provisional 11-module hybrid map |
+| docs/DESIGN_REVISION.md | Research-backed proposal, including the compact-dimension principle and second evidence-quality / issue-map pass; not yet consolidated into the original design |
+| docs/CONSENSUS_EVIDENCE_AUDIT.md | Verbatim full Consensus follow-up report, including citation markers and its source-quality assessment |
+| docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger reference base, missing-topic analysis and provisional 11-module hybrid map |
 | AGENTS.md | Project-specific rules and code map |
 | docs/decisions.md | Settled product and construct-design decisions |
 | docs/progress.md | Current open work |
@@ -65,7 +67,9 @@ Completed a second Consensus search and independent source check. Read [RESEARCH
 ## Still provisional
 
 - Final construct count and exact definitions for every axis/module. The current research proposal is 11 hybrid issue modules, not a final score-axis list.
-- Which of the proposed 11 modules should be scored, categorical, branched or profile-only; especially epistemic sources, metaethics, justice/social ontology and religious philosophy.\n- Whether the optimism/pessimism topic remains core or moves to optional profile metadata.\n- How to keep moral scope separate from moral truth-status and justice separate from social ontology.
+- Which of the proposed 11 modules should be scored, categorical, branched or profile-only; especially epistemic sources, metaethics, justice/social ontology and religious philosophy.
+- Whether the optimism/pessimism topic remains core or moves to optional profile metadata.
+- How to keep moral scope separate from moral truth-status and justice separate from social ontology.
 - Final list and granularity of school/tradition and thinker profiles.
 - Matching formula and treatment of uncertain or missing profile evidence.
 - Question bank, response scale, item selection and bilingual review protocol.
@@ -75,10 +79,10 @@ See docs/DESIGN_REVISION.md for current research and recommendations. Do not tur
 
 ## Next actions
 
-1. Reassess every candidate split against the compact-dimension rule, including axes 1, 2 and 10.
-2. Review the rest of the original axes for overlap and redundancy.
-3. Produce a compact construct map with a working target of 10–12 dimensions, plus profile-level metadata for philosophical positions that do not fit simple continua.
-4. Only after the construct map is accepted, prepare a source-backed profile shortlist.
+1. Owner review of the provisional 11-module hybrid map in [RESEARCH_SOURCE_AUDIT.md](RESEARCH_SOURCE_AUDIT.md); identify which modules should be scored, categorical, branched or profile-only.
+2. Resolve the reopened optimism/pessimism placement and the broader justice/social-order treatment without overriding earlier decisions silently.
+3. After the map is accepted, prepare a source-backed school/tradition and thinker shortlist with profile scope, primary sources and confidence notes.
+4. Obtain specialist review for under-covered traditions before claiming global coverage.
 5. Draft candidate questions and conduct cognitive/bilingual review only after the constructs and profile scope are stable.
 6. Plan application setup separately; no current approval authorizes code or deployment.
 
