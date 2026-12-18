@@ -19,6 +19,7 @@ The philosophy test is in the design phase. There is no application code, depend
 | docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger scholarly reference base, missing-topic analysis and provisional 11-module hybrid map |
 | docs/12AXES_TO_PHILOSOPHY_MAPPING.md | Mapping of reusable 12 Axes design patterns to the philosophy test; includes the one-module/one-display-axis poster requirement and provisional 11-module endpoint candidates |
 | docs/AXIS_SPECIFICATION.md | Detailed owner-review specification for 11 candidate display axes: definitions, endpoints, exclusions, profile tags, conditional branches, coverage checks and validation workflow |
+| docs/PROFILE_COVERAGE_MATRIX.md | Preliminary qualitative stress test of 20 profiles against all 11 candidate axes, with evidence gaps and axis-by-axis verdicts; no numeric vectors or new owner decisions |
 | docs/MODULE_REVIEW_01_REALITY.md | Owner-review brief for Module 1: fundamental nature of reality, representation options and recommendation |
 | AGENTS.md | Project-specific rules and code map |
 | docs/decisions.md | Settled product and construct-design decisions |
@@ -75,6 +76,10 @@ Read [12AXES_TO_PHILOSOPHY_MAPPING.md](12AXES_TO_PHILOSOPHY_MAPPING.md). It maps
 
 Important adaptation rule: one primary display axis per retained module; richer measurement and conditional tags may support it. Do not copy 12 Axes questions, political content, archetypes, profile vectors, weights, thresholds, images, code or API calls. Modules 10 and 11 do not yet have approved endpoints; do not invent final wording.
 
+## Profile coverage matrix
+
+Created `docs/PROFILE_COVERAGE_MATRIX.md` with a first-pass set of 20 profiles across ancient Mediterranean, modern Western, Chinese, South Asian and Arabic-Islamic traditions. It uses qualitative evidence markers rather than scores. Key findings: Axis 1 needs non-linear states; Axes 3, 7, 9, 10 and 11 are not yet demonstrated as useful school-level matching axes; Axes 5 and 6 require strict scope and profile tags; African/Africana, Latin American and Indigenous traditions remain uncovered in this sample. This is desk research only, not specialist review. No changes were made to `decisions.md`, no questions or scoring code were created, and PR #2 remains draft/unmerged.
+
 ## Axis specification review
 
 Read [AXIS_SPECIFICATION.md](AXIS_SPECIFICATION.md) as the current detailed candidate specification. It retains 11 candidate axes, including the previously owner-approved philosophical optimism/pessimism construct. The separate ultimate-reality/religious-philosophy module is proposed as a cross-cutting profile domain rather than a standalone generic axis; religious philosophical positions remain included in the profile library. Axis 7 (moral truth/status) is conditional because the owner previously deferred it unless it materially improves matching. None of these proposals has been added to `decisions.md` as a new owner decision.
@@ -99,7 +104,8 @@ See [DESIGN_REVISION.md](DESIGN_REVISION.md), [RESEARCH_SOURCE_AUDIT.md](RESEARC
 
 1. Owner review [AXIS_SPECIFICATION.md](AXIS_SPECIFICATION.md), especially the candidate endpoints, Axis 1's non-linear display treatment and the conditional status of Axis 7.
 2. Revise or approve the candidate axis set; remove any axis that fails profile coverage or duplicates another construct. Do not silently change prior owner decisions.
-3. After the construct map is accepted, prepare a source-backed school/tradition and thinker shortlist with profile scope, primary sources and confidence notes.
+3. Review `docs/PROFILE_COVERAGE_MATRIX.md`; its provisional 20-profile sample and axis verdicts identify where more profile-specific primary and specialist sources are needed. Do not treat its qualitative marks as final vectors.
+4. After the construct map is accepted, prepare a source-backed school/tradition and thinker shortlist with profile scope, primary sources and confidence notes.
 4. Obtain specialist review for under-covered traditions before claiming global coverage.
 5. Draft candidate questions and conduct cognitive/bilingual review only after constructs and profile scope are stable.
 6. Plan application setup separately; no current approval authorizes code or deployment.
