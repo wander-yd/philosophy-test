@@ -36,7 +36,8 @@ The principle that a thinker may be matched independently of school membership i
 
 The following are design proposals, not confirmed implementation decisions:
 
-- The number and definitions of axes. The original 12-axis set is under review; do not preserve 12 if the concepts do not support it.
+- Axis 2 is now approved as two independent dimensions: causal determinism and agency/free-will account. Compatibilism must be representable as a coherent combination.
+- The remaining axis definitions and total number of dimensions are still under review; do not preserve 12 if the concepts do not support it.
 - The final list and granularity of school/tradition and thinker profiles.
 - The matching baseline and treatment of uncertain or missing profile evidence.
 - The question bank, response options and bilingual review protocol.
