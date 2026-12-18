@@ -76,7 +76,9 @@ Example: someone can accept a deterministic universe and still believe a person 
 
 #### Axis 3 — Self: substance, persistence and construction
 
-**Recommendation: narrow the core axis and remove "constructed self" from its pole label.**
+<em>Owner decision, 2026-12-19: approved retaining only the permanent/independent-self question in the core construct map. Personal persistence and social/psychological construction are excluded from this axis and are not added as new V1 dimensions.</em>
+
+**Decision: narrow the core axis and remove "constructed self" from its pole label.**
 
 The existing label combines at least three questions:
 
@@ -86,7 +88,7 @@ The existing label combines at least three questions:
 
 These questions can receive different answers. A person may think identity is socially constructed while also believing that a persisting subject exists. Conversely, denying a permanent independent self does not require denying conventional personhood or the practical continuity of persons.
 
-For the initial core construct map, retain only the first question if it can be defined clearly. Do not treat Buddhist *anattā* as a generic "constructed identity" view or as equivalent to saying no persons exist. Buddhist accounts have their own arguments, vocabulary and internal history; the relevant specialist literature must be used when assigning profiles.
+For the initial core construct map, retain only the first question, defined clearly as whether there is a permanent, independent subject or core underlying changing experiences. Do not treat Buddhist *anattā* as a generic "constructed identity" view or as equivalent to saying no persons exist. Buddhist accounts have their own arguments, vocabulary and internal history; the relevant specialist literature must be used when assigning profiles.
 
 #### Axis 6 — Certainty: skepticism and conviction
 
