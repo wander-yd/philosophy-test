@@ -50,7 +50,7 @@ The number of dimensions is **provisional**. Keep 12 only if the revised constru
 | 8. Universal ↔ Relative morality | The label blends at least two different issues: the scope of moral principles (whether some norms apply to everyone) and metaethical status (whether moral truth/justification is objective or framework-relative). Observed cultural disagreement alone establishes neither relativism nor the absence of universal norms. | **Separate conceptually — owner approved 2026-12-19.** Retain universality/scope in the V1 core construct map; defer moral objectivity/framework-relativity unless later shown to materially distinguish the selected traditions and thinkers. Do not equate cultural sensitivity with moral relativism. |
 | 9. Individual first ↔ Community first | The labels can imply selfish individualism versus collectivism and blur personal autonomy, rights, relational obligations, social identity and the common good. These are distinct dimensions in liberal and communitarian theory. It also risks overlapping with Axis 3 (what the self is), Axis 7 (what justifies an action) and Axis 8 (whether moral principles apply universally). | **Narrowed and renamed for V1 — owner approved 2026-12-19.** Use “Individual Autonomy ↔ Common Good” and measure priority between individual autonomy/rights and common-good claims when collective decisions create a genuine conflict. Specify the domain (e.g. public policy or community decisions); do not measure metaphysical selfhood, moral universality, or whether a person is caring/selfish. |
 | 10. Meaning found ↔ Meaning created | The label conflates cosmic purpose with meaning in an individual life, and conflates objective value with personal meaning-making. These are different debates. Contemporary philosophy distinguishes subjectivist, objectivist and hybrid accounts; hybridism cannot be represented accurately as a midpoint on one line. | **Split into two independent dimensions — owner approved 2026-12-19:** (a) objective value independent of a person’s attitudes; (b) subjective caring/engagement as constitutive of meaning. This allows hybrid views to score high on both. Record cosmic purpose versus personal meaning as profile scope/context, not as the same score. |
-| 11. Optimism ↔ Pessimism | Often a prediction/outlook rather than a philosophical position; people can be optimistic in one domain and pessimistic in another. | Remove from the core philosophy vector. Consider a separate optional outlook reflection only if the product later needs it. |
+| 11. Optimism ↔ Pessimism | The label can refer to temperament or future expectations, but philosophical optimism/pessimism is also a substantive evaluative position. It must not be conflated with mood, dispositional optimism, fatalism, skepticism or nihilism. Its domain/scope must be explicit. | **Retain only in a narrower philosophical form, subject to owner approval:** evaluate the overall value/condition of the world and human existence, not the user’s general mood or prediction that events will go well. Keep it distinct from Axis 10: meaning in life is not the same question as whether human existence is, on balance, good/worthwhile. |
 | 12. Order/structure ↔ Flux/chaos | Order and change can coexist; "chaos" has technical and colloquial meanings. | Reframe only if a clear metaphysical construct is intended, such as substance/stability versus process/becoming. Do not use "chaos" as a synonym for change. |
 
 
@@ -108,6 +108,34 @@ Three distinctions matter:
 
 For the first release, the low-complexity option is to measure only **priority when consequences and duties conflict**. It should not be described as the user's entire ethical philosophy. The curated school/thinker profiles should separately explain whether a tradition centres virtue, care, or justifiability to others, and flag that the V1 numerical matching only partially represents those approaches. A dedicated additional construct should be added only if it materially improves the target profile matches.
 
+
+
+
+#### Axis 11 — Philosophical optimism and pessimism
+
+**Recommendation: do not discard the philosophical construct; remove the personality-temperament interpretation.**
+
+Recent scholarship treats philosophical optimism/pessimism as a genuine topic in the history of philosophy, including arguments about the value/condition of the world and whether human existence is preferable to nonexistence. This is not the same as being cheerful, expecting tomorrow to go well, or having a pessimistic temperament.
+
+The terms must be separated from:
+- **psychological optimism/pessimism:** a person's habitual expectation that events will turn out well or badly;
+- **fatalism:** the claim that human agency cannot change certain outcomes;
+- **nihilism:** denial of some kind of value or meaning;
+- **skepticism:** doubt about knowledge or justification.
+
+For a philosophy-position quiz, a possible core construct is **the overall value of the world and human existence**: whether human existence and the world are, on balance, good/worthwhile or deeply bad/deficient. Do not treat this as a forecast about future events.
+
+Keep it distinct from Axis 10:
+- Axis 10 asks what makes a life meaningful (objective value, subjective engagement, or both).
+- Axis 11 asks whether human existence/the world is, on balance, valuable or disvaluable.
+A person could believe life has meaning while judging existence harshly, or believe existence is worthwhile without believing that it has an objective/cosmic purpose.
+
+However, scope is critical: a thinker may be pessimistic about one domain and optimistic about another. The item and every profile coding must specify whether the judgement concerns the world overall, human existence, human nature, or expected future conditions. For V1, choose one scope and do not let a general temperament answer stand in for a philosophical judgement.
+
+**Sources:**
+- Mor Segev (2022), *The Value of the World and of Oneself: Philosophical Optimism and Pessimism from Aristotle to Modernity*, Oxford University Press. The book defines the debate around the world's value/condition and whether human existence is preferable to nonexistence: https://doi.org/10.1093/oso/9780197634073.001.0001
+- Paul Prescott (2012), “What Pessimism Is”, *Journal of Philosophical Research*, 37, 337–356. DOI: https://doi.org/10.5840/jpr20123716
+- David Benatar (2022), “A Pessimism Primer”, American Philosophical Association Blog, distinguishing philosophical positions from psychological disposition: https://blog.apaonline.org/2022/09/27/a-pessimism-primer/
 
 
 #### Axis 9 — Individual autonomy and the common good
