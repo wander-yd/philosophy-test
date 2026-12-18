@@ -43,6 +43,7 @@ The following are design proposals, not confirmed implementation decisions:
 - Axis 9 is approved as “Individual Autonomy ↔ Common Good”, limited to priority between individual autonomy/rights and common-good claims in genuine collective-decision conflicts.
 - Axis 10 is approved as two independent dimensions: objective value independent of personal attitudes, and subjective caring/engagement as constitutive of meaning. Cosmic purpose versus personal-life meaning is context, not a score on either axis.
 - Axis 11 is approved as philosophical optimism/pessimism concerning the overall value/condition of the world and human existence, not personality, mood or future-expectation style.
+- Axis 12 is approved as “Substance ↔ Process”, asking whether enduring entities or processes/becoming are more ontologically fundamental; it is not about social order versus chaos.
 - Axis 10 is approved as two independent dimensions: objective value independent of personal attitudes, and subjective caring/engagement as constitutive of meaning. Cosmic purpose versus personal-life meaning is context, not a score on either axis.
 - The remaining axis definitions and total number of dimensions are still under review; do not preserve 12 if the concepts do not support it.
 - The final list and granularity of school/tradition and thinker profiles.
