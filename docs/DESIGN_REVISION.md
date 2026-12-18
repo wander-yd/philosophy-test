@@ -40,7 +40,7 @@ The number of dimensions is **provisional**. Keep 12 only if the revised constru
 
 | Current axis | Conceptual problem | Proposed treatment |
 |---|---|---|
-| 1. Materialism ↔ Idealism | Broad metaphysical families; dualism, neutral monism and domain-specific forms do not sit neatly on one line. | Narrow the question to a defined claim about the fundamental nature of reality. Record major alternatives rather than silently putting them at 50. |
+| 1. Materialism ↔ Idealism | Physicalism/materialism and idealism are not the only positions. Dualism treats mental and physical as distinct fundamental kinds; neutral monism treats both as derivative from a more basic neutral reality; panpsychism treats mentality as fundamental and widespread. These cannot be represented faithfully as points between two poles. | **Split into independent dimensions, subject to owner approval:** (a) physical fundamentality and (b) mental fundamentality. A dualist may score high on both; a neutral monist may score low on both. Do not interpret the two scores as an exhaustive classification; maintain nuanced profile notes for dualism, neutral monism, panpsychism and other positions. |
 | 2. Determinism ↔ Free will | They are not opposite ends of one scale: compatibilists explicitly hold that free will can coexist with causal determinism. "Free will" also refers to several accounts of control and agency. Indeterminism alone does not establish freedom. | **Split into two independent dimensions — owner approved 2026-12-19.** Measure (a) commitment to causal determinism and (b) the kind of agency/control a person thinks humans can have. Do not infer compatibilism merely from two high scores; record the compatibility judgement explicitly if the profile library needs it. Treat randomness as distinct from agency. |
 | 3. Substantial self ↔ No-self / constructed self | The axis mixes the existence of an enduring independent subject, personal identity over time, and the social/psychological formation of identity. Buddhist no-self arguments are not simply the claim that ordinary persons do not exist. | **Narrow and rename.** If retained, measure one defined metaphysical claim about whether there is a permanent, independent self/subject. Remove "constructed self" from the opposite pole. Treat personal persistence and socially/psychologically constituted identity as separate questions; add them only if the construct map shows a clear need. |
 | 4. Rationalism ↔ Empiricism | Reason and experience are both used; the axis can mix source of knowledge, justification and method. | Narrow to a specified epistemic question, and define what priority means. Avoid treating the poles as mutually exclusive habits. |
@@ -249,6 +249,32 @@ Before drafting statements, each construct needs:
 6. Primary scholarly sources and a short rationale.
 
 **Gate:** no item writing for a construct until its definition and boundaries have been reviewed. A specialist may recommend splitting or removing it.
+
+
+
+### Axis 1 — Physical and mental fundamentality
+
+**Recommendation: replace the single Materialism ↔ Idealism spectrum with two independent dimensions.**
+
+The original line leaves important metaphysical positions without a defensible place:
+- **Physicalism/materialism:** everything is physical, or appropriately grounded in the physical.
+- **Idealism:** reality is fundamentally mental or mind-dependent in a metaphysical sense.
+- **Dualism:** the mental and physical are both real and fundamentally distinct.
+- **Neutral monism:** the ultimate nature of reality is neither mental nor physical, with both deriving from something more basic.
+- **Panpsychism:** mentality is fundamental and widespread in nature; it is not simply the midpoint between physicalism and idealism.
+
+A possible first-release representation is:
+1. **Physical fundamentality:** how far the physical is taken to be fundamental in explaining reality.
+2. **Mental fundamentality:** how far the mental is taken to be fundamental in explaining reality.
+
+This allows both commitments to be high (potentially compatible with dualist profiles) or both low (potentially compatible with neutral-monist or other views). The scores do not by themselves diagnose a school. Profile notes and evidence records must retain distinctions such as dualism, neutral monism, panpsychism and different forms of idealism. "Physical" should be used rather than "matter" in the construct definition, because contemporary physics includes entities and properties not easily described as ordinary matter.
+
+**Sources:**
+- Stanford Encyclopedia of Philosophy, “Physicalism” (substantive revision 2026): https://plato.stanford.edu/entries/physicalism/
+- Stanford Encyclopedia of Philosophy, “Idealism” (substantive revision 2026): https://plato.stanford.edu/entries/idealism/
+- Stanford Encyclopedia of Philosophy, “Dualism” (substantive revision 2025): https://plato.stanford.edu/entries/dualism/
+- Stanford Encyclopedia of Philosophy, “Neutral Monism” (substantive revision 2023): https://plato.stanford.edu/entries/neutral-monism/
+- Stanford Encyclopedia of Philosophy, “Panpsychism”: https://plato.stanford.edu/entries/panpsychism/
 
 
 ### Axis 12 — Substance and process
