@@ -297,6 +297,28 @@ Before writing the question bank, build a small test set of diverse profiles and
 - philosophical optimism, pessimism and tragic outlooks;
 - religious and non-religious thinkers across traditions, coded on the same philosophical claims rather than identity labels.
 
+### Preliminary coverage stress test
+
+This is a **design stress test**, not a completed scholarly coding of these traditions. It checks whether the proposed axes have room for the main kinds of positions already identified in the project's research. It does not assign numerical profile scores.
+
+| Axis | Representative positions / traditions to test | Preliminary result |
+|---|---|---|
+| 1. Physical ↔ Mental fundamentality | Physicalism, idealism, dualism, neutral monism, panpsychism | **Needs non-linear states.** The endpoints cover physicalist and idealist emphasis; dualism and neutral monism need named states; panpsychism is an overlay, not an exclusive point. |
+| 2. Substance ↔ Process | Substance metaphysics, process philosophy, event / relational ontologies | **Usable with scope notes.** Do not automatically code Buddhist impermanence or Daoist change as process metaphysics; verify each tradition's own ontology. |
+| 3. Compatibilism ↔ Incompatibilism | Compatibilism, libertarian free will, hard determinism, selected accounts of divine causation and responsibility | **Needs branch.** The main line captures the compatibility question; the follow-up separates libertarian from hard-determinist positions. Theological traditions require specific source-based coding. |
+| 4. Permanent self ↔ No permanent independent self | Substantial-self accounts, Buddhist no-self positions, Jain accounts of jīva, relational / conventional personhood | **Usable with tradition-specific definitions.** These positions must not be treated as interchangeable versions of a Western “self” debate. |
+| 5. A priori ↔ Experience-dependent justification | Rationalist and empiricist theories; Nyāya pramāṇas; Buddhist epistemology; testimony and revelation | **Partial summary only.** The axis captures dependence on experience, not the full range or ranking of epistemic sources. Keep source-specific tags. |
+| 6. Consequences ↔ Duties / constraints | Consequentialism, deontology, rights-based constraints; virtue, care and Confucian ethics as boundary tests | **Narrow by design.** The line applies to genuine outcome-versus-duty conflicts. Virtue, care and many Confucian accounts may not sit meaningfully on it; retain profile tags and avoid forced midpoint coding. |
+| 7. Mind-independent ↔ Attitude-/framework-dependent moral truth | Moral realism, constructivism, expressivism, error theory, relativism | **Needs profile distinctions.** The endpoints are a high-level contrast, not a mutually exclusive taxonomy. Keep this axis conditional on evidence that it improves matching. |
+| 8. Universal ↔ Context-/relationship-sensitive moral scope | Universalist theories, role-based ethics, care ethics, moral particularism | **Usable with careful wording.** Context sensitivity does not automatically reject universal principles; code the actual claim about scope and obligation. |
+| 9. Individual autonomy / rights ↔ Common good | Liberal rights theories, communitarian approaches, republican theories, distributive-justice accounts | **Narrow by design.** It captures one collective-decision trade-off, not the full structure of justice. Equality, need, desert and authority require profile tags. |
+| 10. Meaning discovered ↔ Meaning created | Objectivist and subjectivist theories of meaning, existentialist accounts, eudaimonic and liberation-oriented traditions | **Needs explanatory tags.** Eudaimonia, liberation and salvation are not automatically theories of objective meaning; do not assign them to an endpoint without a specific argument. |
+| 11. Philosophical optimism ↔ Philosophical pessimism | Philosophical optimism, pessimism and tragic outlooks | **Usable only with a tight definition.** Do not infer a philosophical position from mood, suffering reports or expectations about the future. |
+
+**Overall result:** the 11-axis set is a plausible candidate, not a clean set of 11 interchangeable bipolar scales. Axes 1 and 3 clearly need conditional / non-linear handling. Axes 5–10 need profile tags and carefully scoped claims. Axes 6 and 9 must remain narrow. Axis 7 remains optional. This is consistent with the 12 Axes pattern: keep the poster compact while using the question and profile layers to preserve distinctions.
+
+The separate religious-philosophy domain should be tested across these axes rather than forced into one “religiousness” continuum. For example, a religious thinker may have a position on metaphysics, knowledge, moral truth, moral scope, ethics and meaning; those claims should be coded independently. This is a product-structure recommendation, not a claim that every religious tradition is fully covered by the current bibliography.
+
 For each profile, ask:
 1. Can its position be represented without forcing it into the wrong pole?
 2. Does the axis distinguish it from profiles that should match differently?
