@@ -1,0 +1,339 @@
+# Axis Specification — Philosophy Test
+
+Status: owner-review proposal; **not final construct approval**  
+Date: 2026-12-19  
+Purpose: specify one primary display axis for each candidate module, test its philosophical coverage, and identify where the measurement needs conditional questions or profile metadata.
+
+## 1. Design rules
+
+This specification follows the project's confirmed product requirements:
+
+- Target approximately 10–12 useful axes; do not preserve a module merely to hit a number.
+- Every retained module has **one primary display axis**. All primary axes must fit on one shareable poster.
+- The display axis is a concise summary, not a complete account of a philosophical tradition.
+- The underlying measurement can use several items and a short conditional follow-up.
+- A special position must not be assigned a false midpoint. If it cannot honestly be placed on a scalar line, show a named position/state in that module's row; do not invent a second axis.
+- School/tradition and thinker profiles are matched independently.
+- Profile positions require evidence, scope and confidence. Unknown is not a neutral score.
+- Religious philosophy is included through philosophical arguments and positions, not the user's religious identity.
+
+### Established methods reused
+
+**From the 12 Axes design pattern**
+- independent axes rather than one overall ideology score;
+- several items per axis from a shared question bank;
+- a consistent five-point agreement response where an item is genuinely graded;
+- quick / standard / deep forms drawn from the same bank (the repository's current 24 / 48 / 96 question plan remains in force);
+- conditional question trees for distinctions that a simple axis cannot resolve;
+- profile vectors and independent school / thinker matching;
+- separate analysis of unusual combinations;
+- one share card containing all axes.
+
+**From established test-development practice**
+1. Construct specification: define the exact claim, boundaries and excluded neighbouring constructs before writing items.
+2. Content review: qualified reviewers check relevance, representativeness and coverage; disagreement is documented rather than averaged away.
+3. Cognitive interviews: ask people in both English and Traditional Chinese what they think each item means and how they chose an answer.
+4. Pilot item analysis: inspect response distributions, missingness, redundancy, item discrimination and inter-axis overlap before fixing thresholds.
+5. Re-test and validation: examine stability and whether matches behave as intended. Do not claim validity from software tests or internal consistency alone.
+
+The International Test Commission's test-adaptation guidance is a process reference for bilingual equivalence; it does not validate newly written philosophical items. This is an exploratory philosophical matching quiz, not a diagnostic psychological test.
+
+## 2. Candidate axis set
+
+The current research map's separate "ultimate reality / religious philosophy" module does not have a sufficiently coherent universal bipolar contrast. It is therefore proposed as a **cross-cutting profile domain**, not a standalone scored axis. Religious-philosophical positions should appear in the relevant metaphysics, epistemology, ethics and meaning profiles. This does not remove religious philosophy from the matching library.
+
+The previously owner-approved philosophical optimism/pessimism construct remains in the candidate core. The resulting 11-axis proposal retains meaning and optimism as distinct topics.
+
+| # | Primary display axis | Construct definition | Status |
+|---|---|---|---|
+| 1 | **Physical fundamentality ↔ Mental fundamentality** | Which is more fundamental in explaining reality: the physical, or the mental / mind-like? | Retain with non-linear position handling |
+| 2 | **Substance ↔ Process** | Are enduring entities/substances or processes/becoming ontologically primary? | Retain |
+| 3 | **Compatibilism ↔ Incompatibilism** | Can free will / moral responsibility coexist with causal determinism? | Retain; conditional branch required |
+| 4 | **Permanent independent self ↔ No permanent independent self** | Does a person possess a persisting, independent self, or is the self not ultimately such an entity? | Retain |
+| 5 | **A priori justification ↔ Experience-dependent justification** | Can substantive knowledge be justified independently of sensory/empirical experience? | Retain; narrow epistemology display |
+| 6 | **Consequences ↔ Duties / constraints** | When consequences and duties genuinely conflict, which has priority in justifying action? | Retain narrowly, per owner decision |
+| 7 | **Mind-independent moral truth ↔ Attitude-/framework-dependent moral truth** | Are moral truths/facts independent of human attitudes and constructed standards? | Candidate only; owner previously deferred this unless it improves matching |
+| 8 | **Universal moral scope ↔ Context-/relationship-sensitive moral scope** | Do the same basic moral norms apply across persons and contexts, or can obligations vary with relationships and context? | Retain |
+| 9 | **Individual autonomy / rights ↔ Common good** | In genuine collective-decision conflicts, which should take priority: individual autonomy/rights or the common good? | Retain narrowly, per owner decision |
+| 10 | **Meaning discovered ↔ Meaning created** | Is meaning in human life grounded in objective value/purpose, or constituted through human projects, commitments and interpretation? | Retain as one broad construct; hybrid positions need tags |
+| 11 | **Philosophical optimism ↔ Philosophical pessimism** | Is the overall condition/value of the world and human existence, on balance, good or worthwhile, or deeply bad/flawed/not worthwhile? | Retain per owner decision; never measure mood or temperament |
+
+This is a candidate specification, not a decision log update. Axis 7 remains explicitly conditional on profile-library usefulness. If the eventual library does not show that it materially distinguishes schools or thinkers, omit it rather than retain it to meet the target.
+
+## 3. Axis-by-axis specification
+
+### Axis 1 — Physical fundamentality ↔ Mental fundamentality
+
+**Question being measured:** What is ultimately fundamental: physical reality, mental / mind-like reality, or neither / both in an irreducible way?
+
+**Display endpoints**
+- Physical fundamentality: reality is ultimately physical or grounded in the physical.
+- Mental fundamentality: reality is ultimately mental, mind-dependent or grounded in mind-like reality.
+
+**Do not infer**
+- that a physicalist denies minds;
+- that an idealist merely thinks perception is important;
+- that dualism is a 50/50 compromise;
+- that neutral monism is halfway between physicalism and idealism;
+- that panpsychism is a mutually exclusive point on this line.
+
+**Conditional distinctions / profile tags**
+- physicalism / physicalist monism;
+- idealist family (record the particular form);
+- dualism (record relevant version);
+- neutral monism;
+- panpsychism / panprotopsychism (where supported);
+- other / insufficiently specified.
+
+**Poster rule:** show the continuous marker only when the answers support a physical-to-mental emphasis. For dualism, neutral monism or another non-linear position, use a named position marker in the same axis row and do not print a fabricated 50 score. Panpsychism is an overlay tag, not an exclusive location.
+
+**Coverage check:** physicalism, idealism, property/substance dualism, neutral monism, panpsychism and selected Indian / Buddhist metaphysical positions. Do not equate concepts across traditions without specialist evidence.
+
+### Axis 2 — Substance ↔ Process
+
+**Question being measured:** What is ontologically primary: enduring entities/substances that undergo change, or processes/becoming from which relatively stable entities emerge?
+
+**Display endpoints**
+- Substance: enduring things or entities are basic; processes are activities or changes of things.
+- Process: events, relations, activities or becoming are basic; stable things are derivative or relatively stable patterns.
+
+**Do not infer:** that substance metaphysics denies change, or that process philosophy means chaos, disorder or social instability.
+
+**Profile tags:** substance ontology, process ontology, event ontology, relational ontology, relevant tradition-specific variants.
+
+**Coverage check:** Aristotle and substance metaphysics; process philosophy; selected Buddhist accounts of impermanence / dependent origination; Daoist process-oriented interpretations. Do not assume these traditions are equivalent.
+
+### Axis 3 — Compatibilism ↔ Incompatibilism
+
+**Question being measured:** Can an action be free / morally responsible even if it is fully determined by prior causes?
+
+**Display endpoints**
+- Compatibilism: causal determinism can coexist with meaningful freedom or responsibility.
+- Incompatibilism: determinism and the relevant kind of freedom / responsibility cannot coexist.
+
+**Conditional follow-up:** If the respondent leans incompatibilist, ask whether they think genuine free will exists despite determinism (libertarian family) or whether determinism means free will does not exist (hard determinist family). Keep the branch concise.
+
+**Do not infer:** that indeterminism automatically creates control, or that every compatibilist has the same account of responsibility.
+
+**Profile tags:** compatibilism, hard determinism, libertarian free will, hard incompatibilism, sourcehood / alternative-possibility emphasis.
+
+**Coverage check:** major contemporary free-will positions and selected historical / theological accounts. Use a specialist causation/free-will source base before final item writing.
+
+### Axis 4 — Permanent independent self ↔ No permanent independent self
+
+**Question being measured:** Does a person have a persisting, independent self that exists as more than a changing collection/process of physical, mental or relational conditions?
+
+**Display endpoints**
+- Permanent independent self: a persisting self / subject exists in a robust sense.
+- No permanent independent self: no such independent, enduring self exists; personhood is constituted by changing, dependent or relational processes.
+
+**Do not conflate:** personal identity over time, memory continuity, social identity, psychological construction and the metaphysical existence of a self. These may be relevant profile notes, but are not automatically extra scores.
+
+**Profile tags:** substantial self, ātman positions (with school-specific interpretation), Buddhist anattā / no-self accounts, bundle/process accounts, relational or conventional personhood.
+
+**Coverage check:** compare Hindu, Buddhist, Jain, Western early-modern and contemporary accounts without treating “self” as having the same meaning in every source tradition.
+
+### Axis 5 — A priori justification ↔ Experience-dependent justification
+
+**Question being measured:** Can substantive knowledge be justified independently of sensory / empirical experience, or does knowledge of the relevant kind depend on experience?
+
+**Display endpoints**
+- A priori: at least some substantive knowledge can be justified independently of sensory experience.
+- Experience-dependent: substantive knowledge depends on experience, observation or empirical input.
+
+**Do not call this:** a general preference for thinking versus observing. Both rationalists and empiricists use reason and experience; the axis concerns the dependence of justification on experience.
+
+**Profile tags / conditional notes:** perception, inference, memory, testimony, revelation, introspection and meditative insight. These are not all interchangeable and should not be collapsed into one “experience” bucket.
+
+**Coverage check:** rationalist and empiricist traditions; Nyāya and other Indian epistemologies; Buddhist epistemology; testimony and revelation in selected religious philosophies. This axis is deliberately narrower than the full epistemology module.
+
+### Axis 6 — Consequences ↔ Duties / constraints
+
+**Question being measured:** In a genuine conflict where the best outcome points one way but a duty, right or moral constraint points another, which consideration has priority?
+
+**Display endpoints**
+- Consequences: the expected outcomes have priority in resolving the conflict.
+- Duties / constraints: some duties, rights or constraints can take priority even when violating them would improve the outcome.
+
+**Scope rule:** retain the owner's previously approved narrow conflict-priority construct. Do not claim this axis represents all normative ethics.
+
+**Profile tags:** consequentialism, deontology, rights-based constraints, virtue ethics, care ethics, contractualism and tradition-specific ethical systems. Virtue and care are not automatically midpoint positions.
+
+**Coverage check:** use Hammerton's peer-reviewed *Inquiry* article as one important challenge to the textbook ethics taxonomy, not as a universally accepted replacement taxonomy. Compare with specialist work on virtue, care, Confucian ethics and other traditions.
+
+### Axis 7 — Mind-independent moral truth ↔ Attitude-/framework-dependent moral truth
+
+**Question being measured:** Are moral truths / facts true independently of human attitudes, or are moral standards constituted by attitudes, practices, rational procedures or frameworks?
+
+**Display endpoints**
+- Mind-independent: moral truths are not made true by what individuals or communities happen to approve.
+- Attitude-/framework-dependent: moral standards or truths depend in a relevant way on human attitudes, practices or constructed standards.
+
+**Important qualification:** this is a candidate metaethical axis, not the same as moral scope. A framework-dependent account need not mean “anything goes”; a universalist account need not be a moral realist.
+
+**Profile tags:** moral realism, error theory, expressivism / non-cognitivism, constructivism, relativism, subjectivism and other specified views. These are not one tidy list of mutually exclusive positions.
+
+**Decision gate:** this axis was previously deferred by the owner unless it materially improves matching. Include it in the core only if the actual school/thinker profile audit demonstrates that usefulness. Otherwise keep metaethical views in profile metadata and do not score it.
+
+### Axis 8 — Universal moral scope ↔ Context-/relationship-sensitive moral scope
+
+**Question being measured:** Do the same basic moral norms apply across people and contexts, or can obligations legitimately vary with relationships, roles or circumstances?
+
+**Display endpoints**
+- Universal scope: core moral norms apply across persons / contexts, even if application requires judgement.
+- Context-/relationship-sensitive scope: relationships, roles or circumstances can legitimately alter which obligations apply or their priority.
+
+**Do not infer:** that contextual ethics denies all universal principles, or that universalism requires identical treatment in every circumstance. Do not equate this axis with metaethical relativism.
+
+**Profile tags:** universalist ethics, role-based ethics, relational ethics, context-sensitive ethics, particularist approaches.
+
+**Coverage check:** compare Kantian and other universalist theories, Confucian role ethics, care ethics and other context-sensitive accounts without flattening their differences.
+
+### Axis 9 — Individual autonomy / rights ↔ Common good
+
+**Question being measured:** When collective decisions create a genuine conflict, should individual autonomy / rights or the common good / collective welfare have priority?
+
+**Display endpoints**
+- Individual autonomy / rights: collective goals should be constrained by individual rights and autonomy.
+- Common good: individual claims may be limited where doing so is justified by the shared good or collective welfare.
+
+**Scope rule:** preserve the owner's approved narrow trade-off. Do not turn it into a full left–right political ideology score.
+
+**Do not conflate:** social ontology, moral scope, care / compassion, or whether a person is selfish / cooperative.
+
+**Profile tags:** liberal rights, communitarian approaches, republican freedom, collectivist political theories, distributive principles (need, desert, equality) and authority models. These tags do not all sit on the same line.
+
+**Coverage check:** use political and social philosophy sources; keep this axis distinct from Axis 8's question about the scope of moral norms.
+
+### Axis 10 — Meaning discovered ↔ Meaning created
+
+**Question being measured:** Is meaning in human life grounded in objective value / purpose that people discover, or is it constituted through human projects, commitments and interpretation?
+
+**Display endpoints**
+- Discovered / objective: meaning is grounded in value or purpose that is not simply created by an individual's choice.
+- Created / constituted: meaning is substantially made through human commitments, projects, relationships or interpretation.
+
+**Do not infer:** that created meaning is arbitrary or worthless, or that objective meaning requires a religious creator.
+
+**Profile tags:** objectivist, subjectivist, hybrid, eudaimonic accounts, existentialist accounts, religious accounts of purpose, liberation-oriented accounts. Record the actual claim; do not treat these labels as equivalent.
+
+**Scope rule:** retain one broad meaning construct under the compact-dimension decision. Do not split objective value and subjective engagement into separate scores unless later matching evidence shows independent value. Human flourishing, liberation and suffering can be explained in profiles but must not all be treated as synonyms for meaning.
+
+### Axis 11 — Philosophical optimism ↔ Philosophical pessimism
+
+**Question being measured:** Is the overall condition / value of the world and human existence, on balance, good or worthwhile, or deeply flawed / bad / not worthwhile?
+
+**Display endpoints**
+- Philosophical optimism: existence or the world is, on balance, good, intelligible, valuable or capable of meaningful flourishing.
+- Philosophical pessimism: existence or the world is, on balance, deeply flawed, burdened by suffering or lacking sufficient overall value.
+
+**Do not measure:** mood, clinical depression, personal energy, confidence that tomorrow will go well, or ordinary dispositional optimism.
+
+**Profile tags:** philosophical optimism, pessimism, tragic outlook, theodicy / problem-of-evil responses, world-affirming and world-renouncing positions where relevant.
+
+**Coverage check:** distinguish claims about the value of existence from claims about suffering, evil, progress, fate and personal meaning. Retain as a philosophical position per the owner's existing decision; do not silently demote it based only on the research proposal.
+
+## 4. Cross-cutting domain: religious philosophy
+
+Do **not** create a generic “religious ↔ non-religious” axis. It would conflate different philosophical questions and risk turning religious identity into a proxy for belief.
+
+Instead, represent religious-philosophical arguments in the relevant axes and profiles:
+- metaphysics: theism, deism, pantheism, panentheism, non-theistic ultimate reality, naturalism and other carefully specified positions;
+- epistemology: revelation, religious experience, testimony, reason and their justification;
+- ethics: divine command, natural law, virtue, duties, consequences and other arguments;
+- meaning / human good: divine purpose, liberation, salvation, flourishing and other accounts;
+- thinker / school profile: tradition, period, text or school-specific interpretation.
+
+A position such as theism must not automatically assign a user to idealism, moral realism, universalism or any one ethical theory. Keep each claim separately evidenced.
+
+## 5. Shared measurement and matching rules
+
+### Item format
+- Use the project's planned five-point agree/disagree scale for graded statements.
+- Keep “I don't know enough to answer” separate from the midpoint; it is non-scoring.
+- Use a meaningful midpoint only when the statement allows a genuine balanced position.
+- Write one claim per item, in plain language, without requiring school names or specialist vocabulary.
+- Balance item direction to reduce acquiescence, but avoid confusing double negatives.
+
+### Conditional questions
+Use a branch only if it resolves a distinction that changes a profile match. The initial candidates are:
+- Axis 1: dualist / neutral-monist / panpsychist distinctions;
+- Axis 3: libertarian versus hard-determinist branch after an incompatibilist response;
+- Axis 6: identify whether duties are absolute constraints, defeasible priorities or rights-based limits, only if this changes matches.
+
+Do not build a large archetype tree for every axis. Start with the smallest branch that resolves a demonstrated ambiguity.
+
+### Profile data
+For every school/tradition and thinker, record:
+- position on each applicable axis, or explicitly unknown / not applicable;
+- the specific claim supporting the coding;
+- source, page/chapter where available, and primary-text context;
+- tradition, period, work or phase covered;
+- evidence status (well-supported / contested / mixed / insufficient);
+- reviewer confidence and disagreement notes.
+
+Do not average incompatible interpretations into a fake neutral value. For contested thinkers, record multiple readings or scope the profile to a specific work / period.
+
+### Matching
+- Match schools/traditions and thinkers independently.
+- Use the project's four planned similarity views (overall closeness, direction, intensity and largest-axis outlier) as a starting design, not as validated truth.
+- Keep missing / unknown profile dimensions out of the comparison and report evidence coverage; do not impute 50.
+- A match score is a relative similarity under this model, not a probability or identity claim.
+- Axis tension means a combination deserves explanation or is less represented in the current profile set; it does not prove the respondent is inconsistent.
+
+## 6. Coverage and overlap test
+
+Before writing the question bank, build a small test set of diverse profiles and check every axis against them. The initial coverage set should include, where supported by specialist sources:
+- physicalism, idealism, dualism, neutral monism and panpsychism;
+- substance and process traditions;
+- compatibilist, libertarian and hard-determinist positions;
+- substantial-self, no-self and relational / conventional personhood accounts;
+- rationalist, empiricist and selected Indian / Buddhist epistemologies;
+- consequentialist, deontological, virtue, care and Confucian ethical accounts;
+- realist, constructivist, expressivist and relativist metaethical positions;
+- universalist and role-/context-sensitive moral approaches;
+- liberal rights and communitarian / common-good approaches;
+- objectivist, subjectivist and hybrid accounts of meaning;
+- philosophical optimism, pessimism and tragic outlooks;
+- religious and non-religious thinkers across traditions, coded on the same philosophical claims rather than identity labels.
+
+For each profile, ask:
+1. Can its position be represented without forcing it into the wrong pole?
+2. Does the axis distinguish it from profiles that should match differently?
+3. Does it duplicate another axis?
+4. Is the evidence strong enough to code it?
+5. Does it require a conditional tag, or can it be represented on the display line?
+
+## 7. Validation workflow
+
+1. **Construct/content review:** two independent reviewers with relevant philosophical competence check definitions, endpoint symmetry, exclusions and tradition coverage. Resolve disagreements with notes, not arbitrary averaging.
+2. **Cognitive interviews:** test the English and Traditional Chinese items separately. Ask respondents to paraphrase the claim and explain their answer.
+3. **Pilot:** examine item distributions, missing responses, ceiling/floor effects, item discrimination, redundant wording and correlations between axes.
+4. **Structure check:** use exploratory / confirmatory factor analysis only if sample size and the theoretical model justify it. Do not assume all 11 axes form one latent trait; each is intended to represent a distinct philosophical issue.
+5. **Reliability:** estimate consistency within each axis and, if feasible, short-term test–retest stability. High internal consistency is not proof of construct validity.
+6. **Matching audit:** have knowledgeable reviewers inspect profile coding and whether nearest matches are philosophically defensible. Compare alternative scoring choices before selecting weights.
+7. **Poster test:** verify all 11 rows fit a phone-readable share card; use concise bilingual labels and preserve non-linear position tags without making the card dense.
+
+## 8. Open decisions / stop conditions
+
+- Axis 7 (moral truth/status) remains conditional on demonstrated matching value; it is not owner-approved as a new core score.
+- Axis 1 needs a defensible poster treatment for non-linear positions. If the same row cannot show them honestly, revise the display treatment before scoring.
+- Axis 3 needs a carefully worded compatibilism/incompatibilism branch; do not reduce all free-will positions to determinism versus randomness.
+- Axis 5 is intentionally a narrow a priori / experience-dependence summary; the full range of epistemic sources belongs in explanatory tags.
+- Axis 10 should not absorb every theory of flourishing, liberation and suffering.
+- Religious philosophy is cross-cutting, not a generic demographic axis.
+- If an axis fails profile coverage or materially duplicates another, remove or redefine it. Do not force eleven axes simply because the draft contains eleven rows.
+
+No new owner decision is recorded by this document. The existing decisions in `docs/decisions.md` remain authoritative.
+
+## 9. References already screened in this project
+
+Use the screened bibliography in `docs/RESEARCH_SOURCE_AUDIT.md` and the construct analysis in `docs/DESIGN_REVISION.md` as the starting bibliography; do not repeat the broad literature search. Particularly useful foundations already identified include:
+- Oxford Handbooks of Metaphysics and World Philosophy;
+- the Cambridge Element on causation;
+- Matthew Hammerton, “The fundamental divisions in ethics,” *Inquiry* (2022), as one argued ethics framework;
+- specialist *Religious Studies* scholarship and cross-cultural comparative chapters;
+- carefully scoped Stanford Encyclopedia of Philosophy entries and their bibliographies;
+- International Test Commission guidance for adaptation / language-equivalence process.
+
+The screened source audit records where sources are peer-reviewed, specialist, exploratory or insufficient. Do not upgrade a source's evidence status by repeating its citation.
