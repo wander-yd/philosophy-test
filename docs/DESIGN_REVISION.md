@@ -49,7 +49,7 @@ The number of dimensions is **provisional**. Keep 12 only if the revised constru
 | 7. Consequences ↔ Duties/rules | A contrast between two influential ways of justifying actions, but not a map of normative ethics as a whole. Virtue ethics centres character and practical wisdom; care ethics centres relationships and responding to needs; contractualism centres principles that can be justified to others. These do not simply sit between consequences and duties. | **Narrowed for V1 — owner approved 2026-12-19.** Retain only as a conflict-priority dimension: when outcomes and duties conflict, which consideration has priority? Do not present it as a complete ethics spectrum. Represent virtue ethics, care ethics and contractualism explicitly in profile descriptions and evidence notes; add another measured dimension only if it materially improves matching and can be defined independently. |
 | 8. Universal ↔ Relative morality | The label blends at least two different issues: the scope of moral principles (whether some norms apply to everyone) and metaethical status (whether moral truth/justification is objective or framework-relative). Observed cultural disagreement alone establishes neither relativism nor the absence of universal norms. | **Separate conceptually — owner approved 2026-12-19.** Retain universality/scope in the V1 core construct map; defer moral objectivity/framework-relativity unless later shown to materially distinguish the selected traditions and thinkers. Do not equate cultural sensitivity with moral relativism. |
 | 9. Individual first ↔ Community first | The labels can imply selfish individualism versus collectivism and blur personal autonomy, rights, relational obligations, social identity and the common good. These are distinct dimensions in liberal and communitarian theory. It also risks overlapping with Axis 3 (what the self is), Axis 7 (what justifies an action) and Axis 8 (whether moral principles apply universally). | **Narrowed and renamed for V1 — owner approved 2026-12-19.** Use “Individual Autonomy ↔ Common Good” and measure priority between individual autonomy/rights and common-good claims when collective decisions create a genuine conflict. Specify the domain (e.g. public policy or community decisions); do not measure metaphysical selfhood, moral universality, or whether a person is caring/selfish. |
-| 10. Meaning found ↔ Meaning created | Objective purpose, religiously grounded meaning, personal meaning-making and existential accounts overlap but are not one simple opposition. | Split belief in mind-independent/objective purpose from the role of human agency in making meaning, or narrow to one clearly stated question. |
+| 10. Meaning found ↔ Meaning created | The label conflates cosmic purpose with meaning in an individual life, and conflates objective value with personal meaning-making. These are different debates. Contemporary philosophy distinguishes subjectivist, objectivist and hybrid accounts; hybridism cannot be represented accurately as a midpoint on one line. | **Replace the single bipolar axis with two independent dimensions, subject to owner approval:** (a) whether meaning depends partly on objective value independent of a person’s attitudes; (b) whether personal caring/engagement is itself constitutive of meaning. This allows hybrid views to score high on both. Record cosmic purpose versus personal meaning as profile scope/context, not as the same score. |
 | 11. Optimism ↔ Pessimism | Often a prediction/outlook rather than a philosophical position; people can be optimistic in one domain and pessimistic in another. | Remove from the core philosophy vector. Consider a separate optional outlook reflection only if the product later needs it. |
 | 12. Order/structure ↔ Flux/chaos | Order and change can coexist; "chaos" has technical and colloquial meanings. | Reframe only if a clear metaphysical construct is intended, such as substance/stability versus process/becoming. Do not use "chaos" as a synonym for change. |
 
@@ -132,6 +132,31 @@ To avoid construct overlap:
 - Axis 9 asks how individual autonomy/rights should be weighed against shared goods and relational obligations in collective decisions.
 
 If the team cannot write clear items that isolate this trade-off, remove the dimension rather than retain a vague "individual versus community" scale.
+
+
+
+#### Axis 10 — Meaning: objective value and subjective engagement
+
+**Recommendation: replace the original single axis with two independent dimensions.**
+
+The old "Found in the world ↔ Created by us" wording mixes two separate distinctions:
+
+1. **Scope:** Is the question about an overarching purpose of humanity/the universe (cosmic meaning), or about what makes an individual life meaningful? These are not opposites. A person can hold views about both. Record which scope a thinker or tradition addresses as profile context; do not use it as a bipolar score.
+2. **Grounding:** Does meaning depend on value that is at least partly independent of an individual's attitudes (objectivism), on the individual's caring, goals or commitments (subjectivism), or on both (hybridism)?
+
+A more useful V1 representation is two independent constructs:
+- **Objective value:** Can something contribute to a person's life being meaningful partly because it is worthwhile in itself, even if the person does not care about it or choose it?
+- **Subjective engagement:** Does a person's caring, identification, commitment or pursuit help make their life meaningful, rather than merely motivating them to do something already objectively meaningful?
+
+This captures three important patterns without forcing them into a single midpoint:
+- Subjectivist: subjective engagement is central; objective value independent of the person's attitudes is rejected or not required.
+- Objectivist: objective value can confer meaning independently of the person's attitudes; subjective attraction may be helpful but not necessary.
+- Hybridist: meaningfulness requires or is substantially enhanced by both objective worth and subjective engagement.
+
+This is conceptually different from asking whether someone believes life has a cosmic purpose, whether that purpose is religious, or whether meaning is "discovered" rather than "created". Those matters should be recorded in the relevant profile's scope and description, not inferred from these two scores.
+
+**Sources:** Stanford Encyclopedia of Philosophy, "The Meaning of Life" (substantive revision 2026), especially the standard distinction between meaning in a life and cosmic meaning, and its account of subjectivism, objectivism and hybridism:
+- https://plato.stanford.edu/entries/life-meaning/
 
 
 #### Axis 8 — Ethics: universality and moral objectivity
