@@ -16,7 +16,7 @@ The philosophy test is in the design phase. There is no application code, depend
 | docs/METHODOLOGY_REVIEW.md | Diagnostic desk review of the original design |
 | docs/DESIGN_REVISION.md | Research-backed proposal, including the compact-dimension principle and second evidence-quality / issue-map pass; not yet consolidated into the original design |
 | docs/CONSENSUS_EVIDENCE_AUDIT.md | Verbatim full Consensus follow-up report, including citation markers and its source-quality assessment |
-| docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger reference base, missing-topic analysis and provisional 11-module hybrid map |
+| docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger reference base, missing-topic analysis and provisional 11-module hybrid map |\n| docs/MODULE_REVIEW_01_REALITY.md | Owner-review brief for Module 1: fundamental nature of reality, representation options and recommendation |
 | AGENTS.md | Project-specific rules and code map |
 | docs/decisions.md | Settled product and construct-design decisions |
 | docs/progress.md | Current open work |
