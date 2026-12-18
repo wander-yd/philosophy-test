@@ -41,7 +41,7 @@ The number of dimensions is **provisional**. Keep 12 only if the revised constru
 | Current axis | Conceptual problem | Proposed treatment |
 |---|---|---|
 | 1. Materialism ↔ Idealism | Broad metaphysical families; dualism, neutral monism and domain-specific forms do not sit neatly on one line. | Narrow the question to a defined claim about the fundamental nature of reality. Record major alternatives rather than silently putting them at 50. |
-| 2. Determinism ↔ Free will | They are not opposite ends of one scale: compatibilists explicitly hold that free will can coexist with causal determinism. "Free will" also refers to several accounts of control and agency. Indeterminism alone does not establish freedom. | **Split.** Measure (a) commitment to causal determinism and (b) the kind of agency/control a person thinks humans can have. Do not infer compatibilism merely from two high scores; record the compatibility judgement explicitly if the profile library needs it. Treat randomness as distinct from agency. |
+| 2. Determinism ↔ Free will | They are not opposite ends of one scale: compatibilists explicitly hold that free will can coexist with causal determinism. "Free will" also refers to several accounts of control and agency. Indeterminism alone does not establish freedom. | **Split into two independent dimensions — owner approved 2026-12-19.** Measure (a) commitment to causal determinism and (b) the kind of agency/control a person thinks humans can have. Do not infer compatibilism merely from two high scores; record the compatibility judgement explicitly if the profile library needs it. Treat randomness as distinct from agency. |
 | 3. Substantial self ↔ No-self / constructed self | The axis mixes the existence of an enduring independent subject, personal identity over time, and the social/psychological formation of identity. Buddhist no-self arguments are not simply the claim that ordinary persons do not exist. | **Narrow and rename.** If retained, measure one defined metaphysical claim about whether there is a permanent, independent self/subject. Remove "constructed self" from the opposite pole. Treat personal persistence and socially/psychologically constituted identity as separate questions; add them only if the construct map shows a clear need. |
 | 4. Rationalism ↔ Empiricism | Reason and experience are both used; the axis can mix source of knowledge, justification and method. | Narrow to a specified epistemic question, and define what priority means. Avoid treating the poles as mutually exclusive habits. |
 | 5. Realism ↔ Constructivism | These terms change meaning by domain (metaphysics, science, ethics, social categories). | Specify the target domain and exact claim. Split by domain where necessary; do not equate constructivism with denying reality. |
@@ -60,7 +60,9 @@ These three items should be resolved before any statements are drafted.
 
 #### Axis 2 — Agency: determinism and free will
 
-**Recommendation: split the current single axis.**
+<em>Owner decision, 2026-12-19: approved as two independent dimensions.</em>
+
+**Decision: split the current single axis.**
 
 Causal determinism is a thesis about how events follow from the past and laws of nature. Free will concerns the kind of control, alternatives or sourcehood required for agency. Compatibilism exists precisely because these are not simple opposites: it holds that free will is compatible with determinism. Contemporary accounts also disagree about what free will requires (for example, alternative possibilities versus sourcehood or reasons-responsive control).
 
