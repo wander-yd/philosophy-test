@@ -135,7 +135,9 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 ### Axis 5 — A priori justification ↔ Experience-dependent justification
 
-**Question being measured:** Can substantive knowledge be justified independently of sensory / empirical experience, or does knowledge of the relevant kind depend on experience?
+**Question being measured:** Can at least some substantive knowledge be justified independently of sensory / empirical experience, or does justification in the relevant domain depend on experience?
+
+**Interpretation rule:** the poles concern the dependence of justification, not whether a person or school accepts reason versus observation. A position can accept both a priori reasoning and empirical knowledge. Record the relative claim actually made; do not treat a mixed epistemology as a midpoint by default.
 
 **Display endpoints**
 - A priori: at least some substantive knowledge can be justified independently of sensory experience.
@@ -177,11 +179,11 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 ### Axis 8 — Universal moral scope ↔ Context-/relationship-sensitive moral scope
 
-**Question being measured:** Do the same basic moral norms apply across people and contexts, or can obligations legitimately vary with relationships, roles or circumstances?
+**Question being measured:** Should moral obligations be understood impartially across persons, or can relationships, roles and circumstances legitimately differentiate which obligations apply or their priority?
 
 **Display endpoints**
-- Universal scope: core moral norms apply across persons / contexts, even if application requires judgement.
-- Context-/relationship-sensitive scope: relationships, roles or circumstances can legitimately alter which obligations apply or their priority.
+- Universal / impartial scope: relevant moral claims or obligations apply across persons without being restricted by personal relationship or social role.
+- Role-/relationship-sensitive scope: relationships, roles or circumstances can legitimately generate differentiated obligations or alter their priority.
 
 **Do not infer:** that contextual ethics denies all universal principles, or that universalism requires identical treatment in every circumstance. Do not equate this axis with metaethical relativism.
 
@@ -197,7 +199,7 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 - Individual autonomy / rights: collective goals should be constrained by individual rights and autonomy.
 - Common good: individual claims may be limited where doing so is justified by the shared good or collective welfare.
 
-**Scope rule:** preserve the owner's approved narrow trade-off. Do not turn it into a full left–right political ideology score.
+**Scope rule:** preserve the owner's approved narrow trade-off. Do not turn it into a full left–right political ideology score. Only code a school or thinker when sources address a genuine conflict between individual autonomy/rights and collective welfare; social harmony, hierarchy, public benefit or anti-authoritarian language alone is insufficient.
 
 **Do not conflate:** social ontology, moral scope, care / compassion, or whether a person is selfish / cooperative.
 
@@ -217,7 +219,7 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 **Profile tags:** objectivist, subjectivist, hybrid, eudaimonic accounts, existentialist accounts, religious accounts of purpose, liberation-oriented accounts. Record the actual claim; do not treat these labels as equivalent.
 
-**Scope rule:** retain one broad meaning construct under the compact-dimension decision. Do not split objective value and subjective engagement into separate scores unless later matching evidence shows independent value. Human flourishing, liberation and suffering can be explained in profiles but must not all be treated as synonyms for meaning.
+**Scope rule:** retain one broad meaning construct under the compact-dimension decision. Do not split objective value and subjective engagement into separate scores unless later matching evidence shows independent value. This axis concerns meaning in a human life; eudaimonia, ataraxia, liberation, salvation, intellectual perfection and suffering are not automatically theories of meaning. Use a position only where a source explicitly makes the relevant meaning claim.
 
 ### Axis 11 — Philosophical optimism ↔ Philosophical pessimism
 
@@ -231,7 +233,7 @@ This is a candidate specification, not a decision log update. Axis 7 remains exp
 
 **Profile tags:** philosophical optimism, pessimism, tragic outlook, theodicy / problem-of-evil responses, world-affirming and world-renouncing positions where relevant.
 
-**Coverage check:** distinguish claims about the value of existence from claims about suffering, evil, progress, fate and personal meaning. Retain as a philosophical position per the owner's existing decision; do not silently demote it based only on the research proposal.
+**Coverage check:** distinguish claims about the overall value of existence from claims about suffering, evil, progress, fate, flourishing and personal meaning. Retain as a philosophical position per the owner's existing decision. The current matrix does not contain a deliberate sample of thinkers who directly argue about the value of existence; this is a source/sampling gap, not grounds to silently demote the construct.
 
 ## 4. Cross-cutting domain: religious philosophy
 
@@ -297,34 +299,36 @@ Before writing the question bank, build a small test set of diverse profiles and
 - philosophical optimism, pessimism and tragic outlooks;
 - religious and non-religious thinkers across traditions, coded on the same philosophical claims rather than identity labels.
 
-### Preliminary coverage stress test
+### Preliminary coverage stress test (initial)
 
-This is a **design stress test**, not a completed scholarly coding of these traditions. It checks whether the proposed axes have room for the main kinds of positions already identified in the project's research. It does not assign numerical profile scores.
+This earlier stress test was a design screen, not a complete scholarly coding. The more detailed first-pass findings are now in [PROFILE_COVERAGE_MATRIX.md](PROFILE_COVERAGE_MATRIX.md). The table below records the updated disposition rather than repeating its row-by-row content.
 
-| Axis | Representative positions / traditions to test | Preliminary result |
+| Axis | Updated coverage finding | Current disposition |
 |---|---|---|
-| 1. Physical ↔ Mental fundamentality | Physicalism, idealism, dualism, neutral monism, panpsychism | **Needs non-linear states.** The endpoints cover physicalist and idealist emphasis; dualism and neutral monism need named states; panpsychism is an overlay, not an exclusive point. |
-| 2. Substance ↔ Process | Substance metaphysics, process philosophy, event / relational ontologies | **Usable with scope notes.** Do not automatically code Buddhist impermanence or Daoist change as process metaphysics; verify each tradition's own ontology. |
-| 3. Compatibilism ↔ Incompatibilism | Compatibilism, libertarian free will, hard determinism, selected accounts of divine causation and responsibility | **Needs branch.** The main line captures the compatibility question; the follow-up separates libertarian from hard-determinist positions. Theological traditions require specific source-based coding. |
-| 4. Permanent self ↔ No permanent independent self | Substantial-self accounts, Buddhist no-self positions, Jain accounts of jīva, relational / conventional personhood | **Usable with tradition-specific definitions.** These positions must not be treated as interchangeable versions of a Western “self” debate. |
-| 5. A priori ↔ Experience-dependent justification | Rationalist and empiricist theories; Nyāya pramāṇas; Buddhist epistemology; testimony and revelation | **Partial summary only.** The axis captures dependence on experience, not the full range or ranking of epistemic sources. Keep source-specific tags. |
-| 6. Consequences ↔ Duties / constraints | Consequentialism, deontology, rights-based constraints; virtue, care and Confucian ethics as boundary tests | **Narrow by design.** The line applies to genuine outcome-versus-duty conflicts. Virtue, care and many Confucian accounts may not sit meaningfully on it; retain profile tags and avoid forced midpoint coding. |
-| 7. Mind-independent ↔ Attitude-/framework-dependent moral truth | Moral realism, constructivism, expressivism, error theory, relativism | **Needs profile distinctions.** The endpoints are a high-level contrast, not a mutually exclusive taxonomy. Keep this axis conditional on evidence that it improves matching. |
-| 8. Universal ↔ Context-/relationship-sensitive moral scope | Universalist theories, role-based ethics, care ethics, moral particularism | **Usable with careful wording.** Context sensitivity does not automatically reject universal principles; code the actual claim about scope and obligation. |
-| 9. Individual autonomy / rights ↔ Common good | Liberal rights theories, communitarian approaches, republican theories, distributive-justice accounts | **Narrow by design.** It captures one collective-decision trade-off, not the full structure of justice. Equality, need, desert and authority require profile tags. |
-| 10. Meaning discovered ↔ Meaning created | Objectivist and subjectivist theories of meaning, existentialist accounts, eudaimonic and liberation-oriented traditions | **Needs explanatory tags.** Eudaimonia, liberation and salvation are not automatically theories of objective meaning; do not assign them to an endpoint without a specific argument. |
-| 11. Philosophical optimism ↔ Philosophical pessimism | Philosophical optimism, pessimism and tragic outlooks | **Usable only with a tight definition.** Do not infer a philosophical position from mood, suffering reports or expectations about the future. |
+| 1. Physical ↔ Mental fundamentality | Physicalist and idealist emphases are line-readable; dualism, neutral monism and hylomorphism are not scalar midpoints. | Retain with named non-linear states in the same poster row. |
+| 2. Substance ↔ Process | Some profiles are clear; cross-tradition analogies based on change/impermanence are unsafe. | Retain provisionally; require sources in each tradition's own terms. |
+| 3. Compatibilism ↔ Incompatibilism | The school sample is weak because most schools were not selected around free-will debates. Thinker-level matching may be more informative. | Retain provisionally; expand thinker-level coverage before confirming. |
+| 4. Permanent independent self ↔ No permanent independent self | Useful distinctions exist, but self, soul, personhood and personal continuity differ across traditions. | Retain narrowly with tradition-specific interpretation. |
+| 5. A priori ↔ Experience-dependent justification | A useful narrow question, but it does not cover the plurality of epistemic sources; many positions accept both a priori and empirical justification. | Retain with clarified interpretation and source-specific tags; no false binary inference. |
+| 6. Consequences ↔ Duties / constraints | Works only for a genuine outcome-versus-duty conflict. Virtue, care and role ethics are not intermediate values. | Retain narrowly, as already approved. |
+| 7. Moral truth/status | The sample does not demonstrate incremental matching value. | Do not score initially; retain as profile metadata pending a later matching test. |
+| 8. Moral scope | Potentially differentiating when framed as impartial versus differentiated obligations. | Retain with clarified endpoint wording; not a moral relativism scale. |
+| 9. Autonomy/rights ↔ Common good | Current sample did not adequately test explicit collective-conflict positions. General social harmony/common-benefit language is not enough. | Retain narrowly per owner decision; require direct evidence for each profile. |
+| 10. Meaning discovered ↔ Meaning created | The current sample has only a clearer existentialist candidate; flourishing, liberation and salvation are not proxy evidence. | Provisional retain; keep narrowly about meaning in a human life. |
+| 11. Philosophical optimism ↔ pessimism | The sample lacks thinkers directly addressing overall existential value. | Retain per owner decision; build a targeted thinker set before coding. |
 
-**Overall result:** the 11-axis set is a plausible candidate, not a clean set of 11 interchangeable bipolar scales. Axes 1 and 3 clearly need conditional / non-linear handling. Axes 5–10 need profile tags and carefully scoped claims. Axes 6 and 9 must remain narrow. Axis 7 remains optional. This is consistent with the 12 Axes pattern: keep the poster compact while using the question and profile layers to preserve distinctions.
+**Overall result:** no axes are merged at this stage. The constructs remain distinct when their scopes are kept narrow. Axis 7 is deferred from scored results; Axes 2, 3 and 10 remain provisional; Axes 1, 4, 5, 6, 8, 9 and 11 remain candidates under the stated restrictions. This is an audit recommendation, not a new owner decision or final scoring specification.
 
-The separate religious-philosophy domain should be tested across these axes rather than forced into one “religiousness” continuum. For example, a religious thinker may have a position on metaphysics, knowledge, moral truth, moral scope, ethics and meaning; those claims should be coded independently. This is a product-structure recommendation, not a claim that every religious tradition is fully covered by the current bibliography.
+### Overlap and boundary check
 
-For each profile, ask:
-1. Can its position be represented without forcing it into the wrong pole?
-2. Does the axis distinguish it from profiles that should match differently?
-3. Does it duplicate another axis?
-4. Is the evidence strong enough to code it?
-5. Does it require a conditional tag, or can it be represented on the display line?
+- Axis 1 asks what kind of reality is fundamental; Axis 2 asks whether entities or processes are ontologically primary.
+- Axis 2 concerns ontology generally; Axis 4 concerns the self specifically.
+- Axis 6 asks what justifies an action in a defined conflict; Axis 8 asks how broadly or differentially obligations apply.
+- Axis 7 concerns the status/truth of moral claims; Axis 8 concerns their scope.
+- Axis 8 concerns moral obligations; Axis 9 concerns individual rights/autonomy versus collective welfare in public decisions.
+- Axis 10 concerns meaning in an individual life; Axis 11 concerns the overall value/condition of existence.
+
+No pair currently has a sufficiently demonstrated overlap to justify merging. This remains subject to specialist review and a later empirical matching audit.
 
 ## 7. Validation workflow
 
