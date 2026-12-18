@@ -4,7 +4,7 @@ Status date: 2026-12-19. The repository copy is the source of truth.
 
 ## In one paragraph
 
-The philosophy test is in the design phase. There is no application code, dependency file, or deployment. PR #1 (agent handover) is merged. Draft PR #2 contains the diagnostic methodology review and a research-backed design proposal. The owner has now confirmed a compact-design principle: aim for roughly 10–12 broad, meaningful dimensions; represent philosophical nuance mainly through profile labels, explanations and evidence notes; split dimensions only when independent scores materially improve useful matching. The next task is to reassess prior proposed splits under this principle, not to continue adding axes automatically.
+The philosophy test is in the design phase. There is no application code, dependency file, or deployment. PR #1 (agent handover) is merged. Draft PR #2 contains the diagnostic methodology review, a research-backed design proposal, the Consensus reports and a separate source-quality/construct-map audit. The owner has now confirmed a compact-design principle: aim for roughly 10–12 broad, meaningful dimensions; represent philosophical nuance mainly through profile labels, explanations and evidence notes; split dimensions only when independent scores materially improve useful matching. The next task is to reassess prior proposed splits under this principle, not to continue adding axes automatically.
 
 ## What exists
 
@@ -14,7 +14,7 @@ The philosophy test is in the design phase. There is no application code, depend
 | docs/DESIGN.md | Original English design draft |
 | docs/DESIGN.zh-TW.md | Original Traditional Chinese design draft |
 | docs/METHODOLOGY_REVIEW.md | Diagnostic desk review of the original design |
-| docs/DESIGN_REVISION.md | Research-backed proposal, including the compact-dimension principle; not yet consolidated into the original design |
+| docs/DESIGN_REVISION.md | Research-backed proposal, including the compact-dimension principle and second evidence-quality / issue-map pass; not yet consolidated into the original design |\n| docs/CONSENSUS_EVIDENCE_AUDIT.md | Verbatim full Consensus follow-up report, including citation markers and its source-quality assessment |\n| docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger reference base, missing-topic analysis and provisional 11-module hybrid map |
 | AGENTS.md | Project-specific rules and code map |
 | docs/decisions.md | Settled product and construct-design decisions |
 | docs/progress.md | Current open work |
@@ -51,10 +51,21 @@ The owner initially approved the following splits, then confirmed the compact-di
 - **Realism ↔ Constructivism:** remove provisionally as a generic score; preserve domain-specific views in profiles (scientific, moral, social, etc.) because realism and constructivism vary by subject matter and overlap with the reality dimension.
 - **Skepticism ↔ Conviction:** remove provisionally as a generic bipolar score; general comfort with uncertainty belongs, if needed, in the secondary thinking-approach layer. Specific skeptical schools remain profile metadata.
 
+## Second evidence-quality and issue-map pass
+
+Completed a second Consensus search and independent source check. Read [RESEARCH_SOURCE_AUDIT.md](RESEARCH_SOURCE_AUDIT.md) before continuing. Key conclusions:
+
+- The first Consensus report exposed 18 citations although metadata said 20 papers were included; two records were not individually available for audit.
+- Several initial supporting records were repository preprints, theses, or non-specialist/low-visibility publications. Do not treat all cited sources as equal.
+- Stronger foundations include specialist Oxford/Cambridge academic volumes, the peer-reviewed *Inquiry* ethics paper, the peer-reviewed *Religious Studies* article, specialist comparative chapters, and carefully scoped SEP entries.
+- The revised proposal is an 11-module hybrid map, not 11 forced bipolar scores: reality, ontology, causation/agency, self/personhood, epistemic sources, ethical justification, moral truth/status, moral scope, justice/social order, ultimate reality/religious philosophy, and human flourishing/meaning/suffering.
+- The proposal reopens the placement of optimism/pessimism and broadens the autonomy/common-good topic into a larger justice/social-order module. These remain proposals; no owner-approved decisions have been silently changed.
+- Global coverage is not yet demonstrated. Chinese, Indian, Buddhist and some Islamic sources are better represented than African, Indigenous and oral traditions; qualified specialists and primary texts are still required.
+
 ## Still provisional
 
-- Final construct count and exact definitions for every axis.
-- Whether each of the three items above needs one score, multiple scores, or a non-linear/profile-level representation.
+- Final construct count and exact definitions for every axis/module. The current research proposal is 11 hybrid issue modules, not a final score-axis list.
+- Which of the proposed 11 modules should be scored, categorical, branched or profile-only; especially epistemic sources, metaethics, justice/social ontology and religious philosophy.\n- Whether the optimism/pessimism topic remains core or moves to optional profile metadata.\n- How to keep moral scope separate from moral truth-status and justice separate from social ontology.
 - Final list and granularity of school/tradition and thinker profiles.
 - Matching formula and treatment of uncertain or missing profile evidence.
 - Question bank, response scale, item selection and bilingual review protocol.
