@@ -10,6 +10,22 @@ Start every session with [docs/HANDOVER.md](docs/HANDOVER.md): it says where the
 
 Read `docs/DESIGN.md` (the architecture section first), then `docs/decisions.md`, then the feature design in `docs/design/` if one exists. If a design conflicts with the architecture or a recorded decision, name both, explain the trade-off and wait for the owner.
 
+## Mandatory reuse-first workflow
+
+Before proposing or building a new feature, subsystem, scoring method, data pipeline, or architecture:
+
+1. **Inspect this repository first:** read the current handover, decisions, design, existing implementation, tests, and progress. Do not assume an old plan is still current.
+2. **Search for existing solutions:** identify mature projects or established methods that already address the requirement.
+3. **Inspect the real thing:** read its source, documentation, tests, limitations, and licence/permission terms. Summaries and memory are not sufficient evidence.
+4. **Map fit:** classify each relevant component as **Reuse**, **Adapt**, **Test before adopting**, or **Build only for a demonstrated gap**.
+5. **Test before expanding:** define a small baseline and concrete pass/fail cases. Compare the candidate approach against the simplest adequate alternative before adding complexity.
+6. **Build only for evidence-backed gaps:** do not create a parallel architecture, duplicate audit, new abstraction, or extra score merely because it is possible.
+7. **Record verified deviations:** document what was reused, adapted, rejected, and why. Update this guide/handover so a new session does not restart the same investigation.
+
+For the 12 Axes reference specifically: inspect `RomanCypherpunk/12axes` as a read-only design reference. Its repository licence is restrictive, not an open-source reuse licence. Do not copy its code, questions, wording, profiles, vectors, archetypes, scoring/matching implementation, weights, thresholds, calibration, assets, or API. Reimplement independently from this project's own requirements; if a proposed reuse might go beyond abstract design ideas, stop and obtain permission/legal review. Do not describe its tests as passing unless CI or execution evidence has been checked.
+
+**Required output for substantial design work:** a short reuse map, the test used to decide fit, and an explicit reason for every new component. This workflow is mandatory; the owner should not need to remind the assistant.
+
 ## Rules, and why
 
 1. **Plan first, wait for "go".** Post a short step-by-step plan that names the model tier and effort for each step. "Don't do yet" means discuss only. *Why: he wants to see each step before deciding.*
