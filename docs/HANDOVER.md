@@ -40,6 +40,7 @@ The following are design proposals, not confirmed implementation decisions:
 - Axis 3 is approved as a narrower permanent/independent-self construct. Personal persistence and social/psychological construction are excluded from that axis and are not added as separate V1 dimensions.
 - Axis 8 is approved as moral universality/scope for V1; metaethical objectivity/framework-relativity is deferred and is not bundled into the same axis.
 - Axis 7 is approved only as a narrow conflict-priority construct: outcomes versus duties when they conflict. It is not a full map of normative ethics; virtue, care and contractualist approaches remain explicit in profile descriptions/evidence.
+- Axis 9 is approved as “Individual Autonomy ↔ Common Good”, limited to priority between individual autonomy/rights and common-good claims in genuine collective-decision conflicts.
 - The remaining axis definitions and total number of dimensions are still under review; do not preserve 12 if the concepts do not support it.
 - The final list and granularity of school/tradition and thinker profiles.
 - The matching baseline and treatment of uncertain or missing profile evidence.
