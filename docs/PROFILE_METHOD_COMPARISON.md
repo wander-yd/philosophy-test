@@ -158,7 +158,7 @@ This keeps the useful part of the reference architecture—common constructs, in
 - The test does not approve or remove any axis and does not change `docs/decisions.md`.
 - No full question bank, code, UI, deployment, stack or licence decision is included.
 
-**Stop here:** the method decision is to prefer evidence-coded historical profiles, while keeping the shared questionnaire for user measurement. The next bounded task—only after the candidate axes are reviewed—is to draft and test the profile coding rubric, not to write hundreds of quiz items.
+**Stop here:** the method decision is to prefer evidence-coded historical profiles, while keeping the shared questionnaire for user measurement. The coding rubric has since been drafted and pilot-tested in `PROFILE_CODING_RUBRIC.md`. The first exploratory catalog batch is recorded in `PROFILE_CATALOG_BATCH_01.md`. Specialist review is optional for the for-fun product; no numeric vectors or matching implementation are implied.
 
 ## 10. Sources inspected
 
