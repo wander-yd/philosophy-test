@@ -1,6 +1,6 @@
 # Philosophy test: guide for AI assistants
 
-A free, anonymous quiz that builds a multidimensional philosophical profile and matches a person to the schools and thinkers their answers resemble. The current target is roughly 10–12 useful display axes; the final count remains subject to construct and coverage review. It runs entirely in the browser (static site, no server, no database). The live code is this repository; it currently holds the design only, no application code yet. Nothing here is legacy.
+A free, anonymous quiz that builds a multidimensional philosophical profile and matches a person to the schools and thinkers their answers resemble. The current target is roughly 10–12 useful display axes; the final count remains subject to construct and coverage review. It runs entirely in the browser (static site, no server, no database). The live code is this repository. It currently holds the design plus a test-only categorical matching prototype under `prototype/`; there is still no application, UI, dependency file or deployment. Nothing here is legacy.
 
 The owner writes in English and Chinese and decides what gets built. Reply in the language he writes in. His general working rules are in his private kit (`portable-ai-brain/maintenance/working-rules.md`); this file adds what is specific to this repository and wins where they differ. This repository is public, so everything an assistant needs is written here or in `docs/`.
 
