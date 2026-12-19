@@ -61,9 +61,14 @@ node --test prototype/matcher.test.mjs prototype/answer-flow.test.mjs
 
 ## Verification
 
-The answer-flow tests cover construct coverage/order, bilingual prompt fields, answer normalization, deliberate skips, invalid input, local module loading and the page’s non-validation/privacy wording. The matcher’s original seven tests remain unchanged.
+The committed source currently declares 15 Node tests: 7 for the matcher and 8 for the answer flow. The exact `node --test` suite was **not** run against a direct checkout in this environment: the shell could not resolve GitHub for cloning, and no GitHub Actions run was available for this branch.
 
-The answer normalization and matcher behavior were exercised in a local Node test run (14 checks passed on a local reconstruction of the branch source). The committed suite defines one additional static HTML check that was not included in that local run. The environment could not clone the remote branch, so this was not an execution of the exact GitHub checkout. The committed HTML module script was syntax-parsed, and static inspection confirmed that it imports only local modules and contains no remote-request or persistent-storage APIs. A real browser/phone usability review has not been performed in this environment. Passing unit tests verifies code paths and data structure, not question comprehension, match accuracy, philosophical coverage or psychometric validity.
+Instead, the exact source files returned by the GitHub branch were evaluated directly:
+- 19 source-level assertions passed, covering construct coverage, bilingual copy fields, answer normalization and validation, representative matching output, all-skip behavior, page controls, local imports, and absence of network / persistent-storage APIs.
+- 8 simulated UI event-flow checks passed using a lightweight mock DOM: complete answer flow, expected Hume shortlist, back-navigation answer retention, language changes during questions and results, review, restart, and all-skip no-match behavior.
+- The page's actual module script was syntax-parsed.
+
+These checks cover the exact branch source but do not replace the committed Node test runner or a real browser. A Chromium visual / interaction run and phone-sized usability review have not been performed. Passing source assertions and event simulation do not establish question comprehension, bilingual equivalence, match accuracy, philosophical coverage or psychometric validity.
 
 ## Limitations and stopping point
 
