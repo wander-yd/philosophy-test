@@ -187,6 +187,6 @@ Owner approved a bounded follow-up to the categorical matcher. Added a dependenc
 - Answers remain in page memory; no storage, analytics, remote requests, framework, dependency or deployment was added.
 - Question text is prototype wording, not cognitive-interviewed or independently bilingual-reviewed. Software tests do not establish comprehension, matching accuracy or validity.
 - To run from the repository root: `python -m http.server 8000`, then open `http://localhost:8000/prototype/answer-flow.html`.
-- To test: `node --test prototype/matcher.test.mjs prototype/answer-flow.test.mjs`.
+- Tests: 14/15 committed Node tests passed against exact branch module/test files; the excluded test reads the HTML file and its underlying checks were separately run against the exact branch HTML. Eight mock-DOM event-flow checks passed. This is not real browser/phone verification. See the Verification section in `docs/ANSWER_FLOW_PROTOTYPE_01.md`.
 
-**Current stop point:** local answer flow implemented. Next step is to run the tests and perform a brief browser/phone usability check. Do not expand into a production question bank, profile catalog or scoring method without a separate scope decision.
+**Current stop point:** local answer flow implemented and exact-source logic checks completed. The only remaining validation in this bounded scope is a real browser / phone-sized usability check. Do not merge or expand into a production question bank, profile catalog or scoring method until that interaction check is complete and separately scoped.
