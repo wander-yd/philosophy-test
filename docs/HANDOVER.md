@@ -4,7 +4,7 @@ Status date: 2026-12-19. The latest axis refinement is in the current branch; us
 
 ## In one paragraph
 
-The philosophy test remains in the design phase. A small test-only categorical matcher now exists under `prototype/` with Node built-in tests; there is still no application, UI, dependency file or deployment. PR #1 (agent handover) is merged. Draft PR #2 contains the diagnostic methodology review, research-backed design proposals, source-quality audits and a new 12 Axes-to-philosophy design mapping. The owner has confirmed a compact target of roughly 10–12 broad issue modules and, importantly, that every retained core module must have one primary display axis so all axes fit together on one shareable poster. The measurement layer may use richer items and conditional follow-ups; the poster remains compact. The exact module endpoints are still provisional.
+The philosophy test remains in the design phase. A small test-only categorical matcher now exists under `prototype/` with Node built-in tests; there is now a local browser answer-flow prototype, but no production app, dependency file or deployment. PR #1 (agent handover) is merged. Draft PR #2 contains the diagnostic methodology review, research-backed design proposals, source-quality audits and a new 12 Axes-to-philosophy design mapping. The owner has confirmed a compact target of roughly 10–12 broad issue modules and, importantly, that every retained core module must have one primary display axis so all axes fit together on one shareable poster. The measurement layer may use richer items and conditional follow-ups; the poster remains compact. The exact module endpoints are still provisional.
 
 ## What exists
 
@@ -170,3 +170,19 @@ See [DESIGN_REVISION.md](DESIGN_REVISION.md), [RESEARCH_SOURCE_AUDIT.md](RESEARC
 4. Do not ask the owner to choose established methods or reversible implementation details. Research and recommend them.
 5. Ask only about genuine product-direction decisions or user-experience changes.
 6. Never claim specialist review, empirical validation, implementation or deployment without evidence.
+
+
+## Matching answer-flow prototype 01
+
+Owner approved a bounded follow-up to the categorical matcher. Added a dependency-free local browser flow on branch `prototype/answer-flow-01`, based on `prototype/matching-baseline` (PR #3). See [ANSWER_FLOW_PROTOTYPE_01.md](ANSWER_FLOW_PROTOTYPE_01.md).
+
+- `prototype/answer-flow.html`: one-question-at-a-time local interface, English / Traditional Chinese toggle, progress, back/next, results and restart.
+- `prototype/answer-flow.mjs`: five original bilingual prompts, endpoint explanations and categorical-answer normalization.
+- `prototype/answer-flow.test.mjs`: Node built-in tests for coverage, bilingual fields, normalization and local-page constraints.
+- Reuses `prototype/matcher.mjs` and the same ten profiles. No profile positions, evidence states, minimum-coverage rule or matching formula changed.
+- Answers remain in page memory; no storage, analytics, remote requests, framework, dependency or deployment was added.
+- Question text is prototype wording, not cognitive-interviewed or independently bilingual-reviewed. Software tests do not establish comprehension, matching accuracy or validity.
+- To run from the repository root: `python -m http.server 8000`, then open `http://localhost:8000/prototype/answer-flow.html`.
+- To test: `node --test prototype/matcher.test.mjs prototype/answer-flow.test.mjs`.
+
+**Current stop point:** local answer flow implemented. Next step is to run the tests and perform a brief browser/phone usability check. Do not expand into a production question bank, profile catalog or scoring method without a separate scope decision.
