@@ -150,7 +150,7 @@ See [DESIGN_REVISION.md](DESIGN_REVISION.md), [RESEARCH_SOURCE_AUDIT.md](RESEARC
 4. Review the thinker-level audit in `docs/PROFILE_COVERAGE_MATRIX.md` §9 and the proposed Axis 9/10 wording in `docs/AXIS_SPECIFICATION.md`.
 5. After construct approval, obtain specialist review for under-covered traditions before claiming global coverage.
 6. Draft candidate questions and conduct cognitive/bilingual review only after constructs and profile scope are stable.
-7. Plan application setup separately; no current approval authorizes code or deployment.
+7. Review `docs/MATCHING_PROTOTYPE_01.md`. The owner authorized this test-only prototype; that approval does not authorize app setup, UI, deployment or production scoring.
 
 ## Boundaries and risks
 
