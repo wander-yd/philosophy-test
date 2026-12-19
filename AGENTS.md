@@ -1,6 +1,6 @@
 # Philosophy test: guide for AI assistants
 
-A free, anonymous quiz that builds a multidimensional philosophical profile and matches a person to the schools and thinkers their answers resemble. The current target is roughly 10–12 useful display axes; the final count remains subject to construct and coverage review. It runs entirely in the browser (static site, no server, no database). The live code is this repository; it currently holds the design only, no application code yet. Nothing here is legacy.
+A free, anonymous quiz that builds a multidimensional philosophical profile and matches a person to the schools and thinkers their answers resemble. The current target is roughly 10–12 useful display axes; the final count remains subject to construct and coverage review. It runs entirely in the browser (static site, no server, no database). The live code is this repository. It currently holds the design plus a test-only categorical matcher and local browser answer-flow prototype under `prototype/`; there is still no production app, dependency file or deployment. Nothing here is legacy.
 
 The owner writes in English and Chinese and decides what gets built. Reply in the language he writes in. His general working rules are in his private kit (`portable-ai-brain/maintenance/working-rules.md`); this file adds what is specific to this repository and wins where they differ. This repository is public, so everything an assistant needs is written here or in `docs/`.
 
@@ -62,7 +62,8 @@ Planned layout (see `docs/DESIGN.md`, Architecture):
 | Folder | Owns |
 |---|---|
 | `src/data/` | `axes.json`, `questions.json`, `profiles.json`. Data only, no code. |
-| `src/engine/` | Pure functions: subset picking, axis scoring, a transparent baseline distance matcher and ranking. Add other matching measures only if prewritten tests show a distinct improvement. No page, no browser API. Unit-tested. |
+| `src/engine/` | Planned production pure functions: subset picking, axis scoring and a transparent baseline matcher. Add other measures only if prewritten tests show distinct improvement. |
+| `prototype/` | Test-only matcher, Node built-in tests, and local browser answer-flow prototype. Not production architecture or deployment. |
 | `src/ui/` | Quiz screens, result page, radar chart, share card. |
 | `src/lib/` | Share-link encoding (`url.ts`) and translations (`i18n.ts`). |
 
