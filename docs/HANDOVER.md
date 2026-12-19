@@ -14,6 +14,10 @@ The philosophy test remains in the design phase. A small test-only categorical m
 | prototype/matcher.mjs | Test-only categorical baseline using the existing 10 profiles × 5 constructs |
 | prototype/matcher.test.mjs | Node built-in tests for the baseline |
 | docs/MATCHING_PROTOTYPE_01.md | Reuse map, baseline rules, virtual-user smoke tests and limitations |
+| `prototype/answer-flow.html` | Local bilingual browser interaction prototype; not production UI |
+| `prototype/answer-flow.mjs` | Five bilingual construct prompts and answer normalization |
+| `prototype/answer-flow.test.mjs` | Node built-in tests for answer-flow data and validation |
+| `docs/ANSWER_FLOW_PROTOTYPE_01.md` | Scope, reuse map, run instructions, verification and limitations |
 | docs/DESIGN.md | Original English design draft |
 | docs/DESIGN.zh-TW.md | Original Traditional Chinese design draft |
 | docs/METHODOLOGY_REVIEW.md | Diagnostic desk review of the original design |
