@@ -40,7 +40,7 @@ English and Traditional Chinese are both available. The wording is prototype cop
 - The page calls the existing `matchProfiles` function with the user’s categorical answers.
 - It shows up to five profiles, agreement count against comparable constructs, direct (D) and qualified (Q) evidence counts, and the exact construct-level comparisons.
 - Unknown and unresolved contested cells remain excluded. Profiles with fewer than two comparable constructs remain excluded.
-- The UI does not present the agreement rate as probability or confidence.
+- The UI does not present the agreement rate as probability or confidence. The baseline has no minimum-agreement threshold, so a profile with zero agreements can still appear if it has enough comparable cells; the result page explicitly warns that the list is only relative to this sparse catalog.
 - Answers remain in page memory only. There is no local storage, analytics, network request, or server-side processing.
 
 ## Run locally
@@ -63,7 +63,7 @@ node --test prototype/matcher.test.mjs prototype/answer-flow.test.mjs
 
 The answer-flow tests cover construct coverage/order, bilingual prompt fields, answer normalization, deliberate skips, invalid input, local module loading and the page’s non-validation/privacy wording. The matcher’s original seven tests remain unchanged.
 
-A real browser/phone usability review has not been performed in this environment. Passing unit tests verifies code paths and data structure, not question comprehension, match accuracy, philosophical coverage or psychometric validity.
+The answer normalization and matcher behavior were exercised in a local Node test run (12 checks passed on a local reconstruction of the branch source). The environment could not clone the remote branch, so this was not an execution of the exact GitHub checkout. A real browser/phone usability review has not been performed in this environment. Passing unit tests verifies code paths and data structure, not question comprehension, match accuracy, philosophical coverage or psychometric validity.
 
 ## Limitations and stopping point
 
