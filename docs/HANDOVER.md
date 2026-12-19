@@ -17,7 +17,7 @@ The philosophy test is in the design phase. There is no application code, depend
 | docs/DESIGN_REVISION.md | Research-backed proposal, including the compact-dimension principle and second evidence-quality / issue-map pass; not yet consolidated into the original design |
 | docs/CONSENSUS_EVIDENCE_AUDIT.md | Verbatim full Consensus follow-up report, including citation markers and its source-quality assessment |
 | docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger scholarly reference base, missing-topic analysis and provisional 11-module hybrid map |
-| docs/12AXES_TO_PHILOSOPHY_MAPPING.md | Mapping of reusable 12 Axes design patterns to the philosophy test; includes the one-module/one-display-axis poster requirement and provisional 11-module endpoint candidates |
+| docs/12AXES_TO_PHILOSOPHY_MAPPING.md | Mapping of reusable 12 Axes design patterns, source-level audit and profile-method pilot decision |\n| docs/PROFILE_METHOD_COMPARISON.md | Bounded comparison of shared-item profile responses vs evidence-coded historical profiles (5 thinkers × 5 schools × 5 constructs) |
 | docs/AXIS_SPECIFICATION.md | Refined owner-review specification for 11 candidate display axes, with post-matrix dispositions, tighter construct boundaries and an explicit overlap check |
 | docs/PROFILE_COVERAGE_MATRIX.md | Qualitative stress test of 20 profiles against all 11 candidate axes; corrected proxy-coded cells, clarified evidence gaps and recorded updated axis recommendations |
 | docs/MODULE_REVIEW_01_REALITY.md | Owner-review brief for Module 1: fundamental nature of reality, representation options and recommendation |
@@ -105,6 +105,16 @@ The repo-level workflow in [AGENTS.md](../AGENTS.md) is mandatory for all substa
 
 For the 12 Axes source-level findings and the verified reuse map, see [12AXES_TO_PHILOSOPHY_MAPPING.md §10](12AXES_TO_PHILOSOPHY_MAPPING.md). Current status: high-level multi-axis, independent profile review, conditional-branch and validation patterns are useful; the same-item profile questionnaire and complex matcher remain unproven for philosophy and must be tested before adoption. No code or question-bank work is authorised by that audit.
 
+
+
+## Profile matching method pilot
+
+Completed a bounded feasibility comparison in [PROFILE_METHOD_COMPARISON.md](PROFILE_METHOD_COMPARISON.md): five thinkers and five school/tradition profiles across five constructs. The 50 profile–construct cells were provisionally coded as 8 direct, 24 qualified and 18 not scoreable from the selected sources. This is not psychometric validation or evidence of ranking accuracy.
+
+**Current method recommendation:** users may answer a common question bank, but historical thinker/school profiles should start as evidence-coded positions on the same construct definitions—not simulated responses to every user item. Keep direct, qualified, mixed, contested, unknown and not-applicable states explicit. Do not treat unknown as neutral. A limited same-item profile pilot is only justified where a construct is directly evidenced.
+
+No axis decision changed. No final question items, numeric profile vectors, match rankings, scoring implementation or application code were created. Once axes are reviewed, the next method task is a small two-coder profile-rubric test.
+
 ## Still provisional
 
 - Final construct count and owner approval of the revised axis dispositions.
@@ -123,7 +133,7 @@ See [DESIGN_REVISION.md](DESIGN_REVISION.md), [RESEARCH_SOURCE_AUDIT.md](RESEARC
 ## Next actions
 
 1. Owner review [AXIS_SPECIFICATION.md](AXIS_SPECIFICATION.md), especially the candidate endpoints, Axis 1's non-linear display treatment and the conditional status of Axis 7.
-2. Revise or approve the candidate axis set; remove any axis that fails profile coverage or duplicates another construct. Do not silently change prior owner decisions.
+2. Review the candidate axis set and method findings in `docs/PROFILE_METHOD_COMPARISON.md`; then revise or approve the axes. Do not silently change prior owner decisions.
 3. Review the refined dispositions in `docs/AXIS_SPECIFICATION.md` alongside the corrected qualitative matrix in `docs/PROFILE_COVERAGE_MATRIX.md`.
 4. Review the thinker-level audit in `docs/PROFILE_COVERAGE_MATRIX.md` §9 and the proposed Axis 9/10 wording in `docs/AXIS_SPECIFICATION.md`.
 5. After construct approval, obtain specialist review for under-covered traditions before claiming global coverage.
