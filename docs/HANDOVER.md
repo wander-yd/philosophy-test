@@ -160,7 +160,7 @@ See [DESIGN_REVISION.md](DESIGN_REVISION.md), [RESEARCH_SOURCE_AUDIT.md](RESEARC
 - Do not describe similarity scores as probabilities or philosophical identities.
 - Do not treat unknown profile evidence as a neutral midpoint.
 - Do not create generic "Eastern", "African" or "Indigenous" profiles as substitutes for tradition-specific research and qualified interpretation.
-- Do not begin application implementation until the design has been reviewed and separately authorized.
+- Do not treat `prototype/` as production code. Do not begin application implementation, UI or deployment without separate authorization.
 
 ## Resume checklist
 
