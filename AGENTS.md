@@ -62,7 +62,8 @@ Planned layout (see `docs/DESIGN.md`, Architecture):
 | Folder | Owns |
 |---|---|
 | `src/data/` | `axes.json`, `questions.json`, `profiles.json`. Data only, no code. |
-| `src/engine/` | Pure functions: subset picking, axis scoring, a transparent baseline distance matcher and ranking. Add other matching measures only if prewritten tests show a distinct improvement. No page, no browser API. Unit-tested. |
+| `src/engine/` | Planned production pure functions: subset picking, axis scoring and a transparent baseline matcher. Add other measures only if prewritten tests show distinct improvement. |
+| `prototype/` | Test-only categorical matcher and Node built-in tests. Not production architecture or UI. |
 | `src/ui/` | Quiz screens, result page, radar chart, share card. |
 | `src/lib/` | Share-link encoding (`url.ts`) and translations (`i18n.ts`). |
 
