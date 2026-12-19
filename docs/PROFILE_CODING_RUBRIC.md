@@ -178,3 +178,23 @@ Coder B's pass and its source references are recorded in the [independent Consen
 - No axis decisions changed; no questions, numeric vectors, matching algorithm, UI or application code were created.
 
 **Stop point reached:** the rubric is usable for a larger specialist-reviewed pilot, but should not be applied to the entire 20–30 profile catalog until a human domain reviewer checks the definitions and source packet.
+
+## 10. Sources used in the pilot
+
+**Aristotle**
+- Stanford Encyclopedia of Philosophy, [Aristotle](https://plato.stanford.edu/entries/aristotle/) and [Aristotle's Psychology](https://plato.stanford.edu/entries/aristotle-psychology/): soul as form/actuality of a living body; qualifications concerning separability and intellect.
+- Jozef Müller, “Agency and Responsibility in Aristotle's Eudemian Ethics,” *Phronesis* (2015), DOI: https://doi.org/10.1163/15685284-12341284: voluntary action and responsibility; Aristotle is not framed as adopting either modern compatibilist or libertarian alternate-possibilities principle.
+- David J. Riesbeck, “Aristotle and the Scope of Justice,” *Journal of Ancient Philosophy* (2016): https://doi.org/10.11606/issn.1981-9471.v10i1p59-91: scope of justice and cooperative/benevolent relations.
+- Stanford Encyclopedia of Philosophy, [Aristotle's Ethics](https://plato.stanford.edu/entries/aristotle-ethics/): practical wisdom, virtue and the limits of rule-based moral decision procedures.
+
+**David Hume**
+- Stanford Encyclopedia of Philosophy, [Hume on Free Will](https://plato.stanford.edu/entries/hume-freewill/): Hume's compatibilist argument in the *Treatise* and *Enquiry*, including interpretive differences.
+- Stanford Encyclopedia of Philosophy, [David Hume](https://plato.stanford.edu/entries/hume/): Hume's Fork; the bundle/succession account of personal identity and Appendix doubts; sympathy, the general point of view and justice.
+- Don Garrett, “Hume's Self-Doubts about Personal Identity,” *The Philosophical Review* (1981), 90:337–358; and C. G. Swain, “Being Sure of One's Self: Hume on Personal Identity,” *Hume Studies* (1991), 17:107–124, both listed in the SEP bibliography.
+
+**Nāgārjuna / Madhyamaka**
+- Stanford Encyclopedia of Philosophy, [Nāgārjuna](https://plato.stanford.edu/entries/nagarjuna/): rejection of a self existing with *svabhāva*, personal identity, epistemic instruments and the two truths; conventional personhood is not erased.
+- Sonam Thakchöe and Julien Tempone-Wiltshire, “Madhyamaka Philosophy of No-Mind,” *Journal of Indian Philosophy* (2019), DOI: https://doi.org/10.1007/s10781-019-09388-z: later Madhyamaka epistemology and contested interpretations of justification; do not attribute every later exegetical claim directly to Nāgārjuna.
+- The independent Consensus pass also surfaced recent work on recursive/relational selfhood and structural agency. These are treated as interpretive leads, not sufficient evidence for the agency or moral-scope axes.
+
+The Consensus second-coder packet was uneven and included a passing anthology treatment of Hume; the broader SEP check was therefore used to adjudicate Hume's U codes. Some Consensus leads are theses, preprints or recent interpretations and were not elevated above primary-text-based specialist evidence.
