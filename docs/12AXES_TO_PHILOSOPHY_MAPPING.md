@@ -174,3 +174,12 @@ This section records a source-level inspection of the public `RomanCypherpunk/12
 ### Licence and provenance boundary
 
 The inspected repository's `LICENSE` explicitly states that the repository is not open source and limits reuse. Treat the inspection as read-only research. The table above records general workflow lessons in original wording; do not transfer protected implementation, content or calibration. Record the reference repository and inspected commit whenever this audit is revisited.
+
+
+## 11. Profile-method comparison pilot
+
+A bounded 5-thinker × 5-school × 5-construct feasibility comparison is recorded in [PROFILE_METHOD_COMPARISON.md](PROFILE_METHOD_COMPARISON.md). It checks the reference's shared-item / in-character profile method against source-led evidence coding. Of 50 profile–construct cells, the preliminary coding marked 8 direct, 24 qualified and 18 not scoreable from the selected sources. This is a qualitative desk audit, not a reliability or validity estimate.
+
+**Method decision for the next design stage:** keep a common question bank for users, but do not make simulated answers to every shared item the default source of historical profile vectors. Start with evidence-coded profiles using the same construct definitions, explicit mixed/contested/unknown/not-applicable states, cited claims and work/period scope. Test whether item-level profile simulation adds value only on narrowly defined, directly evidenced constructs. Never turn missing evidence into a neutral score.
+
+No axis is approved or removed by this pilot. No numeric vectors, rankings, full question bank, matching formula or application code were created. The next bounded task, after axis review, is to draft and independently test the profile-coding rubric.
