@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171614">
+  <title>Philosophy Test — Answer Flow Prototype 01</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #171614;
+      --panel: #211f1b;
+      --panel-raised: #29261f;
+      --line: #403a30;
+      --text: #f2ecdf;
+      --muted: #b8ae9c;
+      --accent: #e5b483;
+      --accent-ink: #241b13;
+      --good: #a8c4a0;
+      --bad: #d9a49a;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    .shell { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 56px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 40px; }
+    .brand { font-size: 13px; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+    .lang { display: flex; gap: 6px; }
+    .lang button, .secondary {
+      border: 1px solid var(--line); background: transparent; color: var(--muted);
+      border-radius: 10px; min-height: 44px; padding: 8px 13px;
+    }
+    .lang button[aria-pressed="true"] { color: var(--text); border-color: var(--accent); }
+    h1 { font-size: clamp(28px, 5vw, 42px); line-height: 1.15; letter-spacing: -.035em; margin: 0 0 14px; }
+    h2 { font-size: 23px; line-height: 1.25; margin: 0 0 12px; }
+    h3 { font-size: 17px; margin: 0; }
+    p { margin: 0 0 14px; }
+    .muted { color: var(--muted); }
+    .eyebrow { color: var(--accent); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 12px; }
+    .intro, .question, .result-card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: clamp(20px, 4vw, 32px); }
+    .intro { margin-bottom: 16px; }
+    .notice { border-left: 2px solid var(--accent); padding: 9px 0 9px 14px; color: var(--muted); font-size: 14px; margin: 24px 0; }
+    .primary {
+      border: 0; border-radius: 11px; min-height: 48px; padding: 12px 20px;
+      background: var(--accent); color: var(--accent-ink); font-weight: 700;
+    }
+    .primary:disabled { opacity: .4; cursor: not-allowed; }
+    .progress-row { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 13px; margin-bottom: 9px; }
+    progress { display: block; width: 100%; height: 5px; border: 0; border-radius: 99px; overflow: hidden; margin-bottom: 22px; accent-color: var(--accent); }
+    progress::-webkit-progress-bar { background: var(--line); }
+    progress::-webkit-progress-value { background: var(--accent); }
+    progress::-moz-progress-bar { background: var(--accent); }
+    .question-note { color: var(--muted); font-size: 14px; margin: 16px 0 22px; }
+    fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+    legend { font-weight: 650; margin-bottom: 12px; }
+    .choices { display: grid; gap: 9px; }
+    .choice { display: block; position: relative; }
+    .choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .choice-body {
+      display: block; min-height: 58px; padding: 12px 15px; border: 1px solid var(--line);
+      border-radius: 12px; background: var(--panel-raised); transition: border-color .12s ease;
+    }
+    .choice-body strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .choice-body span { display: block; color: var(--muted); font-size: 13px; }
+    .choice input:checked + .choice-body { border: 2px solid var(--accent); padding: 11px 14px; }
+    .choice input:focus-visible + .choice-body { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .choice input:checked + .choice-body strong { color: var(--accent); }
+    .nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 22px; }
+    .nav-end { display: flex; gap: 10px; margin-left: auto; }
+    .result-list { display: grid; gap: 12px; margin-top: 18px; }
+    .result-card { padding: 19px; }
+    .result-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+    .rank { color: var(--accent); font-size: 13px; min-width: 24px; }
+    .score { color: var(--text); font-size: 14px; white-space: nowrap; }
+    .evidence { color: var(--muted); font-size: 12px; margin: 7px 0 12px; }
+    details { border-top: 1px solid var(--line); padding-top: 10px; }
+    summary { cursor: pointer; color: var(--muted); font-size: 13px; min-height: 32px; padding-top: 3px; }
+    .comparisons { display: grid; gap: 7px; margin: 10px 0 2px; padding: 0; list-style: none; }
+    .comparisons li { display: flex; gap: 9px; justify-content: space-between; font-size: 13px; }
+    .status { white-space: nowrap; color: var(--muted); }
+    .status.agree { color: var(--good); }
+    .status.different { color: var(--bad); }
+    .empty { background: var(--panel); border: 1px dashed var(--line); border-radius: 14px; padding: 20px; color: var(--muted); }
+    .result-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .footnote { color: var(--muted); font-size: 12px; margin-top: 22px; }
+    @media (max-width: 520px) {
+      .shell { width: min(100% - 22px, 760px); padding-top: 18px; }
+      header { margin-bottom: 26px; }
+      .result-head { gap: 8px; }
+      .score { font-size: 12px; }
+      .comparisons li { display: block; }
+      .status { display: block; margin-top: 2px; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand" id="brand">Philosophy Test · Prototype 01</div>
+      <div class="lang" aria-label="Language">
+        <button type="button" id="lang-en" aria-pressed="true">EN</button>
+        <button type="button" id="lang-zh" aria-pressed="false">繁中</button>
+      </div>
+    </header>
+    <main id="app" aria-live="polite"></main>
+    <p class="footnote" id="privacy-note">Local prototype. Answers stay in this page and are not saved or sent.</p>
+  </div>
+
+  <script type="module">
+    import { QUESTIONS, prepareAnswers } from './answer-flow.mjs';
+    import { matchProfiles } from './matcher.mjs';
+
+    const app = document.querySelector('#app');
+    const privacyNote = document.querySelector('#privacy-note');
+    const langEn = document.querySelector('#lang-en');
+    const langZh = document.querySelector('#lang-zh');
+
+    let lang = 'en';
+    let currentIndex = 0;
+    let answers = {};
+
+    const copy = {
+      en: {
+        introEyebrow: 'Small local prototype',
+        title: 'Find the philosophical positions your answers resemble.',
+        intro: 'Answer five exploratory questions. The prototype compares your choices with ten existing thinker and school profiles.',
+        notice: 'This is a test of the answer flow and a simple matching baseline—not the finished quiz, a scientific measurement, or a validated assessment.',
+        start: 'Start',
+        question: 'Question',
+        of: 'of',
+        choose: 'Choose the position closest to your view.',
+        mixed: 'Both / depends',
+        mixedDetail: 'Both positions matter, or the answer changes by context.',
+        third: 'Neither / another position',
+        thirdDetail: 'Neither endpoint describes your view well.',
+        skip: 'Not sure / skip',
+        skipDetail: 'Leave this question out of the comparison.',
+        back: 'Back',
+        next: 'Next',
+        seeMatches: 'See matches',
+        resultsEyebrow: 'Your exploratory shortlist',
+        resultsTitle: 'Closest available profile records',
+        resultIntro: 'These are exact category comparisons against the current prototype catalog, not probabilities or claims about your identity. The catalog is sparse; a profile may appear with zero agreements if it is still among the closest records with enough comparable evidence.',
+        agreement: 'positions agree',
+        direct: 'Direct evidence',
+        qualified: 'Qualified evidence',
+        showDetails: 'See construct comparisons',
+        agrees: 'Agrees',
+        differs: 'Differs',
+        noResultsTitle: 'No matchable profiles yet',
+        noResults: 'No profile currently has two or more positions that can be compared with your answers. This may reflect skipped questions or gaps in the small catalog. The prototype leaves the result empty rather than guessing.',
+        answered: 'Answered',
+        skipped: 'Skipped',
+        review: 'Review answers',
+        restart: 'Start again',
+        limitation: 'Profiles with unknown or unresolved evidence are not scored. Qualified evidence is shown separately from direct evidence. Profiles with fewer than two comparable answers are omitted.',
+        local: 'Local prototype. Answers stay in this page and are not saved or sent.',
+      },
+      zh: {
+        introEyebrow: '本機小型原型',
+        title: '看看你的回答接近哪些哲學立場。',
+        intro: '回答五道探索性問題。本原型會將你的選擇與目前十個思想家及哲學學派的資料進行比較。',
+        notice: '這是用來測試答題流程與簡單配對基準的原型，不是正式測驗、科學測量或經過效度驗證的評估工具。',
+        start: '開始',
+        question: '問題',
+        of: '/',
+        choose: '選擇最接近你立場的選項。',
+        mixed: '兩者皆有／視情況而定',
+        mixedDetail: '兩種立場都重要，或答案會因情境而改變。',
+        third: '兩者皆非／其他立場',
+        thirdDetail: '兩端都無法恰當描述你的立場。',
+        skip: '不確定／略過',
+        skipDetail: '這題不會納入配對比較。',
+        back: '上一題',
+        next: '下一題',
+        seeMatches: '查看配對',
+        resultsEyebrow: '探索性配對結果',
+        resultsTitle: '目前資料庫中最接近的哲學資料',
+        resultIntro: '這些結果是依照目前資料庫中的類別答案進行直接比較，不代表機率，也不代表你的身份。資料庫目前仍然稀疏；只要有足夠可比較的證據，即使沒有任何相符立場，某筆資料仍可能列入最接近的結果。',
+        agreement: '項立場相符',
+        direct: '直接證據',
+        qualified: '限定／較弱證據',
+        showDetails: '查看構念比較',
+        agrees: '相符',
+        differs: '不同',
+        noResultsTitle: '目前沒有足夠資料可配對',
+        noResults: '目前沒有任何資料在至少兩個構念上具備可比較的證據。原因可能是你略過了部分問題，也可能是小型資料庫尚未涵蓋足夠的立場。本原型不會為了產生結果而猜測。',
+        answered: '已回答',
+        skipped: '已略過',
+        review: '檢查回答',
+        restart: '重新開始',
+        limitation: '未知或尚未解決的證據不會計分。限定性證據會與直接證據分開顯示。少於兩項可比較回答的資料不會列入結果。',
+        local: '本機原型。回答只保留在此頁面，不會儲存或傳送。',
+      },
+    };
+
+    function t(key) { return copy[lang][key]; }
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, character => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+      })[character]);
+    }
+    function setLanguage(next) {
+      lang = next;
+      document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
+      langEn.setAttribute('aria-pressed', String(lang === 'en'));
+      langZh.setAttribute('aria-pressed', String(lang === 'zh'));
+      privacyNote.textContent = t('local');
+      if (document.querySelector('#intro-screen')) renderIntro();
+      else if (document.querySelector('#question-screen')) renderQuestion();
+      else renderResults();
+    }
+    langEn.addEventListener('click', () => setLanguage('en'));
+    langZh.addEventListener('click', () => setLanguage('zh'));
+
+    function answerChoices(question) {
+      return [
+        { value: 'A', title: question.endpoints.A.label[lang], detail: question.endpoints.A.detail[lang] },
+        { value: 'B', title: question.endpoints.B.label[lang], detail: question.endpoints.B.detail[lang] },
+        { value: 'mixed', title: t('mixed'), detail: t('mixedDetail') },
+        { value: 'third', title: t('third'), detail: t('thirdDetail') },
+        { value: 'skip', title: t('skip'), detail: t('skipDetail') },
+      ];
+    }
+
+    function renderIntro() {
+      app.innerHTML = `
+        <section class="intro" id="intro-screen">
+          <p class="eyebrow">${t('introEyebrow')}</p>
+          <h1>${t('title')}</h1>
+          <p class="muted">${t('intro')}</p>
+          <div class="notice">${t('notice')}</div>
+          <button class="primary" id="start">${t('start')}</button>
+        </section>`;
+      document.querySelector('#start').addEventListener('click', () => {
+        currentIndex = 0;
+        renderQuestion();
+      });
+    }
+
+    function renderQuestion() {
+      const question = QUESTIONS[currentIndex];
+      const selected = answers[question.id] ?? '';
+      const percentage = ((currentIndex + 1) / QUESTIONS.length) * 100;
+      const choices = answerChoices(question);
+      app.innerHTML = `
+        <section id="question-screen">
+          <div class="progress-row">
+            <span>${t('question')} ${currentIndex + 1} ${t('of')} ${QUESTIONS.length}</span>
+            <span>${Math.round(percentage)}%</span>
+          </div>
+          <progress max="100" value="${percentage}" aria-label="${t('question')} ${currentIndex + 1}"></progress>
+          <section class="question">
+            <p class="eyebrow">${escapeHtml(question.label[lang])}</p>
+            <h2>${escapeHtml(question.prompt[lang])}</h2>
+            <p class="question-note">${escapeHtml(question.note[lang])}</p>
+            <fieldset>
+              <legend>${t('choose')}</legend>
+              <div class="choices">
+                ${choices.map(choice => `
+                  <label class="choice">
+                    <input type="radio" name="answer" value="${choice.value}" ${selected === choice.value ? 'checked' : ''}>
+                    <span class="choice-body">
+                      <strong>${escapeHtml(choice.title)}</strong>
+                      <span>${escapeHtml(choice.detail)}</span>
+                    </span>
+                  </label>`).join('')}
+              </div>
+            </fieldset>
+            <div class="nav">
+              ${currentIndex > 0 ? `<button class="secondary" id="back">${t('back')}</button>` : '<span></span>'}
+              <div class="nav-end">
+                <button class="primary" id="next" ${selected ? '' : 'disabled'}>${currentIndex === QUESTIONS.length - 1 ? t('seeMatches') : t('next')}</button>
+              </div>
+            </div>
+          </section>
+        </section>`;
+
+      document.querySelectorAll('input[name="answer"]').forEach(input => {
+        input.addEventListener('change', event => {
+          answers[question.id] = event.target.value;
+          document.querySelector('#next').disabled = false;
+        });
+      });
+      document.querySelector('#back')?.addEventListener('click', () => {
+        currentIndex--;
+        renderQuestion();
+      });
+      document.querySelector('#next').addEventListener('click', () => {
+        if (!answers[question.id]) return;
+        if (currentIndex < QUESTIONS.length - 1) {
+          currentIndex++;
+          renderQuestion();
+        } else {
+          renderResults();
+        }
+      });
+    }
+
+    function positionLabel(questionId, position) {
+      const question = QUESTIONS.find(item => item.id === questionId);
+      if (position === 'A' || position === 'B') return question.endpoints[position].label[lang];
+      if (position === 'mixed') return t('mixed');
+      if (position === 'third') return t('third');
+      return position;
+    }
+
+    function renderResults() {
+      const normalized = prepareAnswers(answers);
+      const results = matchProfiles(normalized);
+      const answered = Object.values(answers).filter(value => value && value !== 'skip').length;
+      const skipped = QUESTIONS.length - answered;
+      const cards = results.slice(0, 5).map((result, index) => `
+        <article class="result-card">
+          <div class="result-head">
+            <div style="display:flex;gap:10px;align-items:flex-start">
+              <span class="rank">${index + 1}.</span>
+              <h3>${escapeHtml(result.name)}</h3>
+            </div>
+            <div class="score">${result.agreements} / ${result.comparable} ${t('agreement')}</div>
+          </div>
+          <p class="evidence">${t('direct')}: ${result.directEvidence} · ${t('qualified')}: ${result.qualifiedEvidence}</p>
+          <details>
+            <summary>${t('showDetails')}</summary>
+            <ul class="comparisons">
+              ${result.compared.map(item => `
+                <li>
+                  <span>${escapeHtml(QUESTIONS.find(q => q.id === item.construct).label[lang])}</span>
+                  <span class="status ${item.agrees ? 'agree' : 'different'}">${item.agrees ? t('agrees') : t('differs')} · ${escapeHtml(positionLabel(item.construct, item.profilePosition))} · ${item.evidence}</span>
+                </li>`).join('')}
+            </ul>
+          </details>
+        </article>`).join('');
+
+      app.innerHTML = `
+        <section id="results-screen">
+          <p class="eyebrow">${t('resultsEyebrow')}</p>
+          <h1>${t('resultsTitle')}</h1>
+          <p class="muted">${t('resultIntro')}</p>
+          <p class="evidence">${t('answered')}: ${answered} · ${t('skipped')}: ${skipped}</p>
+          <div class="result-list">
+            ${cards || `<div class="empty"><h3>${t('noResultsTitle')}</h3><p>${t('noResults')}</p></div>`}
+          </div>
+          <div class="notice">${t('limitation')}</div>
+          <div class="result-actions">
+            <button class="secondary" id="review">${t('review')}</button>
+            <button class="primary" id="restart">${t('restart')}</button>
+          </div>
+        </section>`;
+
+      document.querySelector('#review').addEventListener('click', () => {
+        currentIndex = QUESTIONS.length - 1;
+        renderQuestion();
+      });
+      document.querySelector('#restart').addEventListener('click', () => {
+        answers = {};
+        currentIndex = 0;
+        renderIntro();
+      });
+    }
+
+    renderIntro();
+  </script>
+</body>
+</html>
