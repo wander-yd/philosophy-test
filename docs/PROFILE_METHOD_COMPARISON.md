@@ -87,7 +87,7 @@ Across all 50 profile–construct cells: **8 direct, 24 qualified, 18 not scored
 
 - **Aristotle / self:** Aristotle treats the soul as the form and actuality of a living body. That is not the same claim as an independently existing, unchanging personal self. A forced pole response would overstate the evidence.
 - **Hume / self:** Hume's bundle account supports the no-substantial-self side, but the *Treatise* Appendix contains a famously difficult qualification. Record the caveat instead of treating the label as uncomplicated.
-- **Nāgārjuna / self:** Madhyamaka rejects intrinsic nature; it does not simply claim that conventional persons do not exist. “No permanent independent self” needs a tradition-specific explanation.
+- **Nāgārjuna / self:** Madhyamaka rejects intrinsic nature; it does not simply claim that conventional persons do not exist. “No permanent independent self” needs a tradition-specific explanation.\n- **Ibn Sīnā / agency:** specialist discussion suggests a compatibilist reading of his account of voluntary agency, but notes that he does not explicitly frame the modern compatibility question and that incompatibilist readings also exist. That is a qualified code, not a confident endpoint.
 - **Advaita / self:** ātman is identified with Brahman. This is not equivalent to either a separate individual soul or a simple denial of self. A named non-dual state is more accurate than a midpoint.
 - **Confucius / moral scope:** role-sensitive obligations are directly relevant, but this should not be interpreted as rejecting every universal moral concern.
 - **Mohism / moral scope:** inclusive care is a central doctrine, but scholarship distinguishes equal concern as an attitude from the differentiated practice of benefiting people in different relationships. A single scalar answer hides that debate.
@@ -167,7 +167,7 @@ Specialist reference sources used for this bounded sample:
 - Hume, Stanford Encyclopedia of Philosophy: https://plato.stanford.edu/entries/hume/ and https://plato.stanford.edu/entries/hume-freewill/
 - Confucius, Stanford Encyclopedia of Philosophy: https://plato.stanford.edu/entries/confucius/
 - Nāgārjuna / Madhyamaka, Stanford Encyclopedia of Philosophy, “The Theory of Two Truths in India”: https://plato.stanford.edu/entries/twotruths-india/; Jan Westerhoff, *Nāgārjuna's Madhyamaka: A Philosophical Introduction*, Oxford University Press: https://academic.oup.com/book/9039
-- Ibn Sīnā, Stanford Encyclopedia of Philosophy, “Ibn Sina's Metaphysics”: https://plato.stanford.edu/entries/ibn-sina-metaphysics/; Peter Adamson, *Ibn Sīnā (Avicenna): A Very Short Introduction*, Oxford University Press (2023), chapter “The human person”: https://academic.oup.com/book/46717/chapter-abstract/411423194
+- Ibn Sīnā, Stanford Encyclopedia of Philosophy, “Ibn Sina's Metaphysics”: https://plato.stanford.edu/entries/ibn-sina-metaphysics/ and “Causation in Arabic and Islamic Thought”: https://plato.stanford.edu/entries/arabic-islamic-causation/; Peter Adamson, *Ibn Sīnā (Avicenna): A Very Short Introduction*, Oxford University Press (2023), chapter “The human person”: https://academic.oup.com/book/46717/chapter-abstract/411423194
 - Stoicism, Stanford Encyclopedia of Philosophy: https://plato.stanford.edu/entries/stoicism/
 - Mohism, Stanford Encyclopedia of Philosophy: https://plato.stanford.edu/entries/mohism/
 - Śaṅkara / Advaita Vedānta, Stanford Encyclopedia of Philosophy: https://plato.stanford.edu/entries/shankara/
