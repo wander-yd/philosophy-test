@@ -11,6 +11,9 @@ The philosophy test remains in the design phase. A small test-only categorical m
 | File | What it is |
 |---|---|
 | README.md | Project summary and links |
+| prototype/matcher.mjs | Test-only categorical baseline using the existing 10 profiles × 5 constructs |
+| prototype/matcher.test.mjs | Node built-in tests for the baseline |
+| docs/MATCHING_PROTOTYPE_01.md | Reuse map, baseline rules, virtual-user smoke tests and limitations |
 | docs/DESIGN.md | Original English design draft |
 | docs/DESIGN.zh-TW.md | Original Traditional Chinese design draft |
 | docs/METHODOLOGY_REVIEW.md | Diagnostic desk review of the original design |
