@@ -35,14 +35,14 @@ The full construct guardrails are in [PROFILE_CODING_RUBRIC.md](PROFILE_CODING_R
 |---|---:|---:|---:|---:|---:|
 | Aristotle | Q | Q | Q | U | Q |
 | David Hume | D | Q | Q | U | Q |
-| Confucius | U | U | Q | U | D |
+| Confucius | U | U | U | U | D |
 | Nāgārjuna | U | D | Q | U | U |
 | Ibn Sīnā (Avicenna) | Q | D | Q | U | U |
 | Stoicism | D | Q | Q | U | Q |
-| Mohism | U | U | Q | D | Q |
+| Mohism | U | U | Q | Q | Q |
 | Advaita Vedānta (Śaṅkara) | U | Q | Q | U | U |
-| Madhyamaka | U | Q | Q | U | Q |
-| Classical Utilitarianism | U | U | Q | D | D |
+| Madhyamaka | U | Q | Q | U | U |
+| Classical Utilitarianism | U | U | U | D | D |
 
 The table preserves the previous feasibility pilot's qualitative baseline. The short records below explain why a code is not a numerical location. Where the evidence is thin, the code remains qualified or unknown.
 
