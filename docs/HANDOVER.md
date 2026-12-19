@@ -17,7 +17,8 @@ The philosophy test is in the design phase. There is no application code, depend
 | docs/DESIGN_REVISION.md | Research-backed proposal, including the compact-dimension principle and second evidence-quality / issue-map pass; not yet consolidated into the original design |
 | docs/CONSENSUS_EVIDENCE_AUDIT.md | Verbatim full Consensus follow-up report, including citation markers and its source-quality assessment |
 | docs/RESEARCH_SOURCE_AUDIT.md | Critical source-by-source audit, stronger scholarly reference base, missing-topic analysis and provisional 11-module hybrid map |
-| docs/12AXES_TO_PHILOSOPHY_MAPPING.md | Mapping of reusable 12 Axes design patterns, source-level audit and profile-method pilot decision |\n| docs/PROFILE_METHOD_COMPARISON.md | Bounded comparison of shared-item profile responses vs evidence-coded historical profiles (5 thinkers × 5 schools × 5 constructs) |
+| docs/12AXES_TO_PHILOSOPHY_MAPPING.md | Mapping of reusable 12 Axes design patterns, source-level audit and profile-method pilot decision |
+| docs/PROFILE_METHOD_COMPARISON.md | Bounded comparison of shared-item profile responses vs evidence-coded historical profiles (5 thinkers × 5 schools × 5 constructs) |
 | docs/AXIS_SPECIFICATION.md | Refined owner-review specification for 11 candidate display axes, with post-matrix dispositions, tighter construct boundaries and an explicit overlap check |
 | docs/PROFILE_COVERAGE_MATRIX.md | Qualitative stress test of 20 profiles against all 11 candidate axes; corrected proxy-coded cells, clarified evidence gaps and recorded updated axis recommendations |
 | docs/MODULE_REVIEW_01_REALITY.md | Owner-review brief for Module 1: fundamental nature of reality, representation options and recommendation |
