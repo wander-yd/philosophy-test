@@ -60,7 +60,7 @@ The table preserves the previous feasibility pilot's qualitative baseline. The s
 | Ethical conflict priority | U / not_determined | Virtue ethics and practical wisdom do not by themselves establish whether outcomes or duties/constraints take priority in a genuine conflict. |
 | Moral scope | Q / mixed_or_hybrid | His ethics and politics treat humans as social and political beings and discuss justice within the polis; this does not reduce cleanly to either impartial universalism or relationship-only morality. |
 
-**Starting sources:** [SEP — Aristotle](https://plato.stanford.edu/entries/aristotle/); Jozef Müller (2015), [“Aristotle on the Necessity of Slavery”](https://doi.org/10.1163/15685284-12341284) (contextual ethical/political scholarship, not a direct source for every construct).
+**Starting sources:** [SEP — Aristotle](https://plato.stanford.edu/entries/aristotle/).
 
 ### 4.2 David Hume
 
