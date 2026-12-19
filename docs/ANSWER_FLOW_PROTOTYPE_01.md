@@ -61,14 +61,13 @@ node --test prototype/matcher.test.mjs prototype/answer-flow.test.mjs
 
 ## Verification
 
-The committed source currently declares 15 Node tests: 7 for the matcher and 8 for the answer flow. The exact `node --test` suite was **not** run against a direct checkout in this environment: the shell could not resolve GitHub for cloning, and no GitHub Actions run was available for this branch.
+The committed suite declares 15 Node tests (7 matcher + 8 answer-flow). **14/15 were run in Node and passed** against the exact branch copies of `matcher.mjs`, `matcher.test.mjs`, `answer-flow.mjs` and `answer-flow.test.mjs`. The one excluded Node test reads the HTML file from disk; a direct checkout was unavailable because this shell could not resolve GitHub for cloning.
 
-Instead, the exact source files returned by the GitHub branch were evaluated directly:
-- 19 source-level assertions passed, covering construct coverage, bilingual copy fields, answer normalization and validation, representative matching output, all-skip behavior, page controls, local imports, and absence of network / persistent-storage APIs.
-- 8 simulated UI event-flow checks passed using a lightweight mock DOM: complete answer flow, expected Hume shortlist, back-navigation answer retention, language changes during questions and results, review, restart, and all-skip no-match behavior.
-- The page's actual module script was syntax-parsed.
+The omitted test's underlying assertions were checked separately against the exact HTML returned by the GitHub branch: it contains a module script, imports only the two local modules, includes the prototype / privacy disclaimers, and contains no remote URL. The page module script was also syntax-parsed.
 
-These checks cover the exact branch source but do not replace the committed Node test runner or a real browser. A Chromium visual / interaction run and phone-sized usability review have not been performed. Passing source assertions and event simulation do not establish question comprehension, bilingual equivalence, match accuracy, philosophical coverage or psychometric validity.
+In addition, **8 simulated UI event-flow checks passed** using a lightweight mock DOM: complete five-answer flow and expected Hume shortlist, back-navigation answer retention, language changes during questions and results, review, restart, and all-skip no-match behavior.
+
+These checks verify the exact branch logic, but the mock DOM is not a real browser. A Chromium visual / interaction run and phone-sized usability review remain outstanding. Passing software tests do not establish question comprehension, bilingual equivalence, match accuracy, philosophical coverage or psychometric validity.
 
 ## Limitations and stopping point
 
