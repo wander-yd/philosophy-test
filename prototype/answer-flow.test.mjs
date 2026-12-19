@@ -1,9 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { CONSTRUCTS } from './matcher.mjs';
+import { CONSTRUCTS, matchProfiles } from './matcher.mjs';
 import { QUESTIONS, prepareAnswers } from './answer-flow.mjs';
-import { matchProfiles } from './matcher.mjs';
 
 test('answer flow covers the five existing constructs exactly once', () => {
   assert.deepEqual(QUESTIONS.map(question => question.id), CONSTRUCTS);
