@@ -1,6 +1,6 @@
 # Profile Coding Rubric — Philosophy Test
 
-**Status:** pilot rubric; ready for owner review, not a final specialist-approved standard  
+**Status:** exploratory coding rubric; suitable for a for-fun profile catalog, not a validated measurement standard  
 **Date:** 2026-12-19
 
 This rubric implements the method decision in [PROFILE_METHOD_COMPARISON.md](PROFILE_METHOD_COMPARISON.md): users may answer a common question bank, while historical profiles are coded from texts and specialist scholarship rather than being required to simulate answers to every item.
@@ -167,14 +167,14 @@ Coder B's pass and its source references are recorded in the [independent Consen
 | Profile evidence audit trail | **Reuse / extend** | Add claim, scope, locator, counterevidence, coder and adjudication fields. |
 | Mandatory same-item simulated profile answers | **Do not adopt as default** | The previous pilot found too much historical inference and missingness. |
 | Numeric vectors and matcher | **Defer** | Do not map D/Q/U to numbers. A separate calibration and missing-data test is required. |
-| Specialist human review | **Required before production use** | AI-assisted coding is useful for triage, not a substitute for domain expertise. |
+| Specialist human review | **Optional quality improvement** | Useful for contested or high-impact entries, but not a release blocker for an entertainment-oriented quiz. Keep source notes and uncertainty visible. |
 
 ## 9. Limits and stop point
 
 - Three profiles and five constructs are a rubric stress test, not a representative sample.
 - The second coder is an AI research agent, not a human specialist; its Hume evidence packet was notably incomplete.
 - The 10/15 initial agreement count is descriptive only. No reliability coefficient or validity claim is warranted.
-- The current codes are provisional desk-research records, not final production profile data.
+- The current codes are provisional desk-research records for an exploratory entertainment product, not validated measurements or final scholarly consensus. profile data.
 - No axis decisions changed; no questions, numeric vectors, matching algorithm, UI or application code were created.
 
 **Stop point reached:** the rubric is usable for a larger specialist-reviewed pilot, but should not be applied to the entire 20–30 profile catalog until a human domain reviewer checks the definitions and source packet.
