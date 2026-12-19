@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { CONSTRUCTS } from './matcher.mjs';
 import { QUESTIONS, prepareAnswers } from './answer-flow.mjs';
+import { matchProfiles } from './matcher.mjs';
 
 test('answer flow covers the five existing constructs exactly once', () => {
   assert.deepEqual(QUESTIONS.map(question => question.id), CONSTRUCTS);
@@ -54,4 +55,24 @@ test('the browser page loads local modules and describes the prototype honestly'
   assert.match(html, /not the finished quiz/i);
   assert.match(html, /not saved or sent/i);
   assert.doesNotMatch(html, /https?:\/\//);
+});
+
+
+test('answer flow passes normalized answers into the existing matcher', () => {
+  const answers = prepareAnswers({
+    agency: 'A',
+    self: 'B',
+    epistemicJustification: 'mixed',
+    ethicalConflictPriority: 'skip',
+    moralScope: 'mixed',
+  });
+  const results = matchProfiles(answers);
+  assert.equal(results[0].name, 'David Hume');
+  assert.equal(results[0].agreements, 4);
+  assert.equal(results[0].comparable, 4);
+});
+
+test('all skipped answers return no forced profile match', () => {
+  const answers = prepareAnswers({});
+  assert.deepEqual(matchProfiles(answers), []);
 });
