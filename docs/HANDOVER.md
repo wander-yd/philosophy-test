@@ -77,7 +77,11 @@ Read [12AXES_TO_PHILOSOPHY_MAPPING.md](12AXES_TO_PHILOSOPHY_MAPPING.md). It maps
 
 Important adaptation rule: one primary display axis per retained module; richer measurement and conditional tags may support it. Do not copy 12 Axes questions, political content, archetypes, profile vectors, weights, thresholds, images, code or API calls. Modules 10 and 11 do not yet have approved endpoints; do not invent final wording.
 
-## Profile catalog — batch 01\n\nCreated `docs/PROFILE_CATALOG_BATCH_01.md` with five thinkers and five schools/traditions coded against five constructs. It records D/Q/U evidence status separately from position form, includes concise rationales and starting scholarly sources, and preserves unknowns rather than inventing neutral scores. This is an entertainment-oriented exploratory catalog, not psychometric validation or historical consensus. Specialist review is optional and not a release blocker. The next step is to inspect the record format and explanations, then decide whether a second small batch is worthwhile.\n\n## Profile coverage matrix
+## Profile catalog — batch 01
+
+Created `docs/PROFILE_CATALOG_BATCH_01.md` with five thinkers and five schools/traditions coded against five constructs. It records D/Q/U evidence status separately from position form, includes concise rationales and starting scholarly sources, and preserves unknowns rather than inventing neutral scores. This is an entertainment-oriented exploratory catalog, not psychometric validation or historical consensus. Specialist review is optional and not a release blocker. The next step is to inspect the record format and explanations, then decide whether a second small batch is worthwhile.
+
+## Profile coverage matrix
 
 Created `docs/PROFILE_COVERAGE_MATRIX.md` with a first-pass set of 20 profiles across ancient Mediterranean, modern Western, Chinese, South Asian and Arabic-Islamic traditions. It uses qualitative evidence markers rather than scores. Key findings: Axis 1 needs non-linear states; Axes 3, 7, 9, 10 and 11 are not yet demonstrated as useful school-level matching axes; Axes 5 and 6 require strict scope and profile tags; African/Africana, Latin American and Indigenous traditions remain uncovered in this sample. This is desk research only, not specialist review. No changes were made to `decisions.md`, no questions or scoring code were created, and PR #2 remains draft/unmerged.
 
