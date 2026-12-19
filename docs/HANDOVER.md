@@ -79,7 +79,7 @@ Important adaptation rule: one primary display axis per retained module; richer 
 
 ## Profile catalog — batch 01
 
-Created `docs/PROFILE_CATALOG_BATCH_01.md` with five thinkers and five schools/traditions coded against five constructs. It records D/Q/U evidence status separately from position form, includes concise rationales and starting scholarly sources, and preserves unknowns rather than inventing neutral scores. This is an entertainment-oriented exploratory catalog, not psychometric validation or historical consensus. Specialist review is optional and not a release blocker. The next step is to inspect the record format and explanations, then decide whether a second small batch is worthwhile.
+Created `docs/PROFILE_CATALOG_BATCH_01.md` with five thinkers and five schools/traditions coded against five constructs. It records D/Q/U evidence status separately from position form, includes concise rationales and starting scholarly sources, and preserves unknowns rather than inventing neutral scores. This is an entertainment-oriented exploratory catalog, not psychometric validation or historical consensus. Specialist review is optional and not a release blocker. A source-focused review corrected four overconfident cells, narrowed the Advaita epistemology claim, and added more construct-specific bibliography links; see the catalog's source and construct audit section. Remaining labels are provisional and are not passage-level audited across all 50 cells. The next step is to inspect the record format and explanations, then decide whether a second small batch is worthwhile.
 
 ## Profile coverage matrix
 
