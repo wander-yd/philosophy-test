@@ -136,7 +136,7 @@ Completed [PROFILE_CODING_RUBRIC.md](PROFILE_CODING_RUBRIC.md): evidence-status 
 - Whether optimism/pessimism remains core or moves to optional profile metadata.
 - How to keep moral scope separate from moral truth-status and justice separate from social ontology.
 - Final list and granularity of school/tradition and thinker profiles.
-- Matching formula and treatment of uncertain or missing profile evidence.
+- Production matching formula and treatment of uncertain or missing profile evidence. The prototype is only a categorical baseline; its two-cell minimum is temporary and unvalidated.
 - Question bank, response scale, item selection and bilingual review protocol.
 - Launch language, site name, code licence and technical stack.
 
