@@ -60,7 +60,7 @@ The table preserves the previous feasibility pilot's qualitative baseline. The s
 | Ethical conflict priority | U / not_determined | Virtue ethics and practical wisdom do not by themselves establish whether outcomes or duties/constraints take priority in a genuine conflict. |
 | Moral scope | Q / mixed_or_hybrid | His ethics and politics treat humans as social and political beings and discuss justice within the polis; this does not reduce cleanly to either impartial universalism or relationship-only morality. |
 
-**Starting sources:** [SEP — Aristotle](https://plato.stanford.edu/entries/aristotle/).
+**Starting sources:** [SEP — Aristotle](https://plato.stanford.edu/entries/aristotle/); [SEP — Aristotle's Psychology](https://plato.stanford.edu/entries/aristotle-psychology/); [SEP — Aristotle's Ethics](https://plato.stanford.edu/entries/aristotle-ethics/).
 
 ### 4.2 David Hume
 
@@ -223,15 +223,19 @@ Use this batch to test the profile-record format and inspect whether the explana
 This is a starting bibliography, not an exhaustive bibliography. The linked Stanford Encyclopedia of Philosophy entries synthesize specialist scholarship and point to further literature. Primary texts and more specialized secondary sources should be added to individual records as the catalog expands.
 
 - [Aristotle — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aristotle/)
+- [Aristotle's Psychology — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aristotle-psychology/)
+- [Aristotle's Ethics — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aristotle-ethics/)
 - [David Hume — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/hume/)
 - [Hume on Free Will — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/hume-freewill/)
 - [Hume's Moral Philosophy — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/hume-moral/)
 - [Confucius — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/confucius/)
 - [Nāgārjuna — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/nagarjuna/)
 - [The Theory of Two Truths in India — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/twotruths-india/)
-- [Ibn Sīnā — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/ibn-sina/)
+- [Causation in Arabic and Islamic Thought — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/arabic-islamic-causation/)
+- [Avicenna (Ibn Sina) — Internet Encyclopedia of Philosophy](https://iep.utm.edu/avicenna-ibn-sina/)
 - [Ibn Sīnā's Metaphysics — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/ibn-sina-metaphysics/)
 - [Stoicism — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/stoicism/)
+- [Free Will — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/freewill/)
 - [Mohism — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohism/)
 - [Mohist Canons — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/)
 - [Śaṅkara — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/shankara/)
