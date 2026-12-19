@@ -4,7 +4,7 @@ Status date: 2026-12-19. The latest axis refinement is in the current branch; us
 
 ## In one paragraph
 
-The philosophy test is in the design phase. There is no application code, dependency file, or deployment. PR #1 (agent handover) is merged. Draft PR #2 contains the diagnostic methodology review, research-backed design proposals, source-quality audits and a new 12 Axes-to-philosophy design mapping. The owner has confirmed a compact target of roughly 10–12 broad issue modules and, importantly, that every retained core module must have one primary display axis so all axes fit together on one shareable poster. The measurement layer may use richer items and conditional follow-ups; the poster remains compact. The exact module endpoints are still provisional.
+The philosophy test remains in the design phase. A small test-only categorical matcher now exists under `prototype/` with Node built-in tests; there is still no application, UI, dependency file or deployment. PR #1 (agent handover) is merged. Draft PR #2 contains the diagnostic methodology review, research-backed design proposals, source-quality audits and a new 12 Axes-to-philosophy design mapping. The owner has confirmed a compact target of roughly 10–12 broad issue modules and, importantly, that every retained core module must have one primary display axis so all axes fit together on one shareable poster. The measurement layer may use richer items and conditional follow-ups; the poster remains compact. The exact module endpoints are still provisional.
 
 ## What exists
 
