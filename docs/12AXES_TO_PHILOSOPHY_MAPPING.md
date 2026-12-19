@@ -183,3 +183,10 @@ A bounded 5-thinker × 5-school × 5-construct feasibility comparison is recorde
 **Method decision for the next design stage:** keep a common question bank for users, but do not make simulated answers to every shared item the default source of historical profile vectors. Start with evidence-coded profiles using the same construct definitions, explicit mixed/contested/unknown/not-applicable states, cited claims and work/period scope. Test whether item-level profile simulation adds value only on narrowly defined, directly evidenced constructs. Never turn missing evidence into a neutral score.
 
 No axis is approved or removed by this pilot. No numeric vectors, rankings, full question bank, matching formula or application code were created. The next bounded task, after axis review, is to draft and independently test the profile-coding rubric.
+
+
+## 12. Profile coding rubric pilot
+
+The first rubric and bounded three-thinker test are recorded in [PROFILE_CODING_RUBRIC.md](PROFILE_CODING_RUBRIC.md). The test separates evidence status (D/Q/U/N/A), position form and confidence; it also uses a claim-level evidence trail and explicit construct guardrails. Two AI-assisted passes agreed on 10/15 status codes before adjudication. The disagreements showed that source-packet gaps must not be confused with historical silence, and that adjacent ideas (conditioned agency, social interdependence, virtue ethics) must not be mistaken for direct answers to the scored constructs.
+
+**Decision:** retain evidence-coded profiles as the default; do not turn D/Q/U into numbers or infer profile vectors from the rubric yet. The second pass was AI-assisted, not human specialist review; obtain a qualified human review before scaling the rubric to the catalog. No axis decisions or application scope changed.
