@@ -84,7 +84,7 @@ The table preserves the previous feasibility pilot's qualitative baseline. The s
 |---|---|---|
 | Agency | U / not_determined | The reviewed sources do not directly settle compatibility between freedom/responsibility and causal determinism. |
 | Self | U / not_determined | Relational personhood and role identity do not directly answer whether a permanent, independent metaphysical self exists. |
-| Epistemic justification | Q / mixed_or_hybrid | Learning, reflection, practice and inherited cultural knowledge are important, but these do not map neatly onto the technical a priori/experience-dependent justification question. |
+| Epistemic justification | U / not_determined | The reviewed Confucius source discusses learning, reflection and cultivation, but does not establish a position on the technical question of whether substantive knowledge can be justified independently of sensory experience. Those themes are not enough to code this construct. |
 | Ethical conflict priority | U / not_determined | Virtue, ritual and role ethics do not establish a general rule for resolving a conflict between outcomes and duties/constraints. |
 | Moral scope | D / mixed_or_hybrid | Role-based and reciprocal obligations are explicit, but this does not imply that Confucius rejects broader moral concern or universal standards. |
 
@@ -116,7 +116,7 @@ The table preserves the previous feasibility pilot's qualitative baseline. The s
 | Ethical conflict priority | U / not_determined | The reviewed sources do not establish a general consequences-versus-duties priority rule. |
 | Moral scope | U / not_determined | The reviewed source set does not justify a clear placement on impartial versus relationship-sensitive moral scope. |
 
-**Starting sources:** [SEP — Ibn Sīnā](https://plato.stanford.edu/entries/ibn-sina/); [SEP — Ibn Sīnā's Metaphysics](https://plato.stanford.edu/entries/ibn-sina-metaphysics/); Peter Adamson, [*Ibn Sīnā (Avicenna): A Very Short Introduction*](https://academic.oup.com/book/46717/chapter-abstract/411423194).
+**Starting sources:** [SEP — Ibn Sīnā's Metaphysics](https://plato.stanford.edu/entries/ibn-sina-metaphysics/); [SEP — Causation in Arabic and Islamic Thought](https://plato.stanford.edu/entries/arabic-islamic-causation/); [IEP — Avicenna (Ibn Sina)](https://iep.utm.edu/avicenna-ibn-sina/); Peter Adamson, [*Ibn Sīnā (Avicenna): A Very Short Introduction*, “The human person”](https://academic.oup.com/book/46717/chapter-abstract/411423194); Peter Adamson and Fedor Benevich, [“The Thought Experimental Method: Avicenna's Flying Man Argument”](https://doi.org/10.1017/apa.2018.35).
 
 ## 5. School and tradition profiles
 
@@ -143,7 +143,7 @@ The table preserves the previous feasibility pilot's qualitative baseline. The s
 | Agency | U / not_determined | The reviewed evidence does not establish a position on modern determinism-compatibility. |
 | Self | U / not_determined | The sources reviewed do not establish a clear position on a permanent independent self. |
 | Epistemic justification | Q / mixed_or_hybrid | Mohist standards, models, argument and appeals to Heaven are relevant, but do not map cleanly to the project's narrow a priori/experience-dependent construct. |
-| Ethical conflict priority | D / endpoint_A | Mohist ethical and political arguments assess practices by whether they promote benefit and reduce harm. This is a consequentialist orientation, though not identical to classical utilitarianism. |
+| Ethical conflict priority | Q / endpoint_A | Mohist texts assess practices by whether they promote benefit and reduce harm, and specialist scholarship describes a loose form of consequentialism. This points toward outcome-priority, but the texts do not always formulate the precise modern conflict between aggregate outcomes and duties/rights/constraints. |
 | Moral scope | Q / mixed_or_hybrid | Inclusive care is central, but sources distinguish equal concern from differentiated practical treatment and obligations in actual relationships. |
 
 **Starting sources:** [SEP — Mohism](https://plato.stanford.edu/entries/mohism/); [SEP — Mohist Canons](https://plato.stanford.edu/entries/mohist-canons/).
@@ -156,7 +156,7 @@ The table preserves the previous feasibility pilot's qualitative baseline. The s
 |---|---|---|
 | Agency | U / not_determined | The reviewed source set does not settle the modern determinism-compatibility question. |
 | Self | Q / third_position_or_non_linear | Ātman is identified with Brahman: ultimate selfhood is non-dual, not a separate individual substance and not a simple denial of self. |
-| Epistemic justification | Q / mixed_or_hybrid | Śaṅkara uses scriptural testimony, reasoning and contemplative realization within a structured account of knowledge. This does not reduce to one pole of the axis. |
+| Epistemic justification | Q / mixed_or_hybrid | Scriptural testimony is authoritative for Śaṅkara's non-dual teaching; reasoning is used to interpret, defend and systematize that teaching, rather than independently proving non-duality. This combination does not reduce neatly to one pole of the axis. |
 | Ethical conflict priority | U / not_determined | The sources reviewed do not establish a general priority rule between consequences and duties/constraints. |
 | Moral scope | U / not_determined | Non-duality alone does not establish a position on impartial versus relationship-sensitive moral obligations. |
 
@@ -172,7 +172,7 @@ The table preserves the previous feasibility pilot's qualitative baseline. The s
 | Self | Q / endpoint_B with qualification | Madhyamaka denies inherent nature, including in persons, but affirms conventional personhood within the two-truths framework. The profile-level scope is broader and more internally varied than Nāgārjuna's individual texts. |
 | Epistemic justification | Q / mixed_or_hybrid | Madhyamaka arguments about the two truths, concepts and cognition are relevant but do not map cleanly to the modern a priori/experience-dependent distinction. |
 | Ethical conflict priority | U / not_determined | The reviewed sources do not establish a general priority rule between consequences and duties/constraints. |
-| Moral scope | Q / mixed_or_hybrid | Compassion and the bodhisattva ideal are important in many Madhyamaka contexts, but this alone does not settle equality, impartiality and special obligations across the tradition. |
+| Moral scope | U / not_determined | Compassion and the bodhisattva ideal are important in many Madhyamaka contexts, but the sources reviewed do not establish how the tradition weighs impartial concern against differentiated role- or relationship-based obligations. Compassion alone is not enough to code this construct. |
 
 **Starting sources:** [SEP — Madhyamaka](https://plato.stanford.edu/entries/madhyamaka/); [SEP — Nāgārjuna](https://plato.stanford.edu/entries/nagarjuna/). The Madhyamaka entry explicitly distinguishes emptiness of inherent nature from nihilism and discusses the two-truths framework.
 
@@ -184,7 +184,7 @@ The table preserves the previous feasibility pilot's qualitative baseline. The s
 |---|---|---|
 | Agency | U / not_determined | Utilitarianism as a normative ethical theory does not itself determine a view on free will and causal determinism. |
 | Self | U / not_determined | The ethical theory does not itself determine a metaphysical theory of personal selfhood. |
-| Epistemic justification | Q / mixed_or_hybrid | Classical utilitarians use empirical and rational arguments, but the reviewed sources do not support a clean school-level placement on the narrow justification axis. |
+| Epistemic justification | U / not_determined | The reviewed sources establish the normative ethical theory, not a shared school-level account of whether substantive knowledge can be justified independently of sensory experience. Do not infer an epistemology from utilitarianism's use of argument. |
 | Ethical conflict priority | D / endpoint_A | Right action and policy are evaluated by their consequences and the good produced; this is the defining consequentialist commitment. |
 | Moral scope | D / endpoint_A | The good is assessed impartially: each person's welfare counts, rather than giving one's own welfare greater weight simply because it is one's own. |
 
@@ -200,6 +200,19 @@ The table preserves the previous feasibility pilot's qualitative baseline. The s
 - The sample is deliberately narrow and Western / Mediterranean / Chinese / Indian / Arabic-Islamic weighted. It does not demonstrate global coverage.
 
 This batch is suitable as an initial entertainment-oriented catalog prototype. It is not evidence of psychometric validity, historical consensus, inter-rater reliability, or match accuracy. No numeric vectors, scores, rankings, user questions or matching implementation are created.
+
+## 6.1 Source and construct audit — 2026-12-19
+
+A source-focused review found four places where the first draft inferred more than the cited material established:
+
+- **Confucius / epistemic justification:** changed Q to U. Learning, reflection and moral cultivation do not directly answer the project's narrow a priori-versus-experience-dependent justification question.
+- **Mohism / ethical conflict priority:** changed D to Q, retaining a qualified outcome-priority reading. The SEP describes Mohist ethics as a loose form of consequentialism and explains its benefit standard, but the specific modern conflict between aggregate outcomes and rights/duties is not directly formulated across the layered corpus.
+- **Madhyamaka / moral scope:** changed Q to U. Compassion and bodhisattva ideals do not, without further evidence, settle impartial versus relationship-sensitive obligations across a diverse tradition.
+- **Classical Utilitarianism / epistemic justification:** changed Q to U. The sources reviewed establish a normative ethical theory, not a shared school-level epistemology.
+
+The Advaita epistemology note was narrowed: scriptural authority is central to Śaṅkara's non-dual teaching; reasoning supports interpretation and defence, rather than independently proving non-duality. The Ibn Sīnā source list was corrected to use verifiable entries on his metaphysics, causation and philosophical anthropology, plus specialist work on the Flying Man argument.
+
+This is a focused desk review, not a complete cell-by-cell primary-text audit. The remaining Q and D labels are provisional qualitative judgments. Before any numeric profile vectors are created, each scored cell still needs a traceable passage-level source and a separate coverage review.
 
 ## 7. Next small step
 
