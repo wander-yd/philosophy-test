@@ -116,6 +116,10 @@ Completed a bounded feasibility comparison in [PROFILE_METHOD_COMPARISON.md](PRO
 
 No axis decision changed. No final question items, numeric profile vectors, match rankings, scoring implementation or application code were created. Once axes are reviewed, the next method task is a small two-coder profile-rubric test.
 
+## Profile coding rubric pilot
+
+Completed [PROFILE_CODING_RUBRIC.md](PROFILE_CODING_RUBRIC.md): evidence-status definitions (D/Q/U/N/A), separate position-form and confidence fields, evidence hierarchy, five construct-specific guardrails, and an independent two-pass pilot on Aristotle, Hume and Nāgārjuna across five constructs. Initial status agreement was 10/15; disagreements exposed source-packet coverage gaps and construct drift. The second pass was AI-assisted via Consensus, not a human specialist review; no reliability or validity claim is made. U means “not established by the sources reviewed,” not that the thinker had no view. No axis decision changed and no numeric vectors were created.
+
 ## Still provisional
 
 - Final construct count and owner approval of the revised axis dispositions.
